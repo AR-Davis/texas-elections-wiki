@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2026-11-28T20:48:25.948Z",
-  "newsFetchedAt": "2026-11-28T19:48:15.928Z",
+  "analyzedAt": "2026-11-29T01:55:21.825Z",
+  "newsFetchedAt": "2026-11-29T01:06:47.821Z",
   "totalAnalyzed": 100,
-  "newThisRun": 8,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Cornyn, Cruz Clash on Senate Floor Over Nominee - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW5hVC1PSHpUVlE4bURJVG5DdHdQM0FSMzlwLW9INnJnb3oyZnVYcC1vdDE2aWtGNTIyUVNEN05SR0VhcVg0c1Rlb1VLR0tYaGhLN1FIVHJJZmpvVnhSUlBUc1VISklWeVRmbGdHdlhGT1ozT2UxNVRBUXlkUkt6NUJQcm5odXhMR05tTm12RHVqcHVlTWtn?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 14:17:05 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Democrat James Talarico flips a US Senate seat in Texas - KRGV",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV043cXc4SDZweVY0aTJnbUg2bDhNcW5XbW9SZjJ4NlNpVE9KWm82UmJVRlJ3NTZIUTg5WmRBNFNOOXRYdW01dXI4SE9ZemU2X1VIT2lRcjJ2dFUwZzhXZFdqUnVxUGpJcy1reWZQNmhBbmpqWmQ2M3Q2WGxsRmloaVlLODU2emU5M2FyYw?oc=5",
@@ -1971,30 +1990,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-elect James Talarico makes first Longhorns game appearance of 2026 season at DKR - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZWlGbnNNdElyNzQ2THJEMkxTeUo2THZrdjZDbVJCRThPMkU1RENTRVJJRUZTX1J1aTlKUW9ieXNHWWFQcC1fZG1hOHBKcnVsWjNmdG5lVEF1SkNjMUZXb0NGUmtJVmhFelJXNlA3TW5GMWVVdjk0NjEtUngwLTRBU0ozZEVfUQ?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 16:13:23 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W48": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 10
+      },
       "talarico": {
         "positive": 1,
         "negative": 0,
@@ -2004,11 +2008,6 @@
         "positive": 0,
         "negative": 3,
         "total": 6
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 9
       },
       "both": {
         "positive": 1,
@@ -2030,7 +2029,7 @@
       "talarico": {
         "positive": 6,
         "negative": 1,
-        "total": 41
+        "total": 40
       },
       "both": {
         "positive": 0,
