@@ -1,9 +1,266 @@
 {
-  "analyzedAt": "2026-11-30T10:25:38.166Z",
-  "newsFetchedAt": "2026-11-30T09:39:25.516Z",
+  "analyzedAt": "2026-11-30T23:35:29.532Z",
+  "newsFetchedAt": "2026-11-30T23:13:36.146Z",
   "totalAnalyzed": 100,
-  "newThisRun": 2,
+  "newThisRun": 13,
   "stories": [
+    {
+      "title": "Talarico Defeats Paxton in Texas Senate Race - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDc5NGtyelQ3U0Z6WVJJbG93cnBndG5DcGRybGZEVUc4empIbzd4WjdrTUJfeElzcGdEZ0JNNDlLY1NyTmxESG1EenV6bUhmdllTdXcwSm8tZ1R2M3BoZTgxanFBOVpyWDBkbFZUU0ltMXVnajNsdDhpVlJhbHluX1VXRm5IdW5DX3hkY2hYaw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 13:18:24 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 26,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "texas senate",
+        "senate race",
+        "texas senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU14dXVnV0lOVEhQczFfMzZyVF85SUpVWDVTZkNHR3drdG1xNFVoS2hQTkQyQ2NvNmU3U2N3anIyXzJQVmVrb18tRTM2VjktdEhKSlBFRC1Kb2xJVFB3OWxfTDFLWS04bllmclJEN2U2bkhaVmlEZ08yQ2hjZEdTaUk0cWFzaWJLMFZNaUZLakJrb280czJkaUlsN0dpajBHVkR1WmdzQUQxRFU?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 11:01:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "senate race"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico is hiring in Texas, including in San Antonio. Here's how to apply - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTFkVElGNTJzbWFyV1BGWWlHbW51cFRjUEU2RmtCUHVxTzVqNGtrRGc0R3RPZTBsLWRQd2hzbURVclVqUGN0Qk1nc1MyUHFEWlFubHZWRndGbkR2am5FazlaYkNVOGtnMENLT09UTkdTY2EyblpEODQtVm1uaUllMUhyLWxUZkdxbXZHazBJSXVYUGE3RmNXY2hlOTQ0Zw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:54:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico is hiring in Texas. Here's what jobs are open - Chron",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0toQmpfNXp5TDlMMG9RQy1DVG1KRlNLeGhhbkpqTFppaDRaQmJPZ25XTW9fS2w0ZUhDOEh5SG01b09xeVdpQ3FOcEp0R0tsNnF1eG9vdkJpRkxqRm5nLU1kMUtSMEFhMWZvb0NDTVlKa1RyNkszTTlDSl9OYzI2YlV1RUtXTVByVWZfSEh3?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:50:48 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "The GOP attacked his masculinity. James Talarico won over young Texas men anyway.",
+      "link": "https://feeds.texastribune.org/link/16799/17543496/texas-us-senate-james-talarico-young-men-voters-masculinity-paxton",
+      "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "TIME Person of the Year odds: James Talarico holds lead at 30% - Kalshi News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNENVTnpPSnhhOEdzNjlMNTRTdm52ZzBoeUdVZ25UYktZY2hlc190U2ZXR29ucmYyMDJEQW82TDR2Y2ZMLW1vWWdjUFVacTByQ01SeDg1V0tnSU9zQUsxXzBxODBWQU8zLU1HREc1R1ZDQy1rNEhaM3h5R1ZoRkVseU9rWEszRWFKT2IwRnZobw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:46:47 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen. Cruz, Sen.-elect Talarico Issue Joint Statement Urging Selection of Texas for U.S. Space Academy - TexasGOPVote",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThWR0o1V1FZUDdDUHhEODhjX09zeU1xTmZfTzJOdkRUeHlpdmJKcjNYLXQxLTVKVHhPYllmaXpLSU5UMFhUR1RxWE5EVm5kV2RMdEdzT3d2NzNfODNUYzZBYUM4RVV5cTJEbmJmbVVIeV8zVWhxYnktalluVWxyN2tSTUJzWFM2Zkp0R2V6bWlCRWxkZzRIdWRzeG0wdGxockRpVURWLURmMUhmNmtINjM5NGphOFdraEJrZ2Z2OA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 19:22:01 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "In first show of unity, Cruz and Talarico endorse Texas bid for new U.S. Space Academy - MyParisTexas",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1N2WWxJRGhCUEVWNW1iXzMzMVpiMDhMTXc0eTRJRUxZc2RqZXd1T1NKQkNOLUtQRHVuY2RuM2duV3RBVi1XclFLM0E3SnlfTnJPSlNnWU9VSGtwZ3VGNnBDcUp2QVI5Nk1HTXpKdWIxSHBvWExuWVhCeDNzdU00eWFiOHN6RlNfZG5KeGpEWEpHNUFhWTMwS00ybE9sMGl0QloxenIwUDB0UHR1Tnlv?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:51:53 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Angela Paxton: Texans must tackle outside money in our politics | Opinion - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFpzOXNOMVVxbVdKUlpqeFRYRzM3cG5rdEk5enREaUhiYmptTW9NYW1hTnM4Q0xZUmc2WGJ3UmJfRmlFZE40YldrWHNDQ1dIWlB4Z0UwVnhaX1ZkQjNSWFBPWkZ0UE1pTEFsZWltVXNRMUNSNkVId0NrbEJnMGx5aDBTelFuNkVJZS1EZXJZX1A3NDBwM2h3NXRRWFVxaE80OXhMdW9heEhXbkU?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:49:58 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 22:06:43 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - KHOU",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0tfdXMxeVNub2pYYU0tMGI4S2lnampERkF5TXQwSjRQVGl2QVdFSVBlOGxOYkY4RGNqUVhuaVBHVzc4aTVaclExSHMxZ0JBVU9YbHN1S2pFT3dMQzNUZEdKamMzRzVQaWdoNnA3b0tiMUZaR2FsZG9ZX1lJbjJkdElheC1rc2NUVGt6NmlHUDRTOWtuZW1TWndHYzhSVnc?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 11:20:08 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - newswest9.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzVEMmMtZEZFeThuU1dmRE9CaF9PbkN3dGZnMTgweThyckd6dERPSzcxbkxlQm10YmRZMk1vcE9YSXhpNjFLQ2w1U1Z1MEhnNC1UMm1nVUxORDRNWDdfWnVJQ1lwNlcxcWRzWTg2SVBHOTF2NzV6VjR3UWJZMm5WT3p0UEoya1VQcEhocmxMYlNSU0ktckNoWC03bFVkUTZUcVJyRTlUcTl4eVZhbE1BMw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 13:02:17 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn’s defeat leaves Republicans with a more vulnerable Senate nominee: ANALYSIS - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUldSMmNZSWJtTlNGVkdTUks0RWJvcm5OX3ZNZjFfNnpnaUVNXzlHLWN1aW1yUDV4YlZuVG9KeTFTT3ZnVGh2SHFOc2dYblFYdWUydVJ3Wlh0NERzM21MZkRiaGtKRkpNbHdTRU9ObjBPb1VJYVhpajhZRS0zckIteFBRYWZPdGlLUVVCUnNqX2FCOXVTSVR4MDlmbXd5SGNlZzNwM0NYNTlKcmpWdzRDZjdMdUk3UDDSAbwBQVVfeXFMT2FsUFk2amdIQm1XOTlkdy1xSXVTTFYzeTB5UERFXzJuWXNMZkxXejk5UWFPYTFYSTRURWxaOGFjRV9zaG1mb0c4OEhsbTNQMzVEUlJCVFpmc01LcUpmY3FwcXRVblNRVEc4M2xta016RUNKandqbDRQQ0p6aGtEdFNlb3JqVVNuUkpkemxqaWtTODRDTzFtSUxuZWMtakpldDFFYnZtX19MbktVSGRtT2pTdlNSd2FOOWdweFY?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 17:01:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
@@ -1731,262 +1988,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico surprises Texas Longhorns fans after historic Senate win. Another prominent Texas politician also spotted nearby - Operation Sports",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQVpKaUdGODlHTUg4RnBUR1U4cnNMTndtdE05d2J4R0w3MUpGWEpVYUhpUDlDeWxJSF9GTDFZSnA2eDc1eGZvRGdBd1ZEQUZrMGZpdzdnVm5MREpYeU4yLVRYb2FwRHQ5cjJNTFZ3UHBQRHV4TW5ZZWgwTDQ1MDY1U2N2UGRac3lyck14V1YxSUV1ZzNwaEliLWxhb1RHN3RzOVlyYzlZSzhKUWF4SkJhdkNFeXpRSlJlWEN3Tm5Eb3dMRjI4LWQ0MTV0dGtGYWlhdm1qeGtwTEdIblpNV1JYaVppWnVKdXBWY1g2SnU5YU0?oc=5",
-      "pubDate": "Sun, 22 Nov 2026 18:30:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico's girlfriend Brianna Menard draws buzz at UT game - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmV6SnIwMEgwYmhrcnFzYkwtc2hQQXcyV21kQi1FNHBXb2tSTWRmSGNkQnVXM3RlcHgzREJkLWpadllCSFdlQV9ZOWwybzFkZ25kWXpNMEZFR0ZtUm9pdW91clIzRDZqR1FXWXI0cEwwUkR2d3dPYllweDM2N0psM2d3OVZUZEJVX1pXODVQQlVRY3N3b0NOSi1ORjlhd3BCSkdPRzctZlh1VmZlN0pPRWx5czBGZVJQXzFJ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 15:30:50 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton abandons multiple cases as he departs Texas attorney general’s office - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkJWWW9kUkhrNUNlSWhYMTBzX0xraGdkc3JlV2NLZVU4MlBFbnk3RDlTbFJKT1JUY0pUcDl4ZnM1eVZPSDY3U24wNVRaMEd3cXd5Y2F3NzBWX2o3bHJITWtkWm4tVWhaeUdXam0zWkFzeVo0V3cyUDE0UVhIbGhkWmF0MNIBiAFBVV95cUxOZHJuTnNGTWlvQmh4NGxGZkR6emFRYnlfZE41bWtDR3h1OHBsb0VtMTRXY01kdHlmRnM5ZEFEN3Rsd0dDdUx5ZzNRMVRaQy05WGJRU0JjY1VLemtiWUZvNFc2aDZaalhvcVJjb1liSXpsQk5GeEt4RGhUcEpyYk1HT0huaXUzWDZj?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 20:34:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton drops series of high-profile Texas lawsuits after election loss - NBC 5 Dallas-Fort Worth",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMFZqUjJqcnFNUVJLSWpnMGR5NV9MU1dWZzlIeTI4OVF4M0M4R2VjZ01ISDdCVFJqWUl4TG5TYy11eUxLX1AweGowREpJc0tuUEQ4cnRxT0FBemFqRGJGajFRWGg4VzltQmp1QVNOcWdqT091NmxiSS03dEw3dnByVVRhRExETnJjSS1JTzhRZm5CSGVpeDhIWGFLWWhnZTZMbGY3dFB4OURXdnlDSVNYUjBiWEdQYWhRMUxXaTVTRC14a0lybVBuS3c5UdIB0wFBVV95cUxPT2tudnlDdnUtbGt3OV81RkNmS0k1MlN4MWxmOHlZYjZPeF9YdDVpSTZDRF82VWJGcnQxVUVQOE1SY3hEb0tPU1hLVlB2cUxXNXdydFYxNVNvNDV6aHR4bVhpNXpCb25YSGdDWE56ZlJYWXZKeTh4Y0p1QTg4WWx3RTEzZzJIYnpmUjM0bTVYWEo1ZFI1RnJiQWhhdnBncmE2Z2RTLTBiTnBnRlZHS0ZnOEozdDJUUFBFRHhRNXBiR0wtV19rYXJTZzhLLTFQaDBLOHJV?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 22:47:45 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "After decades, Texas Democrats have political capital. This is how they plan to spend it - Hawaii Tribune-Herald",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUnZTWVAtWHpFenFRaG1jY2c4UFRVUkZrMGlBWUFnRTZOZDgtajRVdVpYbnJYUENaM0p3VFNmY1EyNElUTHVXUC00SFQ5enVFX2JhTTEzUWtJOFJqUGVEcFJnVTJhQ1Y1YUJRSVZtUTV6aExYVnBreUlUenA4TUVseDBzWFMxWk1ncE5Ga0tCcTBGZGV2OHJiT0JyQ1Zfc1ZsQzhMUFBfWFNVNDYzcHBnRklEWUI4MWR2aDN4U0gxaGVRZVZGTDVFaFRqSy1qaC11ZnUxWFhRWF9vNzhualI0SUpiV2trSWdf?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 10:05:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Attorney General Ken Paxton drops lawsuits accusing doctors of illegally providing transgender youth care - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOFBxTHR2d1o5U3RNREU1YkNYYTZESFBnYnp3bEJqT3NRZkd3SU0zMTA2X3ZhREt5TUM2SkFfaTNXcnZfeDBRbEFZQ0hfMkpha3ZnZktlWDJPY0R4ODR0dlAzYTY3dlJ6S1QzVHRVUHNVcGh6aDNLM0ZOQjBHYnUyM1hSSzBpYkNtaDZoNzJNYnlPbXB6SmJaNkNyQUJua2dtc2FzT05xc2YxZ2Nvb29fQVFZaEJ1Y3VuY0dyRUR0QTRxU2c?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 00:42:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton drops suits against two Texas doctors over transgender care as he prepares to leave office - Houston Public Media",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlk3RUQ4Y3RPV3dyQ0VsUGJwcVRERmpjQlFKNG9JRmdtWWo3VDhVS1NDcV8wMVpEQ0sxUHdQdzFDdkcxcUthYi1ZeXctWVlucTlwYWNvaWllMG8xR2c5QkxDMU02Q2ZIMGNHMnFmNzNGODE2blRkZjFnajU4d2ZvVnYwT0NvSjFzVklmd3Q0M20wZGxfS0d1NWdLT1Z0dWtIMzR2dlNOOV8yUU1seHd0SVJrQ2NPdjlHcW1WLW1US3lWVTdLWlZSSGxNT1VkRFV5dDA5UkRmWjB4TG9SOF9UNTMzakJLY01VZzNpLVNLUFpUejVhZ2FvbGVWcUppMlRrNmfSAYICQVVfeXFMTU5ZN0VEOGN0T1d3ckNFbFBicHFUREZqY0JRSjRvSUZnbVlqN1Q4VUtTQ3FfMDFaRENLMVB3UHcxQ3ZHMXFLYWItWXl3LVlZbnE5cGFjb2lpZTBvMUdnOUJMQzFNNkNmSDBjRzJxZjczRjgxNm5UZGYxZ2o1OHdmb1Z2ME9Db0oxc1ZJZnd0NDNtMGRsX0tHdTVnS09WdHVrSDM0dnZTTjlfMlFNbHh3dElSa0NjT3Y5R3FtVi1tVEt5VlU3S1pWUkhsTU9VZERVeXQwOVJEZloweExvUjhfVDUzM2pCS2NNVWczaS1TS1BaVHo1YWdhb2xlVnFKaTJUazZn?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 14:04:48 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico’s Medicare buy-in mirrors Texas doctor lobby’s stance, not Democratic base - njtoday.news",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdE1CcVhCWU5QM21MODJDLUQwWlYwYjZKdGgwaHg2RzlKWTJRY2hlemN4aHJQbW1vNGlRb1d5dGtKNEZ3ZnhXaUVDaEFRdzZERS1RMGR6M1EtZ2RNYjNuQ3gzdzg5a2w1NHVRSW5DYWVBSkVYYTBiNGJhbFJ1RWpfY19Uc0FlZUhvVEJyNUp0ZEdINFAwcjFrMW12aTZCN19acmpRX0YxLVhENzEwUWplMlNqSQ?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 07:13:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Blonde Texas Cheerleader Caught Trying to Avoid Picture With Senator James Talarico at Arch Manning's Last Home Game - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORERGZ2lDMFJwaHktWTE4cmNFUnNkelhKN3h3bHNVZFhsQjFrdUo0aW5QRGZSb2FGRlI0TG04VjZ1TkVoenVnZlJsMTBSMThqUHdEdEh1akh1N21NcGFtZFdHZlZuV3hnRDJMNXhkX3Q5RmtwNXF4TVhHeHpaQkhZX2ZjNGFyNjEzaUV6SFhMUTg?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 10:35:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico attends Texas Longhorns game with girlfriend Brianna Menard as his mom shares adorable couple photo - MEAWW News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNERSWUlhWTNPOFJXR2ZlVUVMMkhtSFlYa1FncW1rcC13alRqMmJzQkFBT3oxZkpMdk9JenMtX05PYlBNRE54VlJmWkduUTVEcG5LY3QwU3pxdDBYRDlCeDJZZGVlbjdiSGdZZU1DNjhCWmFDazZ2LTAxbEd3Q3dRcVNRN2gtVzBuVUlfNzUyRFJwMnZQNjFWLXkyUHVHUWZDQzM0dXRldkNrNXVreTI0aXpmN05vdlA2ekROTzNCcVpzT0dvWDR2NlpucGozQXh3elNlTU1NSQ?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 08:48:25 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton drops suits against two Texas doctors over transgender care as he prepares to leave office - Houston Public Media",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0l3d2dNMC11azdHMGFMRDhoU3NRWnBRMXZnNU1jZVo0VF8tTWJ0NW9LTzdubGx0dXM5T1drcG5ZdzNYQjhyYkxlLUtXcGtIYjJ6YlIyV0lVRERTSGRpM1BIRnRDb1dRSnJ2aTY0UTZ1RXlUQXVWWXpUSThlX25WZFNHUjhBdnZ4MG1qRmhwbUgxdkZhMVNQNmotRFdRNERRUDZTM1ZfcWJkRkotSER2VklYb2laMm5LblJhYzdHZWxDZkRVb3NNVVNZTmp0bnNHYlRrbC1fZU44azhJTTdvbXpheDNpY2hqNzR6VWlXQ0NtbmR0T0ZFcEV30gGCAkFVX3lxTE1OWTdFRDhjdE9Xd3JDRWxQYnBxVERGamNCUUo0b0lGZ21ZajdUOFVLU0NxXzAxWkRDSzFQd1B3MUN2RzFxS2FiLVl5dy1ZWW5xOXBhY29paWUwbzFHZzlCTEMxTTZDZkgwY0cycWY3M0Y4MTZuVGRmMWdqNTh3Zm9WdjBPQ29KMXNWSWZ3dDQzbTBkbF9LR3U1Z0tPVnR1a0gzNHZ2U045XzJRTWx4d3RJUmtDY092OUdxbVYtbVRLeVZVN0taVlJIbE1PVWREVXl0MDlSRGZaMHhMb1I4X1Q1MzNqQktjTVVnM2ktU0tQWlR6NWFnYW9sZVZxSmkyVGs2Zw?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 14:04:48 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats consider tax relief for homeowners and renters - The Texas Tribune",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONXVzekZCZG9oaHdMOHZXeVJyU1FOeTJQajBHRk03cTFZdmhsUnNYb2p0c1F2SVlRX3hqZUdLMHVwWHlWMlpVNThTVnN1cnlKeTJlbTRDczNFSW41Vl9faThqWk9BUTRYZ2R5NEUxOS1OV3JReGpaanlPSk5QenZSalhfVkU?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 11:00:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas GOP chair urges state Senate to block Democrats' agenda - San Antonio Express-News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWFNIQkZVcG54d2lkcFRabmEwbXI0aGZmZWFnUWFBVGlZYzZBUmdsT1MwYkpGb1JjcDdpQm5xc3BBTXBkVUxOVG13XzBPUHJLSW13TlhfNEpTRk5EOVlEWVJQckRuNTdvN3lJWk9jbEs0QlVaR0t4TTNhRHZZRDVVOWkzVHZ4MjZiS2RPcVh3?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 16:18:05 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas gop"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1994,39 +1995,39 @@
       "both": {
         "positive": 2,
         "negative": 0,
-        "total": 2
+        "total": 3
       },
       "talarico": {
-        "positive": 3,
+        "positive": 5,
         "negative": 0,
-        "total": 17
+        "total": 24
       },
       "paxton": {
         "positive": 0,
         "negative": 6,
-        "total": 12
+        "total": 13
       },
       "general": {
         "positive": 4,
         "negative": 0,
-        "total": 16
+        "total": 20
       }
     },
     "2026-W47": {
       "general": {
         "positive": 0,
         "negative": 3,
-        "total": 14
+        "total": 11
       },
       "paxton": {
         "positive": 0,
-        "negative": 7,
-        "total": 8
+        "negative": 3,
+        "total": 3
       },
       "talarico": {
-        "positive": 5,
+        "positive": 4,
         "negative": 0,
-        "total": 29
+        "total": 24
       },
       "both": {
         "positive": 0,
