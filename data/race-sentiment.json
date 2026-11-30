@@ -1,9 +1,48 @@
 {
-  "analyzedAt": "2026-11-30T01:11:49.232Z",
-  "newsFetchedAt": "2026-11-30T00:38:23.937Z",
+  "analyzedAt": "2026-11-30T10:25:38.166Z",
+  "newsFetchedAt": "2026-11-30T09:39:25.516Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 2,
   "stories": [
+    {
+      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 15:01:28 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "paxton"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "President Cruz? Vice President Talarico? The Return of Texas-Centered Presidential Politics - The Flash Today Erath County",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX1JlaDM0Q3o1aGdia3l0bFRDRWhRNnJ4cVRVMGp6bHh5TW1vaWZuM0VZTFZsZl9MVjlIcEVVU0RpQnV5RkVCczhSUGFGQWtMY2hJTm10aTZldFlmVnZtRWxEQWdpcmFLNkl2OXV1NmlQTWQtMDNnMnBNREJkdUxrcWUxdjd3YU9UclpOWDNPN2E5XzlSN0ZJNEdRZHlURlFNeUNscUJ3THRnckt5R2VpOE40TUZmOHBoOFV5eFltNmxhLU1qOWc?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 04:38:55 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
@@ -1948,71 +1987,29 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "On the issues: A Q&amp;A with U.S. Senate candidates James Talarico, Ken Paxton and Ted Brown - News From The States",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU3RHZllEWTduN2lEaW01Yk9NdjljYTJzVEZtdlRXXzZsazJuMVd0OGFneGRwUHJkb05wQWdiN0w1QmZmSGVlblFIT0JUTndidjlYVkF4QXRzNHJnMjRfVzlsYUllRDdtUlAtc0NqR1J1ZW8tVkFSYUthWTJPUFJEVjJZeEZSNHp2bzNKU0tsZ080MThYY29TQjhKQWxLM2FlVVFqUnBkOTZ6T1BuSGRscjJB?oc=5",
-      "pubDate": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 22,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico",
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas cheerleader appears to skip photo with James Talarico - thecomeback.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0xzTGYyVy1yNUI4NjJ1aE5qYlBLOTVLTm5wdHdBTzhUMTJ2bHBiTUxKOUpsTUNSYzNJZHo0cXY3RFhrZHduUEJmdGpxYzdONWhaejBDRVhsUEhUS21ZbE1OSnUzbFc4LU9WUDI5eVA3RnloNU90YWRRMEYxeXNva1dPVVdoeDJ2Qkp2OFZhTktrNzFpS2FjR0UxejM3Z18yZHFZRWRnQWI?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 13:07:36 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W48": {
+      "both": {
+        "positive": 2,
+        "negative": 0,
+        "total": 2
+      },
+      "talarico": {
+        "positive": 3,
+        "negative": 0,
+        "total": 17
+      },
       "paxton": {
         "positive": 0,
         "negative": 6,
         "total": 12
       },
-      "talarico": {
-        "positive": 3,
-        "negative": 0,
-        "total": 16
-      },
       "general": {
         "positive": 4,
         "negative": 0,
         "total": 16
-      },
-      "both": {
-        "positive": 1,
-        "negative": 0,
-        "total": 1
       }
     },
     "2026-W47": {
@@ -2029,12 +2026,12 @@
       "talarico": {
         "positive": 5,
         "negative": 0,
-        "total": 30
+        "total": 29
       },
       "both": {
         "positive": 0,
         "negative": 1,
-        "total": 3
+        "total": 2
       }
     }
   }
