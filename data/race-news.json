@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-01T12:02:21.066Z",
-  "count": 19,
+  "fetchedAt": "2026-12-02T11:09:22.015Z",
+  "count": 24,
   "feedsChecked": 8,
-  "itemsScanned": 73,
+  "itemsScanned": 88,
   "items": [
     {
       "title": "Talarico Defeats Paxton in Texas Senate Race - Wisevoter",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDc5NGtyelQ3U0Z6WVJJbG93cnBndG5DcGRybGZEVUc4empIbzd4WjdrTUJfeElzcGdEZ0JNNDlLY1NyTmxESG1EenV6bUhmdllTdXcwSm8tZ1R2M3BoZTgxanFBOVpyWDBkbFZUU0ltMXVnajNsdDhpVlJhbHluX1VXRm5IdW5DX3hkY2hYaw?oc=5",
       "pubDate": "Mon, 30 Nov 2026 13:18:24 GMT",
-      "feedSource": "google-news-texas",
+      "feedSource": "google-news-race",
       "raceScore": 26,
       "matchedKeywords": [
         "talarico",
@@ -19,10 +19,61 @@
       ]
     },
     {
+      "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFdzWGlLM2c0Tm1USDlLSEVrRUpKXzl0LXZPTGp2dGxVZzJBZHMzSVU1a3M0RzF2Mmplb2x0dTRoR2hMVVBZZ3o4cHMxY0JHN2ZWVUlmZUoyMHMzRmM5WHRtd0txQXdFT1VjTFEzb0pwMnRXOHhkbXUxSkM5SHVlRDh5VlY5ZUYxeEhIZ1hoWWw0MS1pVXZmX0J2V2J4MzZLbDNlOHhLZnM5aGtfTzJqUFZicUJVaHpqc2RqMXF6aUc5UkRkajY1M004c2pVeEk?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 23:37:46 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 25,
+      "matchedKeywords": [
+        "paxton",
+        "texas senate",
+        "senate race",
+        "texas senate race",
+        "cornyn"
+      ]
+    },
+    {
+      "title": "John Cornyn lauds vote against Ken Paxton: ‘That was easiest thing I’ve done’ - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1QyUmJ5NlQ0WHRUcmpsb0hzNXFsU1JNUEpublU1Ql9UTWxoUGdJYzNxaGxYdy1yOGYzMy13ai1qZXhhUEFBQUk2bkJVOTNja245S2tFVnNlTFYzajhjaWtfLUdzRkNTOUZMcnE0Mk9HU2ZBWEVtVEloRFJNQmxXWkFRNUlUSTdPSkNyVzRoS3NPNm1xYXgtRXV6LUh0REJBa3V2V2VVTG5XR0NyVTB4ZXF4TFRISTB1NVV3S2V5VndPR2xDUDhwZDNXZHEtTmhyeGRrc0lnS2h4YUtRcF9B?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 00:11:47 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 20,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "cornyn",
+        "john cornyn"
+      ]
+    },
+    {
+      "title": "Elon Musk's Record $474 Million Midterm Spending Couldn't Stop Democrats, Including $212 Million on Ken Paxton's Losing Texas Senate Bid - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvNzlYLXdWN0FCaUE3MW5QSnZReng5S0FSUzZ3Z3gwWnEtM21vcVYwMEFWenlrQi1xX2RZb3NBS0JFMENjZE1Id3R4V3dXOTVsUlFVOWh4WDdDMWR6YTUzTlpZV0l6WE5sOEFBTDVWQnVLZzF5Vlpxa19QV0FTZw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 14:09:42 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 17,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "texas senate"
+      ]
+    },
+    {
+      "title": "Trump and Paxton attack Texas Senate candidate Talarico for absence from the campaign trail - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGlUZlFrbnBNSGVINWRvajE4UkFhbDBWbi1JTnZyWUdGSzNYV214TFF0RVZNSnNhdkVEQ3ZRbjNOWmZ4b19Rc1dUbjJOV2x5U2NVYkZpVjJsY3ZGODF4N2gtZEkwblNvZFBqcHhYWDdtZUNzd1V3OHlNUTJHeHZ2VW1pcnRBSmRTdTZtOWZsLWE5VUdPVl9JeENPZERWOGpIUUZRR1hRM0ZaNEHSAbABQVVfeXFMTTVsclpzdmJJenRIUm80WmQ1VXZQWEY0ZEpHeGxUVXVjREVrejR1Y1J1X2RCY1FpbnRzZjVEa29sWGF2UWY5amhhOTh2SGt5VTlHX3cwV2laNkZ4N1duZENxcEF1U1RpajMyNzZ4WWd4Z3M1Y3NFajloNVp4X2VXZE81SldKX3hPcjBCbDBMZFlnTUlWNWhtdnRFNEwwLWg4WHhFSktIM01mUmJmencwa3U?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 08:43:53 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 16,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "texas senate"
+      ]
+    },
+    {
       "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race - The Texas Tribune",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU14dXVnV0lOVEhQczFfMzZyVF85SUpVWDVTZkNHR3drdG1xNFVoS2hQTkQyQ2NvNmU3U2N3anIyXzJQVmVrb18tRTM2VjktdEhKSlBFRC1Kb2xJVFB3OWxfTDFLWS04bllmclJEN2U2bkhaVmlEZ08yQ2hjZEdTaUk0cWFzaWJLMFZNaUZLakJrb280czJkaUlsN0dpajBHVkR1WmdzQUQxRFU?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 11:01:43 GMT",
-      "feedSource": "google-news-texas",
+      "pubDate": "Mon, 30 Nov 2026 11:00:00 GMT",
+      "feedSource": "google-news-race",
       "raceScore": 15,
       "matchedKeywords": [
         "talarico",
@@ -31,10 +82,135 @@
       ]
     },
     {
+      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 20:28:32 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "cornyn"
+      ]
+    },
+    {
+      "title": "Trump withdraws judge nomination after outgoing Texas Republican Sen. John Cornyn objected - PBS",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWW9jUlpwQnhMeWNhdFJRWVNzblJLNW9QNDRaQ3hPMjZrNjlkbDlEWTFKaE1rQWY0U3R5M0dxYnljbmd2X2dfZ2NMbDNrRDBIMDF2SjJhLXd1TWxKdWE2aDFwZmp6SS1mMk92QUpxZGxHbnYwMFhsRW0tR0JTSTNjMkNuejYwZHBheVJyRW9QNHFPUUV1eWRFZE1OWUU0akxUek9DSFpOR2JGVFRneTRDeTE0aFVYY2psV1JSSWxOcEZjVlgxZWc?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 22:04:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn",
+        "texas republican"
+      ]
+    },
+    {
+      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 03:44:16 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn",
+        "texas gop"
+      ]
+    },
+    {
+      "title": "James Talarico is hiring in Texas, including in San Antonio. Here's how to apply - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTFkVElGNTJzbWFyV1BGWWlHbW51cFRjUEU2RmtCUHVxTzVqNGtrRGc0R3RPZTBsLWRQd2hzbURVclVqUGN0Qk1nc1MyUHFEWlFubHZWRndGbkR2am5FazlaYkNVOGtnMENLT09UTkdTY2EyblpEODQtVm1uaUllMUhyLWxUZkdxbXZHazBJSXVYUGE3RmNXY2hlOTQ0Zw?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 20:55:34 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "‘It’s a Position for Brains Not Brawn’: Texas Locals Ridicule Republican Attacks on James Talarico’s Masculinity After 79% of Young Voters Backed Him - The Nerd Stash",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMlhudjY5NjNEendNdWZocWl1T3lkWHBqc09sb1ZDUHBCaVB2aW5KTk9NVjhLUjhiWWd1eVhaT2FfV21KR3BWeFA5NEt2aXYzNW1EV1Naa0dzc2czZVEzb3ZIWVB5ckhmSWpjTGozMVgySk1STloxbzY0Ui1QU1UwTHVaLVhkSHhGMFo2cnpIVVJPSjJWWHowYTA0dUlfMTF1Z3RvTndjeHJ6TjY1Z2kwb0YwSTRtTnBUY2VjVWRVczQwWWZDdWJQRnUtT1BEc1VHTVc3X0R4dV83NXdic2dfTGdIQjBwcTZRZFlRbmdrUnBxM0F3VzVCTjc4Sy1IQQ?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 17:30:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "Cornyn Reveals He Didn't Vote for Paxton in Senate Race - Newsmax",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0xDUl93RTFNd2pSdHNYdURpQlVWRFhVVjZ6UWdjM3pJUWoxTW5Xazk2ekhScVB5T3RtZXRQS0ViNE04LXRvU3FnVkhnOGVRYzNDU2hHa2xaYXdkSlpfMXVHM0Y3M1dJOGcyQm1TVW8xN1V3ekY4bWJqS0pzSjRXXzRlcVM0QzR1OE55S3ZR?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:29:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "senate race",
+        "cornyn"
+      ]
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico is hiring in West Texas. What to know - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWV0Tjh6TjFEREYtc3V1dHRhazRYakhFbHg1aUNyRS1qVkdIQTVwYk10UVdFOEp2LVg5ZE55YUNqeS1ialVCcm9saThiSWF5MktXdmJtQ3llbEFtLUJ5UVJMMVRKcUFJMkp0Nk45cTdkeW5rV09iWmhzQUdJbUZDeTVQTE9ldVdhZHl5YXZpNkNxM25m?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:16:14 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico posts jobs in 8 cities, Washington DC - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3V0ZlJGOTI4ZTUwWGFsbUpmUkpNSlZYOWJpNmZKd0xsZmxxVlFtcURhMVRlb01ieUkwLVMwcXR6cWhrTWlLN0FOR2draDZHaTc3MmVGakVLeHZnOE9DLUFsU0p0TW1DRUlhZmdOdGczZGY4NXljd2RrSjhfSnZjam9pdVJQc1F4MEgtWXp1dWVHZVdC?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:13:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "James Talarico is hiring in Texas. Here's what jobs are open - Chron",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0toQmpfNXp5TDlMMG9RQy1DVG1KRlNLeGhhbkpqTFppaDRaQmJPZ25XTW9fS2w0ZUhDOEh5SG01b09xeVdpQ3FOcEp0R0tsNnF1eG9vdkJpRkxqRm5nLU1kMUtSMEFhMWZvb0NDTVlKa1RyNkszTTlDSl9OYzI2YlV1RUtXTVByVWZfSEh3?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 17:50:48 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
       "title": "The GOP attacked his masculinity. James Talarico won over young Texas men anyway.",
       "link": "https://feeds.texastribune.org/link/16799/17543496/texas-us-senate-james-talarico-young-men-voters-masculinity-paxton",
       "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
       "feedSource": "texastribune",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "University of Texas cheerleader snubs James Talarico - Wonderwall",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQjk5bmRqay1mbmpfb09XNVJrcks0RHdlc250RkE2c0cwbmRQSWNpd1RaYTdOeEs0YUZzWkd0OWJhS0JxeklvWTBTOVMxa255bTMtZVUtb1NXVlcwVUZITzJxdXRhSGUwcmZodEExS0ttZTdaT1R5Sk5vR2NqRk9HQUpyS3ZDWXZxcURIaGRtazBxZ0xNZm1pTnRYOGNQNGpNZjdV?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 00:06:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "San Antonio TV journalist's arrest, James Talarico's girlfriend's dress topped this week's news - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEJYcFRXTFNXSjdvSnl1Nm92UjJnN1JXeDRvc2xjREdLVnk4Y29fc0NVaktoblpFS2dSdXpyV2FLVXlrYzJiS3JEYkNhMHFSVllDQzNzRkM2cDdUR3R0UEVmVE4zYzF3cmFoTnpOWVFTTXhheXVoZnRfcFZNYXVnbFpIeDB6bHItLTlLOWFoV2pzSWxYdTVQUHZnRTZLSUkxU1QyMnJjYw?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 12:34:43 GMT",
+      "feedSource": "google-news-race",
       "raceScore": 12,
       "matchedKeywords": [
         "talarico",
@@ -53,157 +229,57 @@
       ]
     },
     {
-      "title": "Texas Republicans spent billions lowering property taxes. What can Democrats do differently?",
-      "link": "https://feeds.texastribune.org/link/16799/17538207/texas-democrats-property-taxes-relief",
-      "pubDate": "Mon, 23 Nov 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
+      "title": "Talarico seeks staff for Texas Senate Office - KVIA",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dFbEZ6TjlveUQ1eHQ4T2xTdXJwcGJpanRwSW1ZSndQLTc5NmdVTmZfTm5CaVhzYk93LVdtdFM0QTZIMW8tUGVndHJMSmdMWUNZZ0VBRmZFX3hBSUlmb3lEMl94aXNQZ3FLTHpRYWpNNXhPN213Mm9nRE1ZbVlYbUZ1U0U?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 02:03:55 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "texas senate"
+      ]
+    },
+    {
+      "title": "John Cornyn urges Trump to let ban on hemp-derived THC take effect - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWRYN09uVDdxQzV3QXhLaVR0NlhiV2VnYXQ4TGVXakthaUhsZEI1MGRYQS1kcXk4aGFUQWpKaDhfYVE4ekU1cHVHMUlHLW9nckVCNGRROExhQXZQZDFnRXVvSmc3QUNicmZsLXVQUVduRVdSTXJOTjRTQktxeTBhTWFSNGY?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 19:35:16 GMT",
+      "feedSource": "google-news-texas",
       "raceScore": 10,
       "matchedKeywords": [
-        "texas democrat",
-        "texas republican",
-        "texas democrats"
+        "cornyn",
+        "john cornyn"
       ]
     },
     {
-      "title": "Texas Democrats Win Historic Victories With Outside Funding - Limapagi",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yNjltcTlidkpJQkNVa3VabXBIMnFEVG43Y2FSRmRzQnhsVXVjTW1JcW9rc2paSU5NenFlLW4zTUV4MjRmd250MEFtMzJtVFZ1dDJiNTJha1I3ZDJVbmlIS0ZjN0hPT2tSOHB4encwNTRlZzF0YWc?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 16:31:44 GMT",
+      "title": "John Cornyn holding up former GOP rival's nomination for Saudi ambassador - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmZQMldPT0ZkVUE5MjEwZkhTTEttUmc0QzBlRzBwLW4xVDI0bElRY2YtSGNlcUhHTzgyWkkxeW5fa21IY3BqaGxsT0NGQy1ZYXdoRjF5TGtJODQtS1Rad0IyQ1BGVWJfNjItQk1NSE5YNVkySUhKM0E1S2pSUXVuTVFwVXplRXFPNVFjQlVSaVNDWjIwRVZUYURvTXJTaE5GSkE?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 16:11:46 GMT",
       "feedSource": "google-news-texas",
-      "raceScore": 7,
+      "raceScore": 10,
       "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
+        "cornyn",
+        "john cornyn"
       ]
     },
     {
-      "title": "Out-of-State Donors Fund Texas Democrats Historic Election Wins - Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEM3BZUnk3eVg3TjVLZUpjYS1heEp2dFR6aG9ZTy1yaVZGY0UtUXBKbEFCZ1RVYkZfczVJMW5yVkFXNHRCQ3BueWxxMVpKNHZqOE10Qk5aWFFWdkxGQjJpXzB0NVhvZUpL?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 15:40:13 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 08:11:09 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
       "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
+        "paxton",
+        "cornyn"
       ]
     },
     {
-      "title": "Out-of-State Donors Fuel Texas Democrats Historic Election Wins - cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZTElad2hmRmpYNlZHQjhVN0pLSlpneXcwR1JWVHpJbWQzQlEwWDdMeVVCdmFISHVXV3Y5SGV6VXBnSm9Ra29KZWtkRXVSdkh2dU1KdVBMcTIyV3VsZjJ6V0pn?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 15:28:54 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ]
-    },
-    {
-      "title": "Paxton drops suits against two Texas doctors over transgender care as he prepares to leave office",
-      "link": "https://feeds.texastribune.org/link/16799/17536922/texas-ken-paxton-lawsuit-dropped-brett-cooper-transgender-care-sb-14",
-      "pubDate": "Sat, 21 Nov 2026 18:13:46 +0000",
+      "title": "Attorney General-elect Nathan Johnson says he’ll scrutinize Paxton’s tenure, won’t rush to sue Trump",
+      "link": "https://feeds.texastribune.org/link/16799/17546979/nathan-johnson-texas-attorney-general-elect-interview",
+      "pubDate": "Tue, 01 Dec 2026 20:47:36 +0000",
       "feedSource": "texastribune",
-      "raceScore": 7,
+      "raceScore": 9,
       "matchedKeywords": [
-        "paxton"
-      ]
-    },
-    {
-      "title": "Angela Paxton: Texans must tackle outside money in our politics | Opinion - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFpzOXNOMVVxbVdKUlpqeFRYRzM3cG5rdEk5enREaUhiYmptTW9NYW1hTnM4Q0xZUmc2WGJ3UmJfRmlFZE40YldrWHNDQ1dIWlB4Z0UwVnhaX1ZkQjNSWFBPWkZ0UE1pTEFsZWltVXNRMUNSNkVId0NrbEJnMGx5aDBTelFuNkVJZS1EZXJZX1A3NDBwM2h3NXRRWFVxaE80OXhMdW9heEhXbkU?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 17:49:58 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ]
-    },
-    {
-      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 11:36:43 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ]
-    },
-    {
-      "title": "Inside Texas Politics - KHOU",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0tfdXMxeVNub2pYYU0tMGI4S2lnampERkF5TXQwSjRQVGl2QVdFSVBlOGxOYkY4RGNqUVhuaVBHVzc4aTVaclExSHMxZ0JBVU9YbHN1S2pFT3dMQzNUZEdKamMzRzVQaWdoNnA3b0tiMUZaR2FsZG9ZX1lJbjJkdElheC1rc2NUVGt6NmlHUDRTOWtuZW1TWndHYzhSVnc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 11:20:08 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ]
-    },
-    {
-      "title": "Inside Texas Politics - myfoxzone.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHI2OUltUUJpb0VXaGRpeFNoVThreXZadnktbG1mU0JYanNDZlJ6ZWRabFhNSEtsREpiMWdEaUtLNUZfQXk4YlYwemN6LS1OZF9MN1lQczBEdURDVU9DWUhzbmI0aEUtdnExYVhFaUEtdDVKcFlReTF6UVJNTVZiTFpQRjNRemJVX0hMM1hpUkZBazlBS21BOUYyTGxUeUFmVERCRV9jV1lheGJyc3FPZA?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 20:22:15 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ]
-    },
-    {
-      "title": "Inside Texas Politics - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0FOWW44WlFaNjlMZ0hqMDNybTF0MzV1MFB1TTBtYUV2UUdjYU5oYmxFMFh6TENBakJFRVdraVVBb2xPT25QZXZLQVJybEFPSEtLVnQ1TGJSV0JIZXVLckx0cWhPTVRKVmtGVFJ2RVlLcjZMS3QzWFA3aUdJNWxNMmV2Zk1Cc191TUVHUTFVNkVMVDhBUUZSZEh6VTgxSWM?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 13:18:07 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ]
-    },
-    {
-      "title": "Dallas County sheriff signs ICE agreement ahead of state deadline - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDhNZjFMOEg0Qjg1R3dzOGJhd2swV2RJLXBrMkFxaUtkODBaZGVTTnRDcGhTOGR3REpHeEVvWEFLZU5RLTU0X2RTSlA4M29RWlFTNnU5N3cxS2FrOVI5OTRBTTZIMVFMQzdYY3pDaHhVQjlaTms4WHN5am43NWl5UDZ3S3N4RVVsekczV1NZUWNLUWwtbVpSNFJiTQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 04:15:38 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "dallas county"
-      ]
-    },
-    {
-      "title": "Out of State Donors Fuel Texas Democratic Election Victories - bsinews.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rTGo4bmJjWlJfNWZIVFFkeTNCRG5WU2Z2Z0xHQTAzbnhOSHNENWQxOVRZZU9tb3MyZC1ldzFzaTVHTjZYYmdhVk1WQ2pVUk42ajdVbzYzbi1TajV2TmFIeEtn?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 16:21:25 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas democrat"
-      ]
-    },
-    {
-      "title": "Donors Fuel Texas Democratic Sweep With Millions in Contributions - SuaraGarut.ID",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDbDFfRGJaU1E0dEZ1NUx4MGZQeWVjZzVvRzRUbGt6OEc4YWgyM0dVRkJZejBVclQySEF1Mm1hUlRHaWt4R0ZKY2NyUS05RnU5NGRYRXVNc0huZ3hwNUdadzhVM1p3a1gzRW04?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 15:22:14 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas democrat"
-      ]
-    },
-    {
-      "title": "Four Candidates Vie in Runoff Elections for Harris County Appraisal District - The Texan",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVlN2TUFkbERGX1gwRm1XcmpkNUJCQXBMU3d4djJkc2RQaHlPWUFiX0M5eEJEaWQxUnV3bDdWNEdVdHAwSzRhNVBQbWhXenVoMUtWUERNWmwzbVdFZmI2c2hEY3JnMTEtVjk0X2NnMGliUVB1eVRHWUpoVDhRMGNZQVlNZWNzMkRnQ1hfdnBTS0ttc3ZGdFFZNXdvWmZaX243NzZacUkyOUtHaVhFZVVkOEttYzVucnp0OFF0OEtPNmJYeFhLejBDck85WUw4VzBucmZsOUd6OTlERzlyTVNXd21jTklGVEVhWjVTbEJ2NnlmVDR0N2c?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 20:09:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "harris county"
-      ]
-    },
-    {
-      "title": "Texas Attorney General-Elect Will Not Defend Ten Commandments Law - Texas Border Business",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmU5Rm90eXpnQl9rZ2dva3dGMTRqZ2RqSDZIeklDQUVGd0hXMks5TGNpMElzUVVoNjFxTkJtTUFUdm5LX2hENkNjVUx6S1NxaFpMVXRpUUtJMDJ6eUpZaEY4TW1pd1pjY0xaNExyQkFfWE5PMnBJdFRDUXQ0a2dnUDlOdjhVRFNpZ0hzTnlINW9WSW9UeV8zeGNJVTcxR2s?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 19:24:34 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 3,
-      "matchedKeywords": [
+        "paxton",
         "attorney general"
       ]
     }
