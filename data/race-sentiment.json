@@ -1,9 +1,211 @@
 {
-  "analyzedAt": "2026-12-02T13:12:41.297Z",
-  "newsFetchedAt": "2026-12-02T11:09:22.015Z",
+  "analyzedAt": "2026-12-03T16:00:31.063Z",
+  "newsFetchedAt": "2026-12-03T13:43:18.358Z",
   "totalAnalyzed": 100,
-  "newThisRun": 12,
+  "newThisRun": 10,
   "stories": [
+    {
+      "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race - MySA",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2I2RGxoalcwQjVFblhwTVNzZExDbXlIODh3N3ZqbEJRQXlRaHc1Ty16UDI0SkptRXlCMUZXN0tsUUhwaHVmYTIwZkZ5SG5TR1ZTajRQOGlmMGtJazlEY19Kc2xka0pYc2VPSEkwR0x0anpaSFA2N21sdDNad0VpTnFJbDRnQ3RxSXQ4b0Y3VWFmdlZKUkI5M1BJUVA?oc=5",
+      "pubDate": "Mon, 30 Nov 2026 16:33:35 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "senate race"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-Elect James Talarico is hiring in West Texas. What to know - Amarillo Globe-News",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNODJOMm9FOTZFZDVhTlU5Mm1qcm93S1V0bHpOOHFYbUdmbHNCTm5pUlU2WDNucks1X2NGZ3FEX0RFQW5ERUUwVnh5MGxKZ0Fybk50QVJuWWJlTVJ0M1hfQWYtMnB6dHM3NFdBMUdPc3o1UnNvMkRwUWlHVmtoT3l0NHFkX1VGVXhIMy1RQ0wyNU9pX2NUWjk5VHByYjFlN0x2ZW9DNDQzbm8zd1JTbUpHVUYyWk9jeFgxOTdHSUNJcnl0MUstaHRCb2s5WHdVdDA?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 22:02:05 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Want to work for James Talarico? His team is hiring across Texas - KHOU",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWVKaUdUVDZXcWNZT0hUWE9DLUVkX2NDcGI1OTBwT3lvV1U0dW5nc3JSUXhreklyRHFnenRjMEYxTWgtdS1wLVdTeHV1Mk5DaFNEZk5XQURSUjkwUlJPNHhsNXRMZGdIVzBITWoyQzhkRTlVOGg1QV83bTFla3Q4RmdhUzZJQVU1ajhWcTc2VmxoS1ExamowYzlxT0tscUJ1YWdqTHBVX0hDT1lQZ3dqY0RnNTBncDFVbFBj?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 21:56:54 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected - NBC 5 Dallas-Fort Worth",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTE9rZUhURm5xNk1tNno2cllBR3BxSUhhaVE3cmkycVVRMTFCZTJ3YV83ZWxmUFpUakRfbnZrNFFMbGVPdm43T241MnhHdnZEOGotT0M5UmZ2NEY2WlFnUFhZWl9Ca0RuYk8xSTRWODNyZnBGaXBiQXdROVcwMDlGdnpSU1J1cXpkT2FERUE0bWxYY0ZZbTg0NjE2MEtOTmh6UXBocXZRRWtoVmpGY3dlSTRDUUpaVTJwNzBVLUIyM0ZLS1Awck83TWZnOHVvWDY5UE1GNnV30gHeAUFVX3lxTE5mRm91aXdTVzdYTXFQTEl1ZV9xZWRHVjZxUUpjcXBTUm9oZ2NWcFRIbWxCTzZ6ZDNxd28wZURFMmJqNnVON3dsRnVjT2R2THB2SmZ6QklCeExVT2YxZUtydXVXcHFjOGlnS0t0dkNEbmJhcEcxSkhhRDV5cUlUQzJaTzd1Skp6SVhXRGxNWEprdnZUemVheGV0NmVaOXJXaHo2V1ppODBFMW5jVTY1OE5GbEtzVzZMNjBqWGZTQnhGWmdRcklxM29HQ0t2a09uVHNLeFZwWkVjeWJTbmo1UQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 14:01:57 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats want to rewrite school rules, but some may not come soon enough for Austin",
+      "link": "https://feeds.texastribune.org/link/16799/17548368/austin-isd-takeover-democrats-gina-hinojosa",
+      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "texas politics",
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen. John Cornyn to deliver farewell speech Thursday after 24 years in Senate - Click2Houston",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS1NBU2IwdGxqM3dqdVVFQ0Uwb0htT3UyUWRaclJhVU8xbF9wTlVNSUJpdkFwaGJyR2g2d01ZU293V21JZzUtNGtHVU9Fdml6ZEZCdlFFMHZCMUoyWlZnWVNZZ3c2MFVUaTd4aXlEclNjbl9ZLXlPNDRlclRpdzJKcUlyWTNLdklPb2NWYXdZYl9Dc2NTMlk1cjhqaHJDUFphTTRjSVlmY3EzWVVsLUQ4RUtyZEpaVzFaTkZ6MzNDdlF6Sngxay14OXlYQ1B5TklHTFlJQk5hRlE0b3BlLVowYXZNSQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 23:17:39 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Is James Talarico flipping evangelical support for the Republican party? - Premier Christianity Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXVKNGpWaG5WVUwyeU14bHhIbnhYXzhvN294eGlwNXRySkR5c0x4YmoxX0Y2cURVaHhlc21rWno0TFhQMGZPeHpyb1lYNnVoVmZOVGJqVl9aWV93V3AzUHBNbnVKd0JTcmdEU25MTUFNTlhTbW4tZ1RhY2RtWnNCZjFxNC05TFdqNzJZcFNsVlUzNVJTTm9NQ1E2eUpOc1IwYS1BYzFQXzR1WmpVai03UVpPd09HdzdLZ0dCZXBfemFVd3JVRnVYblBFNVUtLWxm?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 12:24:21 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "John Cornyn is in his lame duck era. What does that look like in DC? - Texas Standard",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkZEOEdENENnMEI1RmdUZENJN1Qwei1lNF9pUzNEcDlFUVp3eUg4R0Z2eWdqdk9GTFk2d3A4WlQ0U2ljT3FMQW9aUHJ5N1pCbFlEdkpCb0ctSFotY2Y4YkF4MDIzSkxrcEtqNEVhdExBRHNZeW8ybzMtajJSUnFyNVdvNnBJdw?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 16:35:58 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "How to watch: John Cornyn to deliver final address on the Senate floor - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkhiYS1TWlVGS0JhRmh4UFNrV0ZsckE3OS1qdTZzb2hCSXpybWFQQmFGS3NpbHJEU0hnaEV5ZnhsR0xtUFZBWW1NTnRMWjFCNXpfLVBDUXpPWHEzbTFoZWQ4QnlJdk9GS0YwaWt3WkdfSzNNa1VDMEFPdmdVMXpyZnpOWTlwWjNobHpkWGRwQi11TXZJRjV5azJLUnl1Y3NQaW5WVkhuV2pydkhRUzFNLVJrOWxuNVFENjVlMXBZd1RKdzVfN2RnbDAxd3VKNWUyeHBZS2dQYXBENDFyc3lTbWdYdmVESTZ2Tk80ZlNQQllUQQ?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 17:59:36 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "John Cornyn - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMlRaRi1pMVVVZ3Vhb3k2TXNiQUFvcV9PbG02T0FxV3lRTUpSZUpROVp6TzE0T19lTURfQ2dxS0l2Wlp3eXFuZHpLakwxb09JMERTMXgzbkVma3lC?oc=5",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race - Washington Examiner",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFdzWGlLM2c0Tm1USDlLSEVrRUpKXzl0LXZPTGp2dGxVZzJBZHMzSVU1a3M0RzF2Mmplb2x0dTRoR2hMVVBZZ3o4cHMxY0JHN2ZWVUlmZUoyMHMzRmM5WHRtd0txQXdFT1VjTFEzb0pwMnRXOHhkbXUxSkM5SHVlRDh5VlY5ZUYxeEhIZ1hoWWw0MS1pVXZmX0J2V2J4MzZLbDNlOHhLZnM5aGtfTzJqUFZicUJVaHpqc2RqMXF6aUc5UkRkajY1M004c2pVeEk?oc=5",
@@ -1789,210 +1991,20 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Donald Trump and James Talarico reactions from Texas football crowds compared - Irish Star",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUk9PV3lzajBEWUZmbTFPM1FRc2VwNkN2enZzbFJsWGEyUzZmMGlYTkdpLXJ5Y24tV2xOLUIycmFCOFNmWERQODQ4QVVIbERMTTZUYkstMU96NWMzRjZHRS1KenVIUjFKMk1ZZnJ3ZGpYUXZ5cUh1dF8tbTVGOWdoVzBKQ01pbURLdnBIQkxxTW0zVHJrei1nODZwd0wxQTQ?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 16:40:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Compares Senate Victory to David and Jesus: ‘Time to Start Flipping Tables’ - Beliefnet",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOU2cxajVKNWRxOU04MHotY3VhSTBUZmw0U2JFS2NYY2xLc19HR0tpNEpCVVNNM09ObERTRlhsRTBnS0w3MUs0RDFQWF9Wb1J3eE1SMDJiMGFmczVGSTZ6NkxZQWI0UnYtalA1S2o0SFY0VGRKNHJUQVd3RVV1eklLems3SF9ZUldKbHhoMDVtSnRJNk5ydER5WlpOOTJUdnZUbWQxcW8yUmhaTlBCV2dfS1lfMm12UkRBM0F2MW5rT0gzQ3BrQ0lQdzFTRUdWX18zSlFv?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 06:25:18 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico's girlfriend Brianna Menard draws buzz at UT game - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTzZHRHNZQkxxRko5TmlERHFybW4tcU1oWThRS3Z3S3NQQTN5eXdjTjd5QUVrdmZ5S2M4Q1ZuSlRQcUtvRXZvQjcxZS1vd29OYjV1T09abEZ6U0hWQy0zSEl6SWdBZG9pMUpxclZZZlRsU3RFOVJEWVk3b2xVUFR3aXMzSFVSVDZTV09Pd3pqVkZXNnRxRkNmcHRONFFjRWpRaml6a3lpYnJjdmxIZnc1ZmNhZXF6WWZGbTVrcXJ1YzY?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 21:23:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats are about to take power in Austin: Here’s what to expect - Longview News-Journal",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWV2V2J6akJERk1ZT0lWVGVGdzRtZTVNc1Zid3FPbTJfMWJDdGY2UVRfSHdjX0NDemV2TFlzei1fbzBmVXVPWlFuVXRBWXVKT2ppVlV0S2VCaHhTc3hpbnF3OUh6ZW1HN2huQ0tBWTI0U1pIdTd3RzFXS1FIdURVLWtOMGEwb3Z4SnV3STFCSTlTMWhVTlVZNEhWRnZiZE1oR21TdFF3d3UwSTQ?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 11:47:11 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senator-elect James Talarico and Governor-elect Gina Hinojosa, both Democrats, cheer with their drinks while being surrounded by supporters at Whataburger in Austin - The Lufkin Daily News",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQS2hYUU1jYUJZTmdnb3BmWnRrTG1hNmxFRXl2cnJkZVpnUGtxMmhTMGp4aEJ4cEpaTUU5Z2h3VzFJcHVPaWU3Tmx5cURHT05QUV9wWFBsd0xPSm1BU2NBSjgxY1IwUzMteXh4OVVZTHN5cGJVdUV3eGhUUTRTNFh4MTk5VlJVZ2QwaUNoT1MtT3ljYmtYUUxUamVDYTZKN1NTc1JPT2NkbHBubTlBc3hEb2xhcU50d2lDUWFJME93Ny1GU1hQcEUwaldPb3BWRUd3YlJ2Z1N0RmotdEphd3c4VUhOdVZxRG9jNmF3Mi1ITi1SeUdKY1c2T1dxcDFrZWhMQ2dPTkJSZWp0MWZ1aG5LbWFpY2x4QlVtZ1FYR3lMdHZJaTA?oc=5",
-      "pubDate": "Mon, 23 Nov 2026 11:11:46 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas cheerleader appears to avoid photo with James Talarico - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZDRTSmM2UzBqa0JvVlRwM3J1VG9yYjJOTmFuT3BDN3Jod1RPRk5Cc0EtODlTc1VVVUd4UV9LcVhmOW9rTUM0empJd1Jwdy1JanIwTmx2RlBBeXo4WU5vS2RQcGpLRGFmVmpBZjEyQS1XSkFiQ3R1MkJMdHpua05qS3luVTVKdGJtZU5qUUltYXdFYlBMbUFpay1mSnRUd3puSDB6b0RlaGk?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 19:17:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ted Cruz and James Talarico Unite on Space Academy Bid After Election Clash - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFE4eXVxNGNQUFpsNGNBZXRIM1l1cjRMamFnRnJ0N2ZjTWt6ZWs5a1hVd1NGXzh1cnpUVEJfT3ZuRFR1cG9HX0VKR0FNUXJWR3p1RE1KVFdBY3F6Xzl5VHZiUUhHOEZaUmdiNDBYblFqel9ZbTV3ZHZuVlhNUkltSGJoTEFNTkR5?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 23:12:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico, Ted Cruz unite to bring Donald Trump’s Space Academy to Texas - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEtiemd0Rk9uVUN5b0hENWVOdTYxamlJT0IzMFJBdjRVdkZUOEJzVHJKWGIyQWs3a1NmbGFLSnVCUklRbVBQdjRqYi1hUnphSzByQUNmOHgyc2pfdHY2aU1kcVJWcU96a0dLLXlTcWh2QTJhNUFEaFltMEdRSVVLSlZRY3BsRnNodWxBRUVxX3FKWUFQNnE2OFpJcHg?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 19:39:31 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen. Ted Cruz and Sen.-elect James Talarico back Texas bid to host the new US Space Academy - KXXV",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQU3poM01VdENTT3JMTW9QcVJBM01ncUZqT1Nvc2h1Z2RIM2lMb05hZnpDWW1GNEFtU0MtellLYmlDamFTZGdWMjU2TmZvaGZIaFI5MzZ1ajVKU1QwMEtPR2xDeTdTT2RRNmV5VTBfVHJyc3g5dG5uM3l3V0MwTnQwYS1Lb2d5M2dNbTJuRnpnY0RwS3NaOXlONVI2SlhaYklIc05uRUlqZGpCQzMydmJkbmJqd1VNZ1BGdHNDZkJmMGVoTkdV?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 17:19:36 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "In first show of unity, Cruz and Talarico endorse Texas bid for new U.S. Space Academy",
-      "link": "https://feeds.texastribune.org/link/16799/17540862/cruz-talarico-texas-space-academy",
-      "pubDate": "Wed, 25 Nov 2026 16:46:04 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W48": {
+      "talarico": {
+        "positive": 6,
+        "negative": 1,
+        "total": 31
+      },
+      "general": {
+        "positive": 4,
+        "negative": 0,
+        "total": 35
+      },
       "paxton": {
         "positive": 0,
         "negative": 6,
@@ -2002,16 +2014,6 @@
         "positive": 2,
         "negative": 0,
         "total": 4
-      },
-      "general": {
-        "positive": 4,
-        "negative": 0,
-        "total": 30
-      },
-      "talarico": {
-        "positive": 5,
-        "negative": 1,
-        "total": 28
       }
     },
     "2026-W47": {
@@ -2026,9 +2028,9 @@
         "total": 2
       },
       "talarico": {
-        "positive": 2,
+        "positive": 0,
         "negative": 0,
-        "total": 13
+        "total": 5
       }
     }
   }
