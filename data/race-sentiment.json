@@ -1,9 +1,111 @@
 {
-  "analyzedAt": "2026-12-04T08:54:17.049Z",
-  "newsFetchedAt": "2026-12-04T08:28:52.451Z",
+  "analyzedAt": "2026-12-04T17:48:50.216Z",
+  "newsFetchedAt": "2026-12-04T17:20:55.708Z",
   "totalAnalyzed": 100,
-  "newThisRun": 10,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Ken Paxton Drops High-Profile Texas Lawsuits After Losing Senate Race - Speaks Media",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW0taEp0LXZITDRBV1dwQWtDa3ZuY2dVTWRoSm5GeFI2RUhBb2J5N1NUcWFPTE1ZNjFxY0t3b2VwNGVSSElDS3dFaG1rU21DcE1nTF9GNmhPQjgxS08xbUNkVW5TdDF2cWFqbTlDSVh4dk5fcC1NN2U0MUJHMC1WYjJuRF9FN3dZWTFEQ1p2T2owdnlwNzN4Y0xQcnY?oc=5",
+      "pubDate": "Wed, 02 Dec 2026 02:30:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W48",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office",
+      "link": "https://feeds.texastribune.org/link/16799/17556201/texas-ken-paxton-lawsuit-dismissals",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office - Click2Houston",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOHRueEN3aUF0M3dLZDU1SkpqTDBQU2lycU9QR0RmdElHZks1RmxQSmVjRUQ5U3JINkstc19VdDkyR0pueWJfU09mS0FXSWZ3QWFnSFBFZWxjdjhqa2wxcmlsZnhvUUM4b0IzYUN6VXlQLWh6TGFPclJqTzFoQVlld1FPampEUjhsWkRUVDZnbDF2RFVIODF0djNKMXlkUXdxWFgxanFtYlEyWldHVEVuTVk4dEcxVm42LWl5MVJVWkJqTUtOcjFzUHZHNGZNNVJNVDBJR09NUG5BdHVKUGtZS3QyQVVpa2pKSEVj?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORnI1UjVfZ0JVLXFGU1JUNFBOWW1yYWdvend4YWpENmJiU3pMUnBNcFU0WTR0d1JvQUVJR3pZcDFheUtaNk5qNl90VHVOdDVWZ0x0a0ttckFJaGNFMmVBUVlWaDdiWUdMdW9uc0VOYUNBZF92cEl2Ym44M2dCS2ZxV3lR?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 11:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘Do right and risk the consequences’ | John Cornyn says farewell to the Senate after 24 years - KHOU",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUNFSnk3RkNlTVI2NjU2UHpzY0ZIWGM0R0xHc3RicFBkWjZzWUFibURiWjE4RzJrbGRuejJFa3hwcFpjZkV0N0JVeUZubTNUM3NYQ1RXbm45c0IzWHB2bUh3RER5MERhUjZQdmFaeUtfcVVNWHY5dEtoMDNJaml1aG5wSHVTMlhmN0prXzNYSEVRSHJoSWo3TnNLc2NXck5pSkJ3Nlg4Qi1uVDJOb285NA?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 01:15:58 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Sen. John Cornyn of Texas admits he didn’t vote for fellow Republican Ken Paxton - San Antonio Current",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUZXdVVfaTlkQ1pEdFpqVEpfNkk2TENTbzh6WHZ0akhsdGFFVHJmV0ZOUWJhejl4cjltS1NtVEc2NS03WGFuaF9DMGh5bmpBRVo0Tmp2ZnQwQTQ0SFFhcE5mZjhsb29ab2luS2tlbmw3dXZ0RnVuLWkzZkdNS2QzZnNTek1DOTQ3aVRMM2JHaW96UzRfWnE4TExVbDBfdVNGUXY5aXJtYkNsZ0RkTDJqSDlFbHFLSzJOdkJvcnd3?oc=5",
@@ -1906,127 +2008,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "A Texas Senate bill could make it a felony to officiate same-sex weddings - Advocate.com",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDcVhNMU9VZU5tUDVvVDYtSnltanRoMThabmhhNEY5UktCZzdXQnV6Mkk2U2VnVFYtUjlKbWxpTmVvdGVkQjZSMU5BX3poSHpZUWlhYTJmek5pUUcwSk5RSG5ES2Nvc0JFZzI5dTRB?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 19:14:48 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas senate"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton Drops Lawsuits Before Leaving Texas Office - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONHR2TVFZVGdsVEVRRHluVjBLbXBXd0RwY2VVZVFGdG5XVVpBSFpjaUVheUxuWlNkbWlZQ25icUJwQjdqZUduM2tHeDBZeElmU0tWSERkeXUxVmtvMXhwM1BGQ2FYQ09XNkR5TFBSSElWVTZCSm9DY2hORlhBV01lV1VuWm1FLUdJX25YRUlTZ2Z4cFJsbjdDek5B?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 15:37:42 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas’ First ‘Risk-Limiting Audit’ Supports Talarico Win - Texas Scorecard",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1I1WlgxU2ZCQUZjMDVTVDV6SmlROXVTUTRYY1czOWloVDZ5SGhzWFJuaHUybng3dzNiRFZhanNpc1I5bVJMOTlJLTgtRDhNeGVVWUcydmNOLTNKZ203TDJZWTRmRTh6ektNTXZtZjNaLUhqY3M2UkhSOWFFNTZpZDZuZmRaa2VJZ3puV28tTlk?oc=5",
-      "pubDate": "Tue, 24 Nov 2026 22:48:57 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: The 2026 Turkey Awards - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbHNYNkhYRFFEd0FBQ3NZX0NOcWo5MnVBRzVkRVJYMGM1MllVdTJNN0dHcTVZaGlRbHM0czFJazd0VU5xUkxJUmk2UGJCblQ2UGZhYnlRX3RwbWQySDAxcWZWbmJhdkFUYVVJRFA5WllSbV9aSjVuV01BazJZZ1Noem1teWV0ZWVJWnhuOTZ3cV9FeTBIaUFCblVrNDhJYXBGRGtEaFRkdXI2bGJ0VkVzWldjQ0x5MXZRZHdsSFJZY3IyRE5vdUNGQV9rZmdacDBlT05JSHREaWVSQmc4XzJhMkNseTJ6MDMzZUdn?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 15:56:41 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics | The 2026 Turkey Awards - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVUlaamp2SThHbl9YdDlVNTIzRUdkX0l1WmxGUW00VnVHMEFsM0dvdC04cG5qdmJ4QzNKa1BqZ0JwNkxoYzduS2p1cnRaZWZ5bXNjWnlyeWxiVTk0eUt2TkhYdUxGdWN0XzNlX3owaFhHSXNjSzZSejFyQXhMYmg3aFY3ODlHOGwzU2ppdEpnZVpVWFFoREc5bEZVTTduS0FMdlRuUUlNeUVfV0MycDBvbGtWYWF2UWMtb2lPQ3lXcG1COWNkQzlnNkUtcWdUVWVFQ3p0OXJLUlZoYm11ZzVkbkFXRlRvYWVQNzBpVmZR?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 15:19:55 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
-    "2026-W49": {
+    "2026-W48": {
       "paxton": {
         "positive": 0,
-        "negative": 0,
-        "total": 1
+        "negative": 7,
+        "total": 16
       },
-      "talarico": {
-        "positive": 0,
-        "negative": 1,
-        "total": 2
-      },
-      "both": {
-        "positive": 0,
-        "negative": 1,
-        "total": 2
-      },
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 4
-      }
-    },
-    "2026-W48": {
       "talarico": {
         "positive": 6,
         "negative": 1,
@@ -2035,12 +2025,7 @@
       "general": {
         "positive": 4,
         "negative": 0,
-        "total": 34
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 6,
-        "total": 15
+        "total": 32
       },
       "both": {
         "positive": 2,
@@ -2048,21 +2033,43 @@
         "total": 4
       }
     },
+    "2026-W49": {
+      "paxton": {
+        "positive": 0,
+        "negative": 3,
+        "total": 4
+      },
+      "general": {
+        "positive": 0,
+        "negative": 2,
+        "total": 5
+      },
+      "talarico": {
+        "positive": 0,
+        "negative": 1,
+        "total": 2
+      },
+      "both": {
+        "positive": 0,
+        "negative": 1,
+        "total": 2
+      }
+    },
     "2026-W47": {
       "general": {
         "positive": 0,
         "negative": 2,
-        "total": 4
+        "total": 3
       },
       "paxton": {
         "positive": 0,
-        "negative": 2,
-        "total": 2
+        "negative": 1,
+        "total": 1
       },
       "talarico": {
         "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 2
       }
     }
   }
