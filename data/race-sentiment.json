@@ -1,9 +1,71 @@
 {
-  "analyzedAt": "2026-12-05T17:50:35.189Z",
-  "newsFetchedAt": "2026-12-05T17:25:44.729Z",
+  "analyzedAt": "2026-12-05T23:55:12.801Z",
+  "newsFetchedAt": "2026-12-05T23:25:11.248Z",
   "totalAnalyzed": 100,
   "newThisRun": 3,
   "stories": [
+    {
+      "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSnZhY2tQNXFfeWFQTUI3QmdIbldiS1E0cG15RmxjZDNma2t2c0VOUldIRUwxcFg3NmpiMmNXOG0zTExFamR1X0FqRjlfNzJBcnpyYU81dF9aazlGTjZhVVh0cThxOG5GXzdBTTdHNnFudVZGYmliTTJtVGZla3FMYmU2eXgzMzdyWTNaRWN5SXR4N1Jhd1ZhbGJSY1QwZTFEZlZVbm1PV0ktekl0alk4UVk4NzR0dVdPb1Q4R1BYWkl1a2hjdkg1UUtXWW1VOVRYb2kycGdYTGQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:58:03 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 16,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "texas politics"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico leads Paxton by 5 points in new poll of Texas' U.S. Senate race - KVII",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQajloNzU5T2pzTmY0SnRPRFpzUDYzVkppQUNPUHdURXJnNndXdWhhSTZDX1ItUmZObzJPU2VoaWdQTEFMaGkwdVhXN0ZkOS1LTzMwbmREcWlISGJFZ2lEUktmZGJrY3NRODZnTjhhM3lrUy14MmpRWW9zSDlvSnM4T0ZrU3pQYjNjWTVnMzE3a2ZJcWlWc3U0bTlSdVdUd3p2UE5RSURPdzJRbW9vVGlNRUxlN0s3MVJyblhjU0NVS2o3aXQ0MkZYeVdscw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 15:39:41 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "How Texas is already breaking from Ken Paxton's conservative agenda - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamNPTzdYclhPVjFjSVRnRWx1aE9oNlBpSmR3VjJHT01STm0tQXVmOTVaemR4c1AyTmc5Y0lsMlZ2X1hqbm5KRE1uRUhfcGRMUWE5eldPc3h5TUtKX0lZTXVBMjVBU0h2VkhsLWFUNVh2N0N4R2hwQlJYd3BPLTROWkdheXB4WDJjbXdHWEhNRjVFUk5oYnV6eUxn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:08:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "John Cornyn says he didn't vote for Paxton, slams Trump after GOP losses - San Antonio Express-News",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYU9VWkNOb0hRZDhMaU5sMVlTaWRWdlkteUd2d3VCUlo4a2RSeV9NdWJEckZhN0FnUG1faVlMM0hON3ZOVHh4U2JwcHFSQm9ZMmtaMkRzTlQ1MG5la2xHOU84eWoyT0RRT1hBZnVQOEs3S0c3bHZkQW9zbG5VOVA1aUxhdU9TTUZsUkVNNjB4dTEycE1xRUZDYXhuUjhQLU10aWg5UDFxTURicUNEOXc?oc=5",
@@ -1973,65 +2035,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn, Cruz Clash on Senate Floor Over Nominee - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdW5hVC1PSHpUVlE4bURJVG5DdHdQM0FSMzlwLW9INnJnb3oyZnVYcC1vdDE2aWtGNTIyUVNEN05SR0VhcVg0c1Rlb1VLR0tYaGhLN1FIVHJJZmpvVnhSUlBUc1VISklWeVRmbGdHdlhGT1ozT2UxNVRBUXlkUkt6NUJQcm5odXhMR05tTm12RHVqcHVlTWtn?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 14:17:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Democrat James Talarico flips a US Senate seat in Texas - KRGV",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV043cXc4SDZweVY0aTJnbUg2bDhNcW5XbW9SZjJ4NlNpVE9KWm82UmJVRlJ3NTZIUTg5WmRBNFNOOXRYdW01dXI4SE9ZemU2X1VIT2lRcjJ2dFUwZzhXZFdqUnVxUGpJcy1reWZQNmhBbmpqWmQ2M3Q2WGxsRmloaVlLODU2emU5M2FyYw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 04:29:32 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "The one thing James Talarico and Ted Cruz agree on - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlk2Szh2ZHZXNFlxOWdZV0ptSUpfQW0yZFE0NlVuZm8tMjJHcVdNaldQZks3My1wQ0lPbWNYTDllYjBoOEhBUjRoMWg3TGt6SlQ3ZVBWSkMybWZfTlJ5WWd0RVpsVDNXQTZGbkYwLUMxZ1lnZGlqV1l6M0lnTVRZSDZEeXZnZXRHa0VieU9wTXBlNlB6b19zMG9IM1VSYUlL?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 17:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -2039,12 +2042,12 @@
       "paxton": {
         "positive": 2,
         "negative": 6,
-        "total": 11
+        "total": 13
       },
       "both": {
-        "positive": 1,
+        "positive": 2,
         "negative": 1,
-        "total": 6
+        "total": 7
       },
       "talarico": {
         "positive": 3,
@@ -2073,12 +2076,12 @@
       "talarico": {
         "positive": 5,
         "negative": 1,
-        "total": 26
+        "total": 24
       },
       "general": {
         "positive": 4,
         "negative": 0,
-        "total": 27
+        "total": 26
       },
       "both": {
         "positive": 1,
