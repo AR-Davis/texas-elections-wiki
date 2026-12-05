@@ -1,9 +1,224 @@
 {
-  "analyzedAt": "2026-12-04T17:48:50.216Z",
-  "newsFetchedAt": "2026-12-04T17:20:55.708Z",
+  "analyzedAt": "2026-12-05T00:46:22.461Z",
+  "newsFetchedAt": "2026-12-05T00:03:33.092Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 10,
   "stories": [
+    {
+      "title": "Texas Senate race heats up as Talarico, Paxton court voters with 10 days to go - KVII",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVdZbjZEVlV1YXhSRFF5Q2d0bjhuQm9lclhhc0F4eERWb0VkRHRCdVkwWU1LNFpucVFDTXBjalVqTWNiQzBmci1kREgwbjRJUFpJbjFvbXROVGNZMUlmTG9BaU1BcmdRaEZuVDRaSnJuMnlaTTYwNDdDdXFLWmVQenB2RG5zVENKVk9xdlE5MDhkMG02VW9kNUttaXlVWERrTUkwcTdyVGlrc3BhMmpjQWVBVmFDQTlLWEFlLWZVMGhzam9BS244WQ?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 19:36:16 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 26,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "texas senate",
+        "senate race",
+        "texas senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Tracking the money raised and spent in the U.S. Senate race between James Talarico and Ken Paxton",
+      "link": "https://feeds.texastribune.org/link/16799/17383612/texas-senate-talarico-paxton-fundraising-spending-money-donors",
+      "pubDate": "Mon, 20 Jul 2026 20:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 26,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W29",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Tracking the money raised and spent in the U.S. Senate race between James Talarico and Ken Paxton - www.kera.org",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNW40Sm0tR2lCQ1VodENSYmpnZXZoZmpKcnN0dWowRFNaZkNESGphektnQldCbHRDRjJJVjJZYndWeDVuUEFETE5iX2VzWGF4bEdFRkZjYldTU0FvRkd6dFVmazBTeEg0aFktSEltV1F6ZTdMc0xBWHZDcHI1OTVMVGMybjN2bFFuTGxKenZfS1o5c1dZbXFNOGpITVVKUlVVUHNxWDVjT09ObjJteTdkMTM5WkdLMDFVRWstVy1WdlBaLXpuR1hRaw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 18:42:10 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 25,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico flips Texas Senate seat, ending Democrats' statewide drought - WXLV",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNMGd6SWRtWlVpdEpvOFRrQjhVQjQ4YlVDeFZDWEpqMmxhbGNfR1JMclZMV0dvYXdMNjlrREZlekU5RWhXZDdxUzl5Sll6cUlXYUVPMmZsb3YtRkdDRHZfU2Y0akN2Q1hraU1VUG13ZG16ZEFLOVJMWXNhUlM0V0tneEtWV2RUOE5oOGFSZEcxT0Vmc1FCV3hCdUhULTlrbFoyYkpmZzdkUWktVVNmcFUtQmRJY09raEZOdndLaXptVHkycEt1MURxejVXS21ySE1hNDlJU0RoekpzUkVfbnBTbWt5aXp6WXJDQmE2ZDRmN2JYOG5mVkRBMmhNcXZxdWNvSEllYjlva2E3VTdfRjhnR1pUeHYxVVZmN0hFX3ZPVTBPWG9ON1pJR0VXMXBMc3VrMW9oTXRvRTY3WUFfZUgycEhvamZJb05jbXM1b2F1UUxkeElBeHBiSA?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 12:32:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 17,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas senate"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Trump heads to Texas to rally support for Ken Paxton in high-stakes Senate race - KVII",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSVpfc0w5Q0xBenBWY1hZMlNBTFY4TjlTbFpJcXJiWUJObjQ4VEo3eno0LWE3RnVKRWQzd0IxUFYyVllRbFBGM2R3OHNXWjZheUVMR2VUX2RTTTJ4Nk9mOUlFQXZoUVhtUFhYY2tBNUttcWxPX2FzS1VMSldPOXdDQW5mRE9DRnZmSVlJd2JYd1UycXd1c3J0STZWdTVBV0ZHSjZmeU95VjJtRmRGa0xCN3Atd2dNUU5fTHdabkpYQ3d0Y25kSk9qZXZDVXdscHRFQzZiLXhBZUxySUpMWDgw?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 02:06:31 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Trump heads to Texas to rally support for Ken Paxton in high-stakes Senate race - KVII",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbVlwbzF6ZmlhYWV6SDRubW5nRk9OeWNnbnlRVnlKSmJrUWJ2OFRySWpyWmloYlFHZWxKa20yNFRzSmxONjBLU2Jfei10SDQ4Tzl3WGpiRGdqd3NuYnY2R0VEUm0tOE1vQUpDMHZQdFVRVnhfWmQxcHU5OVliZFpGOFhoWkZaWDRxSV9wQmZLRWlZYlJmVnFDeGZEY1dvNDVWTFRaZTE5U25veDF5MzVTcl9oenhxRmU1WHBnbjJ4TlpHTDBaT29USUFtQmliTngwMTk5dW9WZGp3MVNnUk84?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 21:10:28 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat James Talarico appears on ‘SNL’ following historic Senate win in state - WXLV",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNSXNONHJXTVh1TjU1OUdaYUdJNW9YYXBHdlh1QW5zdTVhdmIzRkRUWG9qZGUwQ2gtNXV3alFYQUdDMU03U19EN3I5Y3dydmp6aWJlUEQxU2I4X2lyWjBsdEw5ZDhJVWRZMkRwbVRTVDNoVEJfaDN5NENKYThMS2hsZEFTb3pxYXV4Wnh2WlR3cGNEU0FlcjNDN2ctZzNydWI5UjJGTmRhWV95eVBKZmt3TEdKYTNnNUF5VnVuRWxQeWlHZ3pqNGFWa184NWhOM2tRX2ZTZXlnOU1FdU9ISmpCdkl3M09GWk4yeFBycjA5cU1ac1loQkloSHlOVnhMUWpncGMwMnp6cHh6OF9Cd0tyZ01RaWV4bnUtVkNMR3VvTnRMUHJNTmVleTRxZ0RDWjVSSGdnV1hfXzQ0TVRqSnpBQ3EyeDZkRXBvM1RodjdRSkVtVXZueThJZ0FoSlpIMkItd2ZkY2loVGk1YmJodHAtc3k5X0xLdTh4UDV0MG1SUkVRa0RvSnV5VjJnZm9HSlhLUVh5N0l5NWZ4SWhLREFzWTRscXRET3ZmR1VYX3REbjlWdw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 07:13:12 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat James Talarico appears on ‘SNL’ following historic Senate win in state - WXLV",
+      "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxObDdtYzBCRWVwWHZGLXJERGc0M1BzN29QNjJuWmFvajN0Mjd1NlVkRE81NW5yYXNwbGF0ci1nR0d5RVh6dVo2T3c4U0xXTlY3eXZ1WWFwMDhBT005S3FOYXFMODN5U0E1eTJRUmpIbjJpNHlGS2lVbFpVYTEzejZXUVUwSnliYWZuTHBlb1cxVjhZMDRyVVI4U0dsMmNnNHRFNDBBcURkYUtQNG9lazlLME1FaWduQmdjZ0ZjR1NvQzhLcG10N0dxLXVmQkhEZnV5SWQ5d2NTWjA0T01YOU15blJiLXlLR2RRSUN4NnczWExHdnJSd2RwaElHNWlFcEhrYlA1Z190RXkzc21WdmZxVlFxNHZsWUZVUHptODUyTkZLQU5Zald3SlUxaTRCLXpaZkhSQWF0TzdqY2dQVjlwc0R2WTNDRnpoLUZsX2tDV2JWV3lrTDNGWUxhUEt6T0dBOGVFUXZYaElldC1FRGt0RHM2SXRvaVRhSk5WN1U4RHR0RThrWlkzclZCXzE2RHVKYzNGN1V6eFdoMHNKY2dDNjhnOWx4MHA0NndpSlZMbnVzZw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 03:40:39 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Paxton vs. Talarico: Five things to watch in Texas' tight U.S. Senate race - KEYE",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkNwb0xlVVpmQkVjYW9EQUxZUWYweEtMZWRMcGQ0b3VZS0JseUFsWjNzSUNrbWZSazB5OFlRUGJ5amFSV3EzMktBT2hxcVlMSmF1ZXI2ejFqeGpZeUhtVnZVM2RaTXZ1bVprYmtvVndVQnZ5OWxERzQ4cWhvMWltUzktNjNYaGFBTW05N29QZEJCbkh0VURGUm9zczhLLTZhaVRPUDlDekhrbVI4akd4dFhFSGpMMVE4enc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 03:29:52 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico Net Worth - Celebrity Net Worth",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDlVYWd6VThjN3M5Q3MwVTdrM210VHROc3hvMnlaa05pSUtuY1JxNDZKSDhGMDF6c3pmZkV4eTNLajdCOTNsampRTExlZmxCSnlVVVplOXpIN1FZNlZ3TnRIMk8zeVNITlpKNllpdkEzWGFlcmhpNU03dXk5QUNVRkJCcnhzRWx0VDVKX1NUaVhGMjg?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ken Paxton Drops High-Profile Texas Lawsuits After Losing Senate Race - Speaks Media",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaW0taEp0LXZITDRBV1dwQWtDa3ZuY2dVTWRoSm5GeFI2RUhBb2J5N1NUcWFPTE1ZNjFxY0t3b2VwNGVSSElDS3dFaG1rU21DcE1nTF9GNmhPQjgxS08xbUNkVW5TdDF2cWFqbTlDSVh4dk5fcC1NN2U0MUJHMC1WYjJuRF9FN3dZWTFEQ1p2T2owdnlwNzN4Y0xQcnY?oc=5",
@@ -1812,247 +2027,58 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Helen Giddings discusses her 26-year career in the Texas House, the state of Texas politics, and her - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGF5bkhRSU5yc0xzZ3hobUFaMV9PSlNMck4tSk8wa1FvM2lZOTdkdktNNDVEYU1wYThIaXV2UUJNajNMZUJhcXBXZmVzRWMxcEdjVExUSG4tWTEtRk9jM0FUSjBHelhKQmtMcUNXZ2pQeDFONkJOcmV5emF1WG5tQ3JEVFczczNabG5yRVpQa3NCMkZuTUxFZV9NNVlnbk1RYTI2a0E0ZDJJNHdUdkd1UTEtbU5pcVdMRGpOQ1lzYUpzR2dsZ2xVZ1dSVHYwT3hF?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 20:31:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump blames Paxton's midterm loss on drooping eye - Wonderwall",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX0ZsbmRqQ0NsSG45Z3pvNXR3OGpIMWdiUEFYUmhvd1paRE5EMS13TERubW1LWDNGNktlcGdTdlV4WWRfWmR3R3M0amVnYzNrYmp2QVdvVnAwRElHOFg5MzRwWENRN2lOYlZwZHk2VzBxUGZLTGZpWXM0R01GRUVXWlJWSFI5TFJINmprcUdsMUdma2lKajM0Q2Q0MlVXdjMzOXNPWmdYSm5jdw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 16:52:56 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Who’s leading Texas’ U.S. Senate race? Tracking Paxton vs. Talarico polls - KABB",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOc2FzZm9RbmswTHZWRTE5ZHAtQUdaaVF0Wk1ZclNKb21IenN6YnpWeTNnejZvUWwtYjVXNkR1TnRxSEpqS1BoUVNpaFJXY1g0djdqSE5Eal9pTlY1aHZmOFJ3SG5BdUE4Z1R6NlJhSmNraU1sRkozNlRBaC1LUFJMMm5ibHR2dGFncjlERlVsTjJJTXJxZnhCX0dHb2g2eTVsVDNpLXROc042b29WaHdINU1KRmZSLVBhWUlkV0ZiNFY3Tmwzem5ZUDFhMFFSeng4cHM2cElLRnRtblVVcXBfMkZ1UWt4dUFGWmx0RFowWnd6LTl6OUFGZUVUM2w?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 14:07:07 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "senate race"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton quietly abandons his MAGA crusades after humiliating Senate loss - Raw Story",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKWVUyZG9mUTduQW9sRm1pQWFEckhhOXBNZmZleVhEbUZQN3RUSlpQaERLQ3lQeEw0YU43Vmt1SEJEQ3BrRHAyd01oeHRkekZTR2VZbTduTHJlZHfSAW5BVV95cUxNdFlrTHdKbUJDQi1SNVVvX3JEYkxuTlczckQ2ZV9HRHBlVlAzdkwtdjNGWndHWVhzLU5iUU5tck1CSk5tajdnVmhDVktNNjNkLW1hYXg1Nl9NMm0yS3RDQzhDaU1NcnhlZU9qZGhpUQ?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 21:29:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Top 3 things to know about James Talarico's girlfriend: 'She is my rock' - Christian Post",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1g4LXZ5NEhBZUVVRWFSWUllUU5rZWFkMURER2ljQWhXbmZnX0pXdk9PaTVJQ3RkTXlhSHRfRVNNU1NPSGVJSC1oVEVZY1dZUDlFQS1NaE9qU2JEa0hnRjRnWjFJQ3Q3YzF6SjV3NGJwbDM0bjFxYjR3WGlEc0ZqR3pVaUxNV3EtdEM3Z3NDdGlzUXZPRjk3UjdZcWg0MDZ2NHRVR2tmelY?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 11:02:08 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats are about to take power in Austin: Here’s what to expect - Tyler Morning Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTNSbmM2clpGREV2b2tVZWEzZEJuOUxpSFpYWDVEWnFPYkZ1c0dmZnhqSUFKZWhUanJvbHdxRDhDTEJMbUtFRjVVSngzSkZNbVlIVWtxRVd6VVVhczVhcXl4dVZvWklqTlVUbjV4N1hweUVEMF9WczBNU0pJLUpITnkxb25lWnJ5VmNHMC1XS3BqVzVONlVSdmtJRmp5cFVScmYtWlFqemo?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 11:11:19 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cruz, Talarico back push to bring U.S. Space Academy to Texas - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEhVN242NjI4TjQ2N1lhV1FhRG9KZHAzZklKMkJGek9BSE9mUktPeVlva3lPSkNRa3NxNlZXU2p2VHdFd3A1aV9GYXpVN0g2ZGowWlBHOUhOSW14czlDMkJOclhkal81dHlUQTcwMDRuR2NmclBEeV9hYndnTF9XLW9yU3F3WUpMZHVqN2FEbEMwMUpzdjFwSnlUeWVPalVsLUFtQXl4WUNhc2txM3dDdmJieEtNaF9jWVd6WjNEV2E0YXdmWFFmM3pFeFBrejBBWDlvU21kZw?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 00:36:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico joins Ted Cruz in campaigning for the US Space Academy to be built in Texas - Just The News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZllrNWFJX3lqUF93a1RlVURUbmlGdnhVV0kycjlIdjYtRjRRdWQ1a0lzaklKRk92VFVJX0NoajVZLTB3Z3ZKSThvWGU5eFN2NXEyY2txNWVSUlZvbFdWOFpqMGQzTEVOYW9ONHFtQXBtamRnMHl2OGtPYk50NFllU0o2bXJRbjBVNGtUSm5BRlMtSDJBdEVUb1RoLTZNbG1ENVk2Z1pxVVV6cGpmZ2pRMw?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 23:14:38 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico, Cruz push for Space Academy to be in Texas - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2Z3QzZkWWZDaDR5aXM5YnJzM250RDhERzV4YU9FdllKSFdURi1mejlEYzQxS3kwVnhvcWJxRHZvR0EzRFl0OHMtREJyaXU2QUl1cWVENjNneWZyb2NFRzN5eHQxQXpkc09kcExjMF9rVHhIdmdaZjdDS0tsZFZEczFJVTlBTXV6OHBDVktPMnl4TFXSAZgBQVVfeXFMTlRPWHEweko3RTd6c0oxNjJkWFVwMDRfVVdQcXJfTXhaaHZyWWRBTnBNZ3VuSWhaaXlrTUFFX0RtWDdEZXVHUWprOUJmajZQelJEaTY1VGhtSWlRQ3F3RGZEcVFMVVZVSDFSZlNKcVRXNHNxdENRTGRUWFVfSXJWa0hQc3JYQ3NyNG5ieDRhNHg2aks1ckpFSHY?oc=5",
-      "pubDate": "Wed, 25 Nov 2026 22:16:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats File 10 Bills to Repeal School Choice - The Daily Signal",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0xvTGIwcmU5T1hyblh5aXJJeTNqWlZtZlZXT2I5ak1MLW9vVXhaN1MxbU9pbC1sQldjZlZNSjE3eVpVbmdiZzlBWE5acUsxTVNVTlR5OXpmRXp1V1hFR3pHbURYV1FOOGRiYkdxY0ZnYVNLSHE1ZVUtWjczWXJVUldfT3dCSFljeHc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 18:00:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
-    "2026-W48": {
-      "paxton": {
+    "2026-W49": {
+      "both": {
         "positive": 0,
-        "negative": 7,
-        "total": 16
+        "negative": 1,
+        "total": 5
       },
       "talarico": {
-        "positive": 6,
-        "negative": 1,
-        "total": 29
-      },
-      "general": {
-        "positive": 4,
-        "negative": 0,
-        "total": 32
-      },
-      "both": {
         "positive": 2,
-        "negative": 0,
-        "total": 4
-      }
-    },
-    "2026-W49": {
+        "negative": 1,
+        "total": 6
+      },
       "paxton": {
-        "positive": 0,
+        "positive": 2,
         "negative": 3,
-        "total": 4
+        "total": 6
       },
       "general": {
         "positive": 0,
         "negative": 2,
         "total": 5
-      },
-      "talarico": {
-        "positive": 0,
-        "negative": 1,
-        "total": 2
-      },
+      }
+    },
+    "2026-W29": {
       "both": {
         "positive": 0,
+        "negative": 0,
+        "total": 1
+      }
+    },
+    "2026-W48": {
+      "paxton": {
+        "positive": 0,
+        "negative": 5,
+        "total": 14
+      },
+      "talarico": {
+        "positive": 6,
         "negative": 1,
-        "total": 2
+        "total": 27
+      },
+      "general": {
+        "positive": 4,
+        "negative": 0,
+        "total": 29
+      },
+      "both": {
+        "positive": 1,
+        "negative": 0,
+        "total": 3
       }
     },
     "2026-W47": {
@@ -2065,11 +2091,6 @@
         "positive": 0,
         "negative": 1,
         "total": 1
-      },
-      "talarico": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     }
   }
