@@ -1,9 +1,110 @@
 {
-  "analyzedAt": "2026-12-05T00:46:22.461Z",
-  "newsFetchedAt": "2026-12-05T00:03:33.092Z",
+  "analyzedAt": "2026-12-05T08:53:04.450Z",
+  "newsFetchedAt": "2026-12-05T08:16:34.627Z",
   "totalAnalyzed": 100,
-  "newThisRun": 10,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - KLTV.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmJhU1FtcnZZMEJ0WjdxMVhza1hIcDVPdTlsUWZXU3VFdnl3dXdvZXpwOVlIc29rTW5ZQm5QVmgwVC1uN010NnpETUdOZmVLOHpXWm5ZNmd4VEFqLVFkbWxJeDlBSWJwMEt2XzZUYmpNbDNhRGJrQnVXVlB6WC1sZDBhMWowM0U4NFRNMmI4REZ0bFViUHdEa3hjd3ZsUXF2VGJoMlJualZoRHAwOEE2ZENWazRpVzg00gHMAUFVX3lxTE54VWFhRWZnSHlwRHllQWs1WTBkaFNpX1RGZnRNcHV3RHNKMFlmcDRteWZQeVlLa0dkbGVDMnRuWlp5UUhyZW9vNEp0SDJhdEp4V2c3QXhUZVJSVWxpLVdjSVVJemtObTh0eW04Nlg3dE8xUmlHbmtuUTRjV3hwUlVYcEdScEtmcGpBTTd2N0dpVFA2WnBOUzc1YWN5UTRJNjhyeXFKWHNCM2YyZEtsNTU3ZGxOVlpjanI2Z2xtXzdITVRGVW1OaVJjU2ZTNg?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 00:58:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 16,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "texas politics"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "How Texas Is Already Breaking From Ken Paxton’s Conservative Agenda - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0VKMHJ6X00yajVUSkdpYkV6clFXQkZ6WWtYRThZcEpPV3F5cGxneG1Rcm1CQTIwRG9sQlNRVmo4ZnVMZ2I1OHhZeG1DR19Rb3lUR3hBY282bVk3Z1FoUmZISWphM2E4NWlSR2FfM2UzMVFadGlONDBncHpEUnVYd0Z6WFpjRXNxRmsyZEJza2ZpVFFxQm9ubXRPd0d4MDNoa2c?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:08:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office - Houston Public Media",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORnNsREVBYXhBQ3R4azR1NjhKS3FDWUNweHNkZElZZW5ZN0ltcW1xQ1BvV2JNNDhNNEliMDF3TVN0Rzh4VC03dFJ3eW5BbzhlZ2FOd2t3NUxlRXVRbGh1aGV6eXhycEEzZ1NDMzFtNm9kZjBPTEt6V2F4MWsxZ0hTTndUV0NQeUZuTGZWbjl5TGxoc3dYX3QzaWtTMFlESXlHbVB1SlpfZG5KbzVlQzlvd3pvNlVJRVROcC1DSXYyd09NUWZLb2NFNlNzOEEwSG9neTNkT3F5MnRIdDBHZFNfTWxfSlpJakZIUnVZcGxhZDlXR1E5MGZfUNIBgAJBVV95cUxQa3AxN2k5WFBIZTZtMFU4Zm9QaTQ4UmJHRE1zMWJETDFfd3ROTjJxNmxJV2h5LVQ4VkJYU3NiYUNNLWxvNFBENUxzSXNya3hmUW9UR3c3NTFna3dkU0M0NHVpd2h5Q3JuVTdIcklrZ2w4U2NvSzcxYXdnNVhUbkNlWDJNZzRCWWlnYlc1S2V3YkxCQmJuVzRoT013MUptZHdoN2YwRW9BeGJDOTRtYk5oTl9rWVJQR25rSS0wOEx1TEtKel9OYk50TmpEYWk4TnpwbDh6dmNtdHVXM3RlcFFHdEQzLVV5NDFRaV9ocVRmaS1MVHBnZTFSN1NJNGJhU2Fp?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:15:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn, Cruz and Abbott join with Democrats Hinojosa and Talarico to press feds for Texas border money",
+      "link": "https://feeds.texastribune.org/link/16799/17556616/texas-border-reimbursement-cornyn-cruz-abbott-hinojosa-talarico-letter",
+      "pubDate": "Fri, 04 Dec 2026 21:31:23 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Super PACs tied to Schumer spent $41M boosting Talarico in Texas' Senate race - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnRSUUlJa1ZxeVZndTQtRlY1RVVyTUNtNkpPN1VsVHpvUmtIZDNsR003UENVbDZ3YWJvcmNqYkd2SFlvNFFRY2ZIbEFPQ1pIam4xRFAwV3RYRDlzaG1rTlZxUDdZZTEzNFpUNkEtbDMtTDRIZEt3bmN5czAtZ2t0UklkbzU0TmZzdlU3WENrLU1YTXUwdFdFTXhvWWNjNWlWZVFkbVVpNA?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 17:39:50 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "senate race"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senate race heats up as Talarico, Paxton court voters with 10 days to go - KVII",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVdZbjZEVlV1YXhSRFF5Q2d0bjhuQm9lclhhc0F4eERWb0VkRHRCdVkwWU1LNFpucVFDTXBjalVqTWNiQzBmci1kREgwbjRJUFpJbjFvbXROVGNZMUlmTG9BaU1BcmdRaEZuVDRaSnJuMnlaTTYwNDdDdXFLWmVQenB2RG5zVENKVk9xdlE5MDhkMG02VW9kNUttaXlVWERrTUkwcTdyVGlrc3BhMmpjQWVBVmFDQTlLWEFlLWZVMGhzam9BS244WQ?oc=5",
@@ -1929,122 +2030,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "In first show of unity, Cruz and Talarico endorse Texas bid for new U.S. Space Academy - CW39 Houston",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WcU52d0h0ZUFyajVXYmEzUTNPY0RFaGZSTUIyajR6SDZGZ0ZHakdESzZ2dnNzRkstVG1telotbUswd2wtQVRwWUFucDBXOWlBTEEtTjZHaC1jUW9fQ1g2b0NmdlRTTmVfZEc0c9IBckFVX3lxTE5DeW1jNnJhV0wzb3RHVVJFSVJZVDRzVXVncUlzZlc2Qjl1Q1ZxMTRWSnZvVFlsdnN3LURWaUdLdW5fT0R0ZS1TTkNJRVFXdkVhVXhfeFlxTmtvd1FJVjMySkp5akJDTjRwRHNUTVNQdmVnQQ?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 17:04:47 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats Plan To Loosen State’s Abortion Ban - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRzc2XzNsbDY1cmtHNFkxMEZvZTBDMHlTMGlWVEFKenZJamhjam1TR0VOUVZQaF9Cd0xKa3JDRUgxMXBUd2hwNDJoZGRrRHpFRnlJdTJibjM5em9IcGRENXQxM3ZsWC1rTXJ4VDMzV25Sclh0SkhkSmpPLWdjUkN2VWlVODhyaU1jY2VR?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 10:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton drops suits against two Texas doctors over transgender care as he prepares to leave office",
-      "link": "https://feeds.texastribune.org/link/16799/17536922/texas-ken-paxton-lawsuit-dropped-brett-cooper-transgender-care-sb-14",
-      "pubDate": "Sat, 21 Nov 2026 18:13:46 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "State dismisses lawsuit against Latino voting group Jolt Initiative",
-      "link": "https://feeds.texastribune.org/link/16799/17536631/texas-attorney-general-ken-paxton-jolt-initiaitive",
-      "pubDate": "Sat, 21 Nov 2026 04:21:37 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas drops abortion pill lawsuits against out-of-state medical providers",
-      "link": "https://feeds.texastribune.org/link/16799/17536632/texas-paxton-abortion-pill-lawsuits-dropped-california-delaware",
-      "pubDate": "Sat, 21 Nov 2026 04:03:05 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W47",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
+      "paxton": {
+        "positive": 2,
+        "negative": 4,
+        "total": 9
+      },
+      "talarico": {
+        "positive": 3,
+        "negative": 1,
+        "total": 8
+      },
       "both": {
         "positive": 0,
         "negative": 1,
         "total": 5
-      },
-      "talarico": {
-        "positive": 2,
-        "negative": 1,
-        "total": 6
-      },
-      "paxton": {
-        "positive": 2,
-        "negative": 3,
-        "total": 6
       },
       "general": {
         "positive": 0,
@@ -2066,14 +2069,14 @@
         "total": 14
       },
       "talarico": {
-        "positive": 6,
+        "positive": 5,
         "negative": 1,
-        "total": 27
+        "total": 26
       },
       "general": {
         "positive": 4,
         "negative": 0,
-        "total": 29
+        "total": 28
       },
       "both": {
         "positive": 1,
@@ -2084,12 +2087,7 @@
     "2026-W47": {
       "general": {
         "positive": 0,
-        "negative": 2,
-        "total": 3
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 1,
+        "negative": 0,
         "total": 1
       }
     }
