@@ -1,9 +1,71 @@
 {
-  "analyzedAt": "2026-12-05T08:53:04.450Z",
-  "newsFetchedAt": "2026-12-05T08:16:34.627Z",
+  "analyzedAt": "2026-12-05T17:50:35.189Z",
+  "newsFetchedAt": "2026-12-05T17:25:44.729Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 3,
   "stories": [
+    {
+      "title": "John Cornyn says he didn't vote for Paxton, slams Trump after GOP losses - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYU9VWkNOb0hRZDhMaU5sMVlTaWRWdlkteUd2d3VCUlo4a2RSeV9NdWJEckZhN0FnUG1faVlMM0hON3ZOVHh4U2JwcHFSQm9ZMmtaMkRzTlQ1MG5la2xHOU84eWoyT0RRT1hBZnVQOEs3S0c3bHZkQW9zbG5VOVA1aUxhdU9TTUZsUkVNNjB4dTEycE1xRUZDYXhuUjhQLU10aWg5UDFxTURicUNEOXc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 17:38:53 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico leads Paxton by 5 points in new poll of Texas' U.S. Senate race - KVII",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUjNWWWY0WlJUaGRvY040WllvQzdWWEJBUFdYR3NxVFh2ekVuMHZ2NU1ySmNrYktCRE4xdjNjNEozd3V3QTZ1YWhnanBILUtPSWtzLXdORUF4Q210MUNRckZjMDNaUjBheGdwcU1Jb3U3bjJ2NXItZWRuZG9YM0dwTThTNjI5dURaN3FCaVVrX2hNNXRXWUF0dmtVanJCYUtMVkJyQkxfN2ZDMjlLWW84dU9qTEZwWEdOSDAwWVViUDdBblduYmRtRkdTdw?oc=5",
+      "pubDate": "Thu, 03 Dec 2026 15:19:42 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "senate race"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office - Houston Public Media",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQa3AxN2k5WFBIZTZtMFU4Zm9QaTQ4UmJHRE1zMWJETDFfd3ROTjJxNmxJV2h5LVQ4VkJYU3NiYUNNLWxvNFBENUxzSXNya3hmUW9UR3c3NTFna3dkU0M0NHVpd2h5Q3JuVTdIcklrZ2w4U2NvSzcxYXdnNVhUbkNlWDJNZzRCWWlnYlc1S2V3YkxCQmJuVzRoT013MUptZHdoN2YwRW9BeGJDOTRtYk5oTl9rWVJQR25rSS0wOEx1TEtKel9OYk50TmpEYWk4TnpwbDh6dmNtdHVXM3RlcFFHdEQzLVV5NDFRaV9ocVRmaS1MVHBnZTFSN1NJNGJhU2Fp0gGAAkFVX3lxTFBrcDE3aTlYUEhlNm0wVThmb1BpNDhSYkdETXMxYkRMMV93dE5OMnE2bElXaHktVDhWQlhTc2JhQ00tbG80UEQ1THNJc3JreGZRb1RHdzc1MWdrd2RTQzQ0dWl3aHlDcm5VN0hySWtnbDhTY29LNzFhd2c1WFRuQ2VYMk1nNEJZaWdiVzVLZXdiTEJCYm5XNGhPTXcxSm1kd2g3ZjBFb0F4YkM5NG1iTmhOX2tZUlBHbmtJLTA4THVMS0p6X05iTnROakRhaThOenBsOHp2Y210dVczdGVwUUd0RDMtVXk0MVFpX2hxVGZpLUxUcGdlMVI3U0k0YmFTYWk?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:15:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - KLTV.com",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmJhU1FtcnZZMEJ0WjdxMVhza1hIcDVPdTlsUWZXU3VFdnl3dXdvZXpwOVlIc29rTW5ZQm5QVmgwVC1uN010NnpETUdOZmVLOHpXWm5ZNmd4VEFqLVFkbWxJeDlBSWJwMEt2XzZUYmpNbDNhRGJrQnVXVlB6WC1sZDBhMWowM0U4NFRNMmI4REZ0bFViUHdEa3hjd3ZsUXF2VGJoMlJualZoRHAwOEE2ZENWazRpVzg00gHMAUFVX3lxTE54VWFhRWZnSHlwRHllQWs1WTBkaFNpX1RGZnRNcHV3RHNKMFlmcDRteWZQeVlLa0dkbGVDMnRuWlp5UUhyZW9vNEp0SDJhdEp4V2c3QXhUZVJSVWxpLVdjSVVJemtObTh0eW04Nlg3dE8xUmlHbmtuUTRjV3hwUlVYcEdScEtmcGpBTTd2N0dpVFA2WnBOUzc1YWN5UTRJNjhyeXFKWHNCM2YyZEtsNTU3ZGxOVlpjanI2Z2xtXzdITVRGVW1OaVJjU2ZTNg?oc=5",
@@ -1970,84 +2032,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "John Oliver Mocked Ken Paxton's Sparse Rally Before His Senate Loss: 'Please Don't Leave' - OK Magazine",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zQnZWVmU1a3d5TTY1ZmtqMUlZYXRXTWJ3bFNQVi1Cd0RwM1I5emk2OU5Kd3dBYmhGLUFSU1l1aG1BOHFDXzBmM0Nnd1hDRzBTZW9mTjR0UDBFNGVLbHRia2Q3ekJ0OXUtbTIyY1Z2Ynh6bkc3dEJfTE04SnJMTnM?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 12:12:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.333,
-        "negative": 0.667,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton abandons multiple cases as he departs Texas attorney general’s office - CW39 Houston",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVpEbmRpREw2bERPZFhnQzhka3Q1VV9wY0J6NElIaktpLXE3RnU5akxUV05ycDQ0YnVycVJmandmbHhQTzc5UzBKU05hemZjWHRrcllnbF9rWE1TbGF6WFNMVzJ6YkJpdV9MUC1qRHlldV9ZZ1FFNkJPbXAtVVZuc2duWXFJUWZsdTFELWpWUDVIN01iUFhRSWZNWjZqZ0dybVUxR1lPMWxzcjdl0gGsAUFVX3lxTE9ZWkRuZGlETDZsRE9kWGdDOGRrdDVVX3BjQno0SUhqS2ktcTdGdTlqTFRXTnJwNDRidXJxUmZqd2ZseFBPNzlTMEpTTmF6ZmNYdGtyWWdsX2tYTVNsYXpYU0xXMnpiQml1X0xQLWpEeWV1X1lnUUU2Qk9tcC1VVm5zZ25ZcUlRZmx1MUQtalZQNUg3TWJQWFFJZk1aNmpnR3JtVTFHWU8xbHNyN2U?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 10:32:36 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats File 7 Bills to Raise Minimum Wage - The Daily Signal",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZdnJHcXBGSzU5cWFIMC0tYjJkdFo4bEZXcDU4YWczR0JMVXBkWmd5NjRZY1dZRVRYQzUyUWlYSzFhY3NDWGFFN1RzWm5YMEhPT1Vjc2NJZndyaVVoREl2ZkFId0FaMGoyRWtYdEI1RVVfeHZsQVhQRVVCWFJFd2s?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 15:00:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
       "paxton": {
         "positive": 2,
-        "negative": 4,
-        "total": 9
+        "negative": 6,
+        "total": 11
+      },
+      "both": {
+        "positive": 1,
+        "negative": 1,
+        "total": 6
       },
       "talarico": {
         "positive": 3,
         "negative": 1,
         "total": 8
-      },
-      "both": {
-        "positive": 0,
-        "negative": 1,
-        "total": 5
       },
       "general": {
         "positive": 0,
@@ -2065,8 +2067,8 @@
     "2026-W48": {
       "paxton": {
         "positive": 0,
-        "negative": 5,
-        "total": 14
+        "negative": 4,
+        "total": 12
       },
       "talarico": {
         "positive": 5,
@@ -2076,7 +2078,7 @@
       "general": {
         "positive": 4,
         "negative": 0,
-        "total": 28
+        "total": 27
       },
       "both": {
         "positive": 1,
