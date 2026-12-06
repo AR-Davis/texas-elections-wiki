@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-05T23:55:12.801Z",
-  "newsFetchedAt": "2026-12-05T23:25:11.248Z",
+  "analyzedAt": "2026-12-06T06:45:44.624Z",
+  "newsFetchedAt": "2026-12-06T04:12:58.058Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "State of Texas: ‘Do right and risk the consequences,’ John Cornyn bids farewell to Senate - KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUcyVFlQUnpHMW1mTHd0Y3VBOGpIUnNSZ2dNTF9ORnFUZGdTMFp6bHd0MFItbjlRdVl4cllzT2hvVF9MdWtmX2lXdTR5WG9zY0hwVU1KWm9ISlNra1BIZ3R4bWUyY3BsdGx6RUhGcTJZUVoyRDE5US1iUEVTX2l0eTlsSHlnM2xRb2dpT3J5QVVDZjFkQkxTTmxHenE3YXhHa25HbDBtNVlvbFh4OXF4dmVkb1BvanFaYVhFT2JjeTdDZkdRRWdra0RfZWU0bVpMWHh6ZVhoZw?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 21:14:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "EAST TEXAS POLITICS: Louie Gohmert on U.S. attorney nomination and whether he voted for Ken Paxton - NewsBreak: Local News &amp; Alerts",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSnZhY2tQNXFfeWFQTUI3QmdIbldiS1E0cG15RmxjZDNma2t2c0VOUldIRUwxcFg3NmpiMmNXOG0zTExFamR1X0FqRjlfNzJBcnpyYU81dF9aazlGTjZhVVh0cThxOG5GXzdBTTdHNnFudVZGYmliTTJtVGZla3FMYmU2eXgzMzdyWTNaRWN5SXR4N1Jhd1ZhbGJSY1QwZTFEZlZVbm1PV0ktekl0alk4UVk4NzR0dVdPb1Q4R1BYWkl1a2hjdkg1UUtXWW1VOVRYb2kycGdYTGQ?oc=5",
@@ -2016,29 +2036,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico, Cruz push for Space Academy to be in Texas - KWKT - FOX 44",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVGlyb1kyV0V1a2pic2t0cEdrU2oxa0d5RGIyaHZRUDhjQVp3U2ZyZEVsOVI4WEwtTjdRNGhqdmlKdzQ3Zzc3LUFvLVRIRmxZMkZHQVQ5WjExOUxrLV9Bazl4U2l6bjJsZ2ZjOVZ6ZHoxLUNrbUo5ajV4UHFEM1NIaWNSb0EyNnY4SmpvWlc1RW9pakXSAZgBQVVfeXFMTjMxZ25XUmtjc1ZEQS1xeGhLSlZhQ1hIYjNXQlNOTE9vN3dkRjRqbmp6XzE5ZHJOanEyYTAwd1ZvclplTC1xQjc5RU5sTGVndkxfd2hVTW1pVEpoYlliMExxUE80WVN3QmJfSk1GdktfcFY1NGNUZlloS0ZnUWoxU3p4N05aa05seWhqd0FKOFA5N0lHQzFsblQ?oc=5",
-      "pubDate": "Sat, 28 Nov 2026 20:32:32 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
+      "general": {
+        "positive": 0,
+        "negative": 3,
+        "total": 6
+      },
       "paxton": {
         "positive": 2,
         "negative": 6,
@@ -2053,11 +2059,6 @@
         "positive": 3,
         "negative": 1,
         "total": 8
-      },
-      "general": {
-        "positive": 0,
-        "negative": 2,
-        "total": 5
       }
     },
     "2026-W29": {
@@ -2076,7 +2077,7 @@
       "talarico": {
         "positive": 5,
         "negative": 1,
-        "total": 24
+        "total": 23
       },
       "general": {
         "positive": 4,
