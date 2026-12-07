@@ -1,9 +1,108 @@
 {
-  "analyzedAt": "2026-12-06T22:52:36.238Z",
-  "newsFetchedAt": "2026-12-06T21:42:29.382Z",
+  "analyzedAt": "2026-12-07T04:05:48.109Z",
+  "newsFetchedAt": "2026-12-07T03:11:14.981Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 21:21:37 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn, Cruz, Talarico, Abbott, Hinojosa Call on DOJ and DHS to Release Border Security Reimbursement Funds - Senator Cornyn (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFhtSlJoZ0J5cV9rcWVQQXVMTE9icWhzeTFraFJqMnVFTVQ1OVRidU9aWFgyTmxfSHQyMkhpNjVhTURYbmNERWlBOUdtbF9RcHBSQWNiajZtcTltN0NRbW10OVoycF9mVDhndTZYd3hMcXJpeXpnRDBwZUt6dGFFVHAwTHkyNnpYNGpWVkhPVzJGa0NzQmVnRHU5Vld3X29SamVucS1vVjNaUzFVSm80c0M2ZU8wNFBTaTVRbWdrMUxzR2RjeHB2cnU3UDZtSFBHeHRoVFZB?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 04:01:58 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Farewell To John Cornyn, The Lord Of The Swamp - The Federalist",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDFkVDFDSXQzTXZvM3ZwLV9pY1hrVERVVzVYMDBmYlVycnJSU2JROTR6UFl4QVJCUE5IVWZOQW1GZUhXUDY5Yk9YSTVleVdmbVRMcWRtZHptWk9ORW9fWW1RZ1ZFdnhBa2xtMGRtclZhbHBZd25tWVFMWWY3alU0UE9tTlppUmZrOG9V?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:25:13 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Standard for Dec. 4, 2026: How much of Greg Abbott’s legacy can Texas Democrats undo? - Texas Standard",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0eTJ0Nkg5a0kta1hrR25mcFlYeFhXa3hvSFp5eDQycTYwdXBPT1RQWUNKZ052VWhRNTZveTJOZHhwc3drS2xBdks1MTQyWTdQQlo2NG5naG1jSTZaUXp6QXBKdVk5NUpRNmIxZGc1eFpoc1c1dXRqeEg2eUFoN1E?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 21:03:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: What comes next for the city of Dallas and the new Mavs arena? - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSUtSOWRvSUo4MXhOa01BM1pzMlFHWW1rR0dKbkEtc3Bwa1ZFOXh4V2xWSTkyYW41QnNWM1ZhclFXRkVmS0UxemdKNGFkdm9ISGdJaS1vZWJBUzRGZWpjVE9fZkFGaVZmRVhzYlRQNjFMSVBqaW4td3kyMTBsSlVUTnRRdkRyR2Z2VVNwNTRobFptTGZVbE02WHB3WUFyTWdHYkhTRzA3dDBDUGNpcUZHY3VLRzZIazhkNnFiZ0NzMUhzR3NJY1pGNTFrTDNyN1V4dUZzLXRaOFVaQzBvOUFrZ051X2cycjk2dW9jZFM1T0dvQ1BVR3NOdTAwc1pLM3hxMzFmZHVBRVp1WmNaUFhHaWhSZUVHMGk3VFQyUzMwZUZ5dw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 23:59:16 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Here are the high-profile lawsuits Ken Paxton has dropped as he prepares to leave office - KXAN Austin",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdVgtajF0VklCNkpXZUtiZXo0OWloeTRGbURZbExkazR6R2l0dzEyZ0pZSXdxRzI4WWNNRnBuMnFMUFJESHZidUtBY1FuMU13QTN1SzhIcGFwX0RhTkNRRU9DQVlCZUhLc3dSbms0T2lFMEdkSDhBTllhRTZ3ME10dW1TUmpzV2lFVVBMclVTWGdOaHBaaHNqQS1YSEk4VVRORWtZUUlYQzNoVUhyOWpBdkY4d2wwWjNncEdmeHlTM1RGbDN3UHd4VkNR0gHPAUFVX3lxTE5rbXhaYlM3X3ZLSlNTcVVjUTNaLVR5WFlOMjk1YUZPcHdXOUwxc3RVZWZUb3MyMEY2YV9IYjE0bDF3ZF93M3lWSVdSS01scmlqaXVGb0RpWEluODc1c19EcldBQTBleHVHTjhFR0VsQWp1VzVUdk5XMVdfbk4xU1dNSjl1LWJxaUZhSzBIR25wUm1OcnZUdWZYTTdNdWJjTEU4Z3dpVElEQl94MDZ5OHNVWmNMYTgwaFQ1YlNHV1VTdE4wMmFlRUJXb2ZJWVRtcw?oc=5",
@@ -1934,108 +2033,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Elon Musk's Record $474 Million Midterm Spending Couldn't Stop Democrats, Including $212 Million on Ken Paxton's Losing Texas Senate Bid - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvNzlYLXdWN0FCaUE3MW5QSnZReng5S0FSUzZ3Z3gwWnEtM21vcVYwMEFWenlrQi1xX2RZb3NBS0JFMENjZE1Id3R4V3dXOTVsUlFVOWh4WDdDMWR6YTUzTlpZV0l6WE5sOEFBTDVWQnVLZzF5Vlpxa19QV0FTZw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 14:09:42 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 17,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "texas senate"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump allegedly blames Texas Attorney General Ken Paxton’s midterm loss on his drooping eye stemming from a childhood injury, recommended ‘a doctor down in Palm Beach’ who could help: ‘Wouldn’t you get that fixed?’ - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNNmN0YUVvZ3VTU1Q3eXVzVUZGWm5CNUlfSE5hZThSckFBdHpxMHRSSnd6dDc4R2RHTXdhYXRRampxLTl4UXJWWWVMVThVbDE2cU5FM1RlVGFOTGpmbGxQaU83ZWw1c1B4Q0FYTTFhREZSTnoxZm5aWHAzbXZMMjJyZXY3emxoQUo4SnE1ODF6anZfMXZPYXdmSkluTVpMckFCak5UT0R6NHN3ZjV6TEwxVnFZQ2pBV1VkOHpoYmtEUVh5OVlIeW9YUVg3WERlOWNRVkxhRVpsVzFIc1pzQTQ5dDJBOHBMaW81ZkNBWEJzLWZ3TWw4MmJweE43SUJ2WHJFbE1zYmpkaVB3Mktfa1A5bGVFaXd1TkhiaGJ4SDZpQ1U2d2pJS0lBUWtWbUNLRDRpdC1FaVZzNHNvQWxfXzRRMm5WYkhZNjc0VEhndDVMVnk0dmtqWVRORGJFdGxCeVdVdC1wN05mSm1tVHR0WVJCTjZEdUlVRW1FeWprLW5QbzFCZw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 17:08:45 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "San Antonio TV journalist's arrest, James Talarico's girlfriend's dress topped this week's news - San Antonio Express-News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEJYcFRXTFNXSjdvSnl1Nm92UjJnN1JXeDRvc2xjREdLVnk4Y29fc0NVaktoblpFS2dSdXpyV2FLVXlrYzJiS3JEYkNhMHFSVllDQzNzRkM2cDdUR3R0UEVmVE4zYzF3cmFoTnpOWVFTTXhheXVoZnRfcFZNYXVnbFpIeDB6bHItLTlLOWFoV2pzSWxYdTVQUHZnRTZLSUkxU1QyMnJjYw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 12:34:43 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico &amp; Girlfriend Brianna Menard Make Rare Public Appearance Together at Texas Football Game (Photo) - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRFhId2pzYVc5RjB0WXgxRUk0S09NMDVCTXlvNGtTcUdGOEwwR0JTLXJCb2ZrN1A5dG1PNW5RY0lWMF82ZFNNSFMtUmtxMFpSYzJreEFaRWNjQkk2STE4cy1fNFM5UDIwMC1fM0l3MFhXTDZ5RnBnVFdqUTltb3NwazhnWG5NTm1pM2p1QW9iOGF5Q29Sd1VEdTkzRUprQ0loYlRfWF9aLW03UlZrTndqbTBDWDVFcmRBZmp6TWE4U1pEOEl5WmtzUTRrejZaTXc1dHJ3blB5ZVBtSXNRUXRDaGtRdUtKZTZfWE0yR1Z3bmkxOE5xbThLSHdBdw?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 07:59:26 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico takes the lead in TIME Person of the Year odds - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ0tqZU5NMlpXSFNpZkJQT3RQbWV1dmpBZDIxajAzaUltWTBIR0k1TjJBUVFsNUYyYnF4Vm5zVzdidHpSRlJIVjhrbzI5YUFlSWpXbTRxRTBYSTdQNUVOYVVTVklXMzJZNmN4TTNwSE9XRzY2ZGJka3NzVmFVZFBlQ2E1Z212N25EdUd0c2wxa21zbnVE?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 02:17:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -2043,17 +2040,17 @@
       "paxton": {
         "positive": 2,
         "negative": 8,
-        "total": 15
+        "total": 16
       },
       "talarico": {
         "positive": 3,
         "negative": 2,
-        "total": 14
+        "total": 15
       },
       "general": {
         "positive": 0,
         "negative": 4,
-        "total": 7
+        "total": 10
       },
       "both": {
         "positive": 2,
@@ -2071,13 +2068,13 @@
     "2026-W48": {
       "paxton": {
         "positive": 0,
-        "negative": 4,
-        "total": 11
+        "negative": 2,
+        "total": 9
       },
       "talarico": {
-        "positive": 4,
+        "positive": 3,
         "negative": 1,
-        "total": 21
+        "total": 18
       },
       "general": {
         "positive": 0,
