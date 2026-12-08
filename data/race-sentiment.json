@@ -1,9 +1,222 @@
 {
-  "analyzedAt": "2026-12-07T16:00:48.476Z",
-  "newsFetchedAt": "2026-12-07T14:02:48.178Z",
+  "analyzedAt": "2026-12-08T04:53:43.749Z",
+  "newsFetchedAt": "2026-12-08T03:43:17.181Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 11,
   "stories": [
+    {
+      "title": "TIME Person of the Year odds: James Talarico still priced as the favorite at 30% - Kalshi News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnpWQUtSNE45Q21VNWplWkFmRVV2ZUw5NUw3dF9NcEM3cmxMRXd1emlUWHF2Z3N4ZF94RkNJeXpCZDJQSmg1Q2ZjbTl3ZVB1RHIxNVotMklUUW4wMEdOdEJnWWt4UlFLUVlpRHdralM3aGFIMW05TmhIbm42THN3aXFEb3k1V0hNZndFaw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 18:51:28 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 18:10:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn, Cruz and Abbott join with Democrats Hinojosa and Talarico to press feds for Texas border money - Tyler Morning Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONU5XVjhHVXRyMUgyQ0J1RnlCaVcwUVZmdkhIdG9WY2dQWnBDcUtOTjVTS09PY3J6aUlzUjRPcmZSNXZmS2tUNVlrS2tzOTRWZWJWV0xHYXBOOHNEbl9jNE9CcE1zYmtYVDlHbXhpdzk2TDFlVmxkcDZhYXRvWmpTa091dXZXU3BNSFF6M1A2WHFBdmEyNnh4MFZPamJhQ3F4SHNBZEdRWHJoQUVvSXhFV21YVnJ1RVZjeXlqNzIxd3dwMHRFbnhkS05pWFVQNTlwVnc?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 10:57:26 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Abbott, Hinojosa, Cornyn and Talarico team up to get billions from Trump administration - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSXEzRUlKMjN0MGNuZVNHOGVzVE1UTWFtTE1TU2xlV05LY2xYc2pieFU0S2Z2THlRdEhrQVRHOXdTZjREOXJmOUZhRUFkc0pUU05PVldRX2xUdFRQc2NYUkNRYTV2RzFrZFlGVlY2Z3U0Sy1nNU5lNFNEajhpX2FicUItaXcyOHhqcVFQcGlVOFQtcHYzVm1Jb0F4VmlYNzlrcTA5dXltZUs5WWhNclpZd3FKUEJXRnFWRWZRVkE0SFhUeFpBYkNnXzQ1cjlud09waGc?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 18:49:36 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico says 'accountability is coming' over ICE shooting in Texas - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQU0lkaHBOaUpwWGJsMzgzR0tMd1hKRTlpM3kzbXo1b0hOR0Z5NXMyanVJVDNndXZDRExlaHdpbWU2bkIzR3pxM1ZlSHlVeGVwdlVlb3Q0X2FUc2g3ank4SVJsX2xzWFBJY19rYzBZVWw5SXpURWM0bDRuWWtCVmdxSlk5ZDR5WHkzZHBhNVNJd0RkQ055eWFhcDZCSlVOQnVqTGpqZVExUUxKdFVpYkxfYnp0TTllUGpaaFlXVkxNTTFUMlRsb2RtSGNWQlNXQQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 01:05:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-elect Talarico responds after ICE agents left man in critical condition, says ‘rogue agency is out of control’ and vows accountability - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZUZCbzVoRVRkT0pJYTFpOUFsT0ttUEd6RlpKZWxaMGdJY3NaMkltMnFHOHJTTFNDeUVYRm5jcWExQ0NIMExqcUU4ZEtGcEs4djNiT1lXUTJnaUNXYnRTLV9FOWEtOHJtUHlsaFRTODRFMm9KOGZBZUN2S3ZDekM5UU9MdUpZWTZzckJwQzRORTNJQVEtSFlWazZENERWU1JJZ2ozOFcwcWZsUWx0UXA1X09RVUttbGZndnpLUzZBQUdUUTZCRWVCR3lkeVlrVlkzZFJ1WjFUd1lDU21JNkZ6S2NGOEd3VmFwU0d6cm1yOGxNY21JUEczX01UTzd5R2NlWTNETkFSMjZLS1V4VW9yZ2hQbTA?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 16:11:14 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico's job postings, San Antonio's best burgers topped this week's headlines - San Antonio Express-News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2FGcV9yRzhLN2ZYVmFFejVqZ0l4bGlDanNIXzZfV1otTjJvT2g0dlZOV0QxckNseDNfUGRhbG5JbEM3NnRzb3Y2REdoVnhWR29VeFBxMEpQSnRPamdpSF9KalRZdkE2azVSR3VGaS1fRlFZSENxbVpCakFWQUE1X2NPQjVxalF5a3g0SEZhR2lEZG9SYVl5QWM5bw?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 12:37:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Angela Paxton Announces 2028 Re-Election Bid - Wisevoter",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRHVmTG1CRnE3S0pnYTRWUDkwaDAyZndSZ0I1WTJiMUtrUElwUWluUWJFcDJMcUFfU2hrTHZnc3BKM0l4MG5GTjJnTFdqdW93RWd6U0V4SlBxdkJfbDBmMmtQT0hYQ2l3R0w3S2NLaUVhRjlKOWV1NGlxalNxVFZzdkZ5NUQyZw?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:20:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "State Sen. Angela Paxton Announces 2028 Re-election Bid - The Texan",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWmE5Y2FqVnREQUxicERHZjlxelNycjNTTXotd2Ffa2RBMy1NcndEb1kxcW1mQ2tjUE1QSWNGZGRtVFd2d2pVbUVuR0Y1c3E0MWYyb1lkNmYwSnNncXlObXhOaFVWSFNiME9BN1llMVZVYWxRbjBxQ0JUZ211cUJYU1hFWndPVXV6eTN2Y3VtUnNmSUQzVUJ6WjFYLUo5U0VBa2VwTndiZnEtZ19KbERYRW85X3VVcmNtMDJJVTdrUlU3QWFYZnBRbHZKZVd6bEdKYWxDbzM5aTRKUXZ4eGppZnJmNlZ2RmRnMy16cWI5YUx3WkE2bzdRY1JCcDI?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 22:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Five lessons Texas Republicans can take from their election losses - Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ1J3dU05OXpJT0tpWnY0OE83THBVWEVyQmkwdXVTUFljRkVyM1hMeW9SN0FveXQtRkx0M1AzTWx4YU1Tb3JqWUFxWkJjcWR1OE1mSUxIVTAxSUdNYWh0NE5jcjVUSjZ5azRyUVJtaDBXVDdsNV9FX3AzbFZIYWRHVlNNN3BhMjR0R0hqT1o5QnUwNDV6ZDc1MmhmY0pldHcx?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 12:01:38 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - myfoxzone.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1dFOUdBNG5qX3pTWW5jd0FBYXVxdzh2SEVmOWZoeHJiQkZ5SDJfSFhzYm5mRjd2X3dSWGJRVlRaUHc2M2NVSDZUMHJidnZicXFlNlRUVFlHdzZuTnZEMC05YzZPV2QyTVVsQWEwRGtVbURtanE4SmFvQ1ROZ05zNkpFMVhpQTUwMmtyTkc1M3hSNmVJc0tsRklDYmxzTE9CeWk0aXk3VTNJUV92LXktSg?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 20:28:06 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senator James Talarico Leads Predictions for Time's Person of the Year - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOak13NVk0eDRpNEhxUUVMM0hjOFhkMjRyWXpyWmwwT1RwMXlidU9oTVhIa25UQjZUX2ZEZ09aamZ5WnhKMTZ5Ql9LWUVPV1lXcnE0UFpWZEdHTldLeW43c0dDN1NzdTlDV202dFJQOEV0U3hNMlBHRHY2Qy1kTW1JaHRoUldXU3pQY19fdUJLaDVqYVVvczE4d3Nn?oc=5",
@@ -1818,219 +2031,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "TIME Person of the Year odds: James Talarico holds lead at 30% - Kalshi News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNENVTnpPSnhhOEdzNjlMNTRTdm52ZzBoeUdVZ25UYktZY2hlc190U2ZXR29ucmYyMDJEQW82TDR2Y2ZMLW1vWWdjUFVacTByQ01SeDg1V0tnSU9zQUsxXzBxODBWQU8zLU1HREc1R1ZDQy1rNEhaM3h5R1ZoRkVseU9rWEszRWFKT2IwRnZobw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 17:46:47 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen. Cruz, Sen.-elect Talarico Issue Joint Statement Urging Selection of Texas for U.S. Space Academy - TexasGOPVote",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaThWR0o1V1FZUDdDUHhEODhjX09zeU1xTmZfTzJOdkRUeHlpdmJKcjNYLXQxLTVKVHhPYllmaXpLSU5UMFhUR1RxWE5EVm5kV2RMdEdzT3d2NzNfODNUYzZBYUM4RVV5cTJEbmJmbVVIeV8zVWhxYnktalluVWxyN2tSTUJzWFM2Zkp0R2V6bWlCRWxkZzRIdWRzeG0wdGxockRpVURWLURmMUhmNmtINjM5NGphOFdraEJrZ2Z2OA?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 19:22:01 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "In first show of unity, Cruz and Talarico endorse Texas bid for new U.S. Space Academy - MyParisTexas",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1N2WWxJRGhCUEVWNW1iXzMzMVpiMDhMTXc0eTRJRUxZc2RqZXd1T1NKQkNOLUtQRHVuY2RuM2duV3RBVi1XclFLM0E3SnlfTnJPSlNnWU9VSGtwZ3VGNnBDcUp2QVI5Nk1HTXpKdWIxSHBvWExuWVhCeDNzdU00eWFiOHN6RlNfZG5KeGpEWEpHNUFhWTMwS00ybE9sMGl0QloxenIwUDB0UHR1Tnlv?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 17:51:53 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Angela Paxton: Texans must tackle outside money in our politics | Opinion - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdFpzOXNOMVVxbVdKUlpqeFRYRzM3cG5rdEk5enREaUhiYmptTW9NYW1hTnM4Q0xZUmc2WGJ3UmJfRmlFZE40YldrWHNDQ1dIWlB4Z0UwVnhaX1ZkQjNSWFBPWkZ0UE1pTEFsZWltVXNRMUNSNkVId0NrbEJnMGx5aDBTelFuNkVJZS1EZXJZX1A3NDBwM2h3NXRRWFVxaE80OXhMdW9heEhXbkU?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 17:49:58 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOekFDSnU2Z0Q5UnVwdEJrc0lNanN2YUJWR01PdE9PUmc2Q1JTS2xMbThCYXdJbDNxZ3VKdGFJVTk0dFdrN3VKN094VlhqZ3FTM0JlRk9yQ3VRbHZWbE5UNjJwbEw1LVUtaUlqblRRTllIOHl6dm43U3JrbmJ6WVNEZWEzNjZpYzdQa3VjclRmMW1TNUk?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 22:06:43 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - KHOU",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX0tfdXMxeVNub2pYYU0tMGI4S2lnampERkF5TXQwSjRQVGl2QVdFSVBlOGxOYkY4RGNqUVhuaVBHVzc4aTVaclExSHMxZ0JBVU9YbHN1S2pFT3dMQzNUZEdKamMzRzVQaWdoNnA3b0tiMUZaR2FsZG9ZX1lJbjJkdElheC1rc2NUVGt6NmlHUDRTOWtuZW1TWndHYzhSVnc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 11:20:08 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - newswest9.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzVEMmMtZEZFeThuU1dmRE9CaF9PbkN3dGZnMTgweThyckd6dERPSzcxbkxlQm10YmRZMk1vcE9YSXhpNjFLQ2w1U1Z1MEhnNC1UMm1nVUxORDRNWDdfWnVJQ1lwNlcxcWRzWTg2SVBHOTF2NzV6VjR3UWJZMm5WT3p0UEoya1VQcEhocmxMYlNSU0ktckNoWC03bFVkUTZUcVJyRTlUcTl4eVZhbE1BMw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 13:02:17 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn’s defeat leaves Republicans with a more vulnerable Senate nominee: ANALYSIS - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUldSMmNZSWJtTlNGVkdTUks0RWJvcm5OX3ZNZjFfNnpnaUVNXzlHLWN1aW1yUDV4YlZuVG9KeTFTT3ZnVGh2SHFOc2dYblFYdWUydVJ3Wlh0NERzM21MZkRiaGtKRkpNbHdTRU9ObjBPb1VJYVhpajhZRS0zckIteFBRYWZPdGlLUVVCUnNqX2FCOXVTSVR4MDlmbXd5SGNlZzNwM0NYNTlKcmpWdzRDZjdMdUk3UDDSAbwBQVVfeXFMT2FsUFk2amdIQm1XOTlkdy1xSXVTTFYzeTB5UERFXzJuWXNMZkxXejk5UWFPYTFYSTRURWxaOGFjRV9zaG1mb0c4OEhsbTNQMzVEUlJCVFpmc01LcUpmY3FwcXRVblNRVEc4M2xta016RUNKandqbDRQQ0p6aGtEdFNlb3JqVVNuUkpkemxqaWtTODRDTzFtSUxuZWMtakpldDFFYnZtX19MbktVSGRtT2pTdlNSd2FOOWdweFY?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 17:01:33 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 15:01:28 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "talarico",
-        "paxton"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "President Cruz? Vice President Talarico? The Return of Texas-Centered Presidential Politics - The Flash Today Erath County",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPX1JlaDM0Q3o1aGdia3l0bFRDRWhRNnJ4cVRVMGp6bHh5TW1vaWZuM0VZTFZsZl9MVjlIcEVVU0RpQnV5RkVCczhSUGFGQWtMY2hJTm10aTZldFlmVnZtRWxEQWdpcmFLNkl2OXV1NmlQTWQtMDNnMnBNREJkdUxrcWUxdjd3YU9UclpOWDNPN2E5XzlSN0ZJNEdRZHlURlFNeUNscUJ3THRnckt5R2VpOE40TUZmOHBoOFV5eFltNmxhLU1qOWc?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 04:38:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 14:34:34 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "paxton",
-        "cornyn",
-        "texas gop"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -2038,17 +2038,17 @@
       "talarico": {
         "positive": 4,
         "negative": 3,
-        "total": 18
+        "total": 24
+      },
+      "paxton": {
+        "positive": 2,
+        "negative": 9,
+        "total": 19
       },
       "general": {
         "positive": 0,
         "negative": 5,
-        "total": 11
-      },
-      "paxton": {
-        "positive": 2,
-        "negative": 8,
-        "total": 16
+        "total": 13
       },
       "both": {
         "positive": 2,
@@ -2067,22 +2067,22 @@
       "paxton": {
         "positive": 0,
         "negative": 1,
-        "total": 7
+        "total": 5
       },
       "talarico": {
-        "positive": 3,
+        "positive": 1,
         "negative": 1,
-        "total": 17
+        "total": 13
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 20
+        "total": 16
       },
       "both": {
-        "positive": 1,
+        "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 2
       }
     }
   }
