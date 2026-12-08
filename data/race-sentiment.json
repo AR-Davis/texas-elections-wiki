@@ -1,9 +1,128 @@
 {
-  "analyzedAt": "2026-12-08T04:53:43.749Z",
-  "newsFetchedAt": "2026-12-08T03:43:17.181Z",
+  "analyzedAt": "2026-12-08T16:25:12.366Z",
+  "newsFetchedAt": "2026-12-08T15:18:51.902Z",
   "totalAnalyzed": 100,
-  "newThisRun": 11,
+  "newThisRun": 6,
   "stories": [
+    {
+      "title": "Time will announce its annual Person of the Year on Thursday, and predictors on @Kalshi are favoring politicians who made headlines this year. The current frontrunner is James Talarico, the first Democrat to win a Texas Senate ... - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPUkpfazZFWFpuMUUyRm1taGcyQVNjazBvclh0SWZtaGxvVkZNM3VXLUh1QlFKSGZ3dVJvSTZRVGRFVmUxNmNNRlBpNUxhQVMxRVlMeWhGUWxUengtOExlcTllRFpOQm01VFhmQ29fTG5fdEtaY0lEWFhOZF9FX29YaDBfOWx1dDhza0x5MmlnVERlbzFPSF9IRXpkUURra0N1czh0S21VNUFuV3FaREJHV1R5VHFEWXpja0p5VVpHcnUxX0tJYVlWUE5SdDlpMnJPWFRoRXZXaEZjdzZLb1NaaThOZHowMXpUc2dVMS1SWEpnSHpmdG8zQlVkQkp6X0pyQVlMSXc5Tk9yUDdzMWFRQk9NcUhOQ09Na01lMlF4ZU5mQkd6T2hldlhYNjlac0g1bTF0Nm1ZcDR4alVqR0had3pFUXhGN3VKaHBfTHFFWmlNaXJ3VjJlQVFvNVJIYjUwRDlJXzJyU0U4akZ4cXpMdkNITHZ6Uk1UQXlpeDk5aC0ybHBDRHJVTGk1UmE1UF9OLWc?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 18:37:14 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 17,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas senate"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 06:09:24 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn",
+        "texas gop"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 23:18:11 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "paxton"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "About $1 billion was spent in Texas this election cycle. Here’s what else that money could have bought.",
+      "link": "https://feeds.texastribune.org/link/16799/17561958/texas-general-election-billion-dollars-us-senate-blue-wave",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "senate race"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘They came back pissed’: A deeper look at how the blue wave reshaped Bexar County politics - San Antonio Report",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUVZxektZSEhQRlJLWDVFdWlhWG9DWVk1Mm42dEIwVEVfaVF5UE53LW0xWFU4Z2d1TUJFbjdNODBvZDhybmZSQURaLU82MWhiYlJEdTZCc19BTlRhLVJla1JzTjNiTWplOHFJejhNeTdFWGxJWEhfNWNBNUVlZFN0VzVVblp6VWJIVHl1UGFtM05hX1U5QWFYR2ktR205djNWckZ6cnJsSVlkSWVFcmNUZkEwaUpFc0d0?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "bexar county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat Wins Election, But Her Felony Says Otherwise - 97.9 The Beat",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVNSRW9MUGI3ZEJGaF9VclVaNktIaThnQ29qaUpZQTVWd2Rad2MteGFzQnBZZk02elBzeDY2NFFOU1RGaTBfMmYtSnNSSjBCYUZ3bXNEWkpPSlhPcDRSRk5fZTJwbUVha2t1Y1hFU2NTaWRWWjFxNjQ1d1RYNFNQLS1iRFN2dEhZZlF0d2hzaGhCTEo5?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 20:45:47 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "texas democrat"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "TIME Person of the Year odds: James Talarico still priced as the favorite at 30% - Kalshi News",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnpWQUtSNE45Q21VNWplWkFmRVV2ZUw5NUw3dF9NcEM3cmxMRXd1emlUWHF2Z3N4ZF94RkNJeXpCZDJQSmg1Q2ZjbTl3ZVB1RHIxNVotMklUUW4wMEdOdEJnWWt4UlFLUVlpRHdralM3aGFIMW05TmhIbm42THN3aXFEb3k1V0hNZndFaw?oc=5",
@@ -1908,152 +2027,29 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Attorney General-Elect Will Not Defend Ten Commandments Law - Texas Border Business",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWmU5Rm90eXpnQl9rZ2dva3dGMTRqZ2RqSDZIeklDQUVGd0hXMks5TGNpMElzUVVoNjFxTkJtTUFUdm5LX2hENkNjVUx6S1NxaFpMVXRpUUtJMDJ6eUpZaEY4TW1pd1pjY0xaNExyQkFfWE5PMnBJdFRDUXQ0a2dnUDlOdjhVRFNpZ0hzTnlINW9WSW9UeV8zeGNJVTcxR2s?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 19:24:34 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "attorney general"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico Defeats Paxton in Texas Senate Race - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDc5NGtyelQ3U0Z6WVJJbG93cnBndG5DcGRybGZEVUc4empIbzd4WjdrTUJfeElzcGdEZ0JNNDlLY1NyTmxESG1EenV6bUhmdllTdXcwSm8tZ1R2M3BoZTgxanFBOVpyWDBkbFZUU0ltMXVnajNsdDhpVlJhbHluX1VXRm5IdW5DX3hkY2hYaw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 13:18:24 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 26,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "texas senate",
-        "senate race",
-        "texas senate race"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race - The Texas Tribune",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU14dXVnV0lOVEhQczFfMzZyVF85SUpVWDVTZkNHR3drdG1xNFVoS2hQTkQyQ2NvNmU3U2N3anIyXzJQVmVrb18tRTM2VjktdEhKSlBFRC1Kb2xJVFB3OWxfTDFLWS04bllmclJEN2U2bkhaVmlEZ08yQ2hjZEdTaUk0cWFzaWJLMFZNaUZLakJrb280czJkaUlsN0dpajBHVkR1WmdzQUQxRFU?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 11:01:43 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico",
-        "senate race"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico is hiring in Texas, including in San Antonio. Here's how to apply - San Antonio Express-News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYTFkVElGNTJzbWFyV1BGWWlHbW51cFRjUEU2RmtCUHVxTzVqNGtrRGc0R3RPZTBsLWRQd2hzbURVclVqUGN0Qk1nc1MyUHFEWlFubHZWRndGbkR2am5FazlaYkNVOGtnMENLT09UTkdTY2EyblpEODQtVm1uaUllMUhyLWxUZkdxbXZHazBJSXVYUGE3RmNXY2hlOTQ0Zw?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 20:54:43 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico is hiring in Texas. Here's what jobs are open - Chron",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ0toQmpfNXp5TDlMMG9RQy1DVG1KRlNLeGhhbkpqTFppaDRaQmJPZ25XTW9fS2w0ZUhDOEh5SG01b09xeVdpQ3FOcEp0R0tsNnF1eG9vdkJpRkxqRm5nLU1kMUtSMEFhMWZvb0NDTVlKa1RyNkszTTlDSl9OYzI2YlV1RUtXTVByVWZfSEh3?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 17:50:48 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "The GOP attacked his masculinity. James Talarico won over young Texas men anyway.",
-      "link": "https://feeds.texastribune.org/link/16799/17543496/texas-us-senate-james-talarico-young-men-voters-masculinity-paxton",
-      "pubDate": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
       "talarico": {
-        "positive": 4,
+        "positive": 5,
         "negative": 3,
-        "total": 24
+        "total": 25
       },
       "paxton": {
         "positive": 2,
         "negative": 9,
-        "total": 19
-      },
-      "general": {
-        "positive": 0,
-        "negative": 5,
-        "total": 13
+        "total": 20
       },
       "both": {
-        "positive": 2,
+        "positive": 3,
         "negative": 1,
-        "total": 7
+        "total": 8
+      },
+      "general": {
+        "positive": 1,
+        "negative": 5,
+        "total": 16
       }
     },
     "2026-W29": {
@@ -2072,17 +2068,17 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 13
+        "total": 9
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 16
+        "total": 15
       },
       "both": {
         "positive": 0,
         "negative": 0,
-        "total": 2
+        "total": 1
       }
     }
   }
