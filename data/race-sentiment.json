@@ -1,9 +1,105 @@
 {
-  "analyzedAt": "2026-12-09T02:01:31.008Z",
-  "newsFetchedAt": "2026-12-09T01:25:13.330Z",
+  "analyzedAt": "2026-12-09T14:38:09.158Z",
+  "newsFetchedAt": "2026-12-09T13:26:51.635Z",
   "totalAnalyzed": 100,
   "newThisRun": 5,
   "stories": [
+    {
+      "title": "Texas Democrats return to Congress divided on how far left to go - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenFOOU0wMEw1VklpQ1ZoTGFDNGs5YVhpYUs3UEtDbXJHY2VRUnN6QVNPRy1kMkw5WGVjd2p3YUNlbHlNYkxmU3JJTC1mY3ZpTjVpMUo2Y3ZMa2ZRSE5sWVdOLWVSQ0NYczVIYTFsbkd4S3E3NFJJMHBYSnRnNjdnSDFWUC1jZkxCTTN6OA?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 10:09:17 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Incoming Texas Democratic leaders tap Republicans for key roles - NBC 5 Dallas-Fort Worth",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSmhrTjIwWk9fQ0NLeG1qRXZUdWJvaVV0TjV0elJMOFhiUXlYRUlyTDdwZjFCQzFEMzk0VmhPMTFJUVdLbEpDRDBiNk00SXp3bGZ3d1UzMHNRT2lqNTVaQk4tNnpFNGtnLUlmVmdHTVNfcmgwM19JVTN5aFRxNm9wMlcxMVU5cjl4ZWVtcm8tYzhFWnM4Vm01RHIyTndKaDVtUllUZFZJZU8wdXVtcXYydVcweFI2MTRpZDBVZjNFYjlseUlxQ0dXRlhrX0FBdGfSAdcBQVVfeXFMUFNiSHBkR1R4SzBNVjd0bk9STDB3RWhka1lwMFF3S0g4aWtnTDZGSV94NklXVkVMM2g4YlIwMGE0V0NhREdvQ1hURDU2dGdXWGQ3WkpURk1OVjdhVFgwODctRGxaclZzemctNGV1RkowU0lhRHVHTFNOdHhFSmdGcWw3SlZTdzB2RTBMQTA4RUotajZYQmFENlRLS3VWc0NOMmhwLXpPM3EyYzJMRWNwVVQ1Ri1DY3JtZlFteU1naWdSQlJqRU9ZTWVUT3BQQ3N3cGllZzgwNG8?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 00:14:55 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas democrat"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Harris County Judge Lina Hidalgo says she wants to nix 'pay-for-play' policy before leaving office - ABC13 Houston",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVJJb1YxZ0U3M3dJa19iOExYbXh2SjktRUFETmxfOE5CSV9WdTdqNWhzeFIwVjFGRXdveXNYYThVb1VwODZPTWxzdFZMa0xhNjE1aDZjSHJyUWpsVXFyakh3MWYxOGFXTmxyVzd5NWFHeXgycHN1SlFFZ004WnRQQ3ZaeDRvc3hjVHVHVnpjVVJqZ2hrMzVYaE04dFJEMllJRThjQzRSUQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 01:03:23 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "harris county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "In bid for more clout, Texas Republicans win just one of three top U.S. House committee races",
+      "link": "https://feeds.texastribune.org/link/16799/17561960/texas-republicans-house-committees-ranking-member-fallon-gill-gooden-jackson-congress",
+      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Nathan Johnson names first assistant, solicitor general as his attorney general’s office takes shape - Houston Public Media",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaWZFUmQ5czItWjl2LTYtQ1BqZ0h0cXA5bVp6eXRGdFUxeGotR1VlWjBvbnZtV2w1NjRZVFhwUHlwTm9YeFJ0VE5ESWY1b29tejYwbVlKNktlVGdVOFhhZXZqbnBRNUhqX2FDTlptOUpoSFNDdm5FaDRkbm9yc2EtMUM2S2hqeEFIWkl0MGMtMVRJUmVvZEdrWE5yYUhsZkp3cGl2YVpBOWdJMXhzZVFLYXZWdlJRVlktSGtxM2pGWnRXOTJJekUzZlNsNWRPT3RtWTloUG9hbi1wT1JMSzhxdjRXXy0yVEVuSnNvNEw3QkpJWWQ2b2M2MGF2UnVhekRjMlJFMmxqbFQ5aXNKQ3fSAY4CQVVfeXFMUGlmRVJkOXMyLVo5di02LUNQamdIdHFwOW1aenl0RnRVMXhqLUdVZVowb252bVdsNTY0WVRYcFB5cE5vWHhSdFRORElmNW9vbXo2MG1ZSjZLZVRnVThYYWV2am5wUTVIal9hQ05abTlKaEhTQ3ZuRWg0ZG5vcnNhLTFDNktoanhBSFpJdDBjLTFUSVJlb2RHa1hOcmFIbGZKd3BpdmFaQTlnSTF4c2VRS2F2VnZSUVZZLUhrcTNqRlp0VzkySXpFM2ZTbDVkT090bVk5aFBvYW4tcE9STEs4cXY0V18tMlRFbkpzbzRMN0JKSVlkNm9jNjBhdlJ1YXpEYzJSRTJsamxUOWlzSkN3?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 14:16:09 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 3,
+      "matchedKeywords": [
+        "attorney general"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ted Cruz Touts Alignment With James Talarico on Texas Border Funding - Newsweek",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd014VDF3V2pDd2kxMHRHaUx5am9CZnN0Z2JHTm5aRUMtVTlvWloyZUNuVy0xOTA1aWttRm9IbllCcWRjNk1uYnJHemd2c3RJS3RSVHNiXzIyQUc0WWlqVElsblZjM0pTVnNKNjV6VVVjeFVRbDVkQktXVEV3bnhPTzNLVml5NjZvQTRoLUZLREVCOXpwY3JJakFKXzhrMFNvTUtxY2RJUGtneTdQ?oc=5",
@@ -1929,118 +2025,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico seeks staff for Texas Senate Office - KVIA",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dFbEZ6TjlveUQ1eHQ4T2xTdXJwcGJpanRwSW1ZSndQLTc5NmdVTmZfTm5CaVhzYk93LVdtdFM0QTZIMW8tUGVndHJMSmdMWUNZZ0VBRmZFX3hBSUlmb3lEMl94aXNQZ3FLTHpRYWpNNXhPN213Mm9nRE1ZbVlYbUZ1U0U?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 02:03:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "texas senate"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn urges Trump to let ban on hemp-derived THC take effect - San Antonio Express-News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWRYN09uVDdxQzV3QXhLaVR0NlhiV2VnYXQ4TGVXakthaUhsZEI1MGRYQS1kcXk4aGFUQWpKaDhfYVE4ekU1cHVHMUlHLW9nckVCNGRROExhQXZQZDFnRXVvSmc3QUNicmZsLXVQUVduRVdSTXJOTjRTQktxeTBhTWFSNGY?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 19:35:16 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn holding up former GOP rival's nomination for Saudi ambassador - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZmZQMldPT0ZkVUE5MjEwZkhTTEttUmc0QzBlRzBwLW4xVDI0bElRY2YtSGNlcUhHTzgyWkkxeW5fa21IY3BqaGxsT0NGQy1ZYXdoRjF5TGtJODQtS1Rad0IyQ1BGVWJfNjItQk1NSE5YNVkySUhKM0E1S2pSUXVuTVFwVXplRXFPNVFjQlVSaVNDWjIwRVZUYURvTXJTaE5GSkE?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:11:46 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Attorney General-elect Nathan Johnson says he’ll scrutinize Paxton’s tenure, won’t rush to sue Trump",
-      "link": "https://feeds.texastribune.org/link/16799/17546979/nathan-johnson-texas-attorney-general-elect-interview",
-      "pubDate": "Tue, 01 Dec 2026 20:47:36 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - myfoxzone.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHI2OUltUUJpb0VXaGRpeFNoVThreXZadnktbG1mU0JYanNDZlJ6ZWRabFhNSEtsREpiMWdEaUtLNUZfQXk4YlYwemN6LS1OZF9MN1lQczBEdURDVU9DWUhzbmI0aEUtdnExYVhFaUEtdDVKcFlReTF6UVJNTVZiTFpQRjNRemJVX0hMM1hpUkZBazlBS21BOUYyTGxUeUFmVERCRV9jV1lheGJyc3FPZA?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 20:22:15 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
+      "general": {
+        "positive": 2,
+        "negative": 5,
+        "total": 24
+      },
       "talarico": {
         "positive": 5,
         "negative": 3,
         "total": 27
-      },
-      "general": {
-        "positive": 1,
-        "negative": 5,
-        "total": 19
       },
       "paxton": {
         "positive": 2,
@@ -2064,17 +2061,17 @@
       "paxton": {
         "positive": 0,
         "negative": 1,
-        "total": 5
+        "total": 4
       },
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 9
+        "total": 8
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 10
+        "total": 7
       },
       "both": {
         "positive": 0,
