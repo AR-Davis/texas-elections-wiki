@@ -1,9 +1,105 @@
 {
-  "analyzedAt": "2026-12-08T16:25:12.366Z",
-  "newsFetchedAt": "2026-12-08T15:18:51.902Z",
+  "analyzedAt": "2026-12-09T02:01:31.008Z",
+  "newsFetchedAt": "2026-12-09T01:25:13.330Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Ted Cruz Touts Alignment With James Talarico on Texas Border Funding - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd014VDF3V2pDd2kxMHRHaUx5am9CZnN0Z2JHTm5aRUMtVTlvWloyZUNuVy0xOTA1aWttRm9IbllCcWRjNk1uYnJHemd2c3RJS3RSVHNiXzIyQUc0WWlqVElsblZjM0pTVnNKNjV6VVVjeFVRbDVkQktXVEV3bnhPTzNLVml5NjZvQTRoLUZLREVCOXpwY3JJakFKXzhrMFNvTUtxY2RJUGtneTdQ?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 16:44:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Greg Abbott, Talarico and Hinojosa Find Common Ground on Texas Border Money - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGFpQjdaZ3JhRDNIZ1kwRmJuck9kQjc3NC15SFo2bzBmbjNDb2pmaVRvLTRvVEl1RnBmdkpyRlBIZEtSUnBmTGc5S2xUTzcza3ViVzdWN3paRU1JU1ZaTjBJTkZCblVscHdTVUFkSFBKV3otNkc2cjR3OEdRWXJLMEpYNFVNUDg?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 17:20:41 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Harris County Judge Lina Hidalgo says she wants to nix 'pay-for-play' policy before leaving office - ABC13 Houston",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0VHSkFrQWYzWnpUbzFuaU5Mb3VzZ1hvWldkXzRUUUtHMFBINU9UcUh5NXF1TVROckdJLXllRHlaaUpqU3hoN2FNZUtjR29aZjlkZlRDeHNLVEdKY2dlaGI0b3BjX1AtTmRIekJwdEdOMjM4UWZGVEZlMEZxOXI0VEEtSkdMVkR1S2ZMUTBnSUFJMmdTdE1CekY5cURMc2VfYmxIYS1LbFJLVXA5Rmp6dHVEQm1ObkdEV1lERzJXRdIBxAFBVV95cUxQUkpyS0FrR1lPdFdac3BNaG04bXhsZThqaHBhMlZxM09yeExiMnhHX0pDcnI5NlZURWFmN1NDQWRmc1VMS1pxblFPRnFXaENEbWw1NEFDMGNVN0dxVWl1cG8ybkk4Z19MbVlxU1BtR2ZPazBQdGtfdXp1MzkyUGJWclNuN2tvT0ZTVjVWT21SYnFsVjMza3ppSTFPMGZMcjBtaGRwb2o3dWVfWnFWbXQtdDZSeG5RNE5vVlpoMF93cGpPUzQ3?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 23:42:28 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "harris county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat Disqualified From House Seat Over Felonies - The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjJJN29rRlpxM2xnaUJTOWpHb1FqcndWTF9tRTNxT2tPdnpCclFqTUtDLTc2MS1nRFJENE9sbU5WN1p5ODZubE5QQTdNLUQ3S0cxdkcyMTg0WThEakRqVTNuUENxMXhSVjR3TUlGZ3NoZy1WYUlmUzFRU0ozNDNGNV9TNlhockt6ejhrY0Mycnl0UHVEQktV?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 20:45:30 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "texas democrat"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Bexar County district attorney investigating ICE shooting of Honduran immigrant in San Antonio",
+      "link": "https://feeds.texastribune.org/link/16799/17560185/ice-shooting-san-antonio-investigation-texas-bexar",
+      "pubDate": "Mon, 07 Dec 2026 19:43:21 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "bexar county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Time will announce its annual Person of the Year on Thursday, and predictors on @Kalshi are favoring politicians who made headlines this year. The current frontrunner is James Talarico, the first Democrat to win a Texas Senate ... - NewsBreak: Local News &amp; Alerts",
       "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPUkpfazZFWFpuMUUyRm1taGcyQVNjazBvclh0SWZtaGxvVkZNM3VXLUh1QlFKSGZ3dVJvSTZRVGRFVmUxNmNNRlBpNUxhQVMxRVlMeWhGUWxUengtOExlcTllRFpOQm01VFhmQ29fTG5fdEtaY0lEWFhOZF9FX29YaDBfOWx1dDhza0x5MmlnVERlbzFPSF9IRXpkUURra0N1czh0S21VNUFuV3FaREJHV1R5VHFEWXpja0p5VVpHcnUxX0tJYVlWUE5SdDlpMnJPWFRoRXZXaEZjdzZLb1NaaThOZHowMXpUc2dVMS1SWEpnSHpmdG8zQlVkQkp6X0pyQVlMSXc5Tk9yUDdzMWFRQk9NcUhOQ09Na01lMlF4ZU5mQkd6T2hldlhYNjlac0g1bTF0Nm1ZcDR4alVqR0had3pFUXhGN3VKaHBfTHFFWmlNaXJ3VjJlQVFvNVJIYjUwRDlJXzJyU0U4akZ4cXpMdkNITHZ6Uk1UQXlpeDk5aC0ybHBDRHJVTGk1UmE1UF9OLWc?oc=5",
@@ -1932,101 +2028,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0FOWW44WlFaNjlMZ0hqMDNybTF0MzV1MFB1TTBtYUV2UUdjYU5oYmxFMFh6TENBakJFRVdraVVBb2xPT25QZXZLQVJybEFPSEtLVnQ1TGJSV0JIZXVLckx0cWhPTVRKVmtGVFJ2RVlLcjZMS3QzWFA3aUdJNWxNMmV2Zk1Cc191TUVHUTFVNkVMVDhBUUZSZEh6VTgxSWM?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 13:18:07 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Dallas County sheriff signs ICE agreement ahead of state deadline - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeDhNZjFMOEg0Qjg1R3dzOGJhd2swV2RJLXBrMkFxaUtkODBaZGVTTnRDcGhTOGR3REpHeEVvWEFLZU5RLTU0X2RTSlA4M29RWlFTNnU5N3cxS2FrOVI5OTRBTTZIMVFMQzdYY3pDaHhVQjlaTms4WHN5am43NWl5UDZ3S3N4RVVsekczV1NZUWNLUWwtbVpSNFJiTQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 04:15:38 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "dallas county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Out of State Donors Fuel Texas Democratic Election Victories - bsinews.id",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rTGo4bmJjWlJfNWZIVFFkeTNCRG5WU2Z2Z0xHQTAzbnhOSHNENWQxOVRZZU9tb3MyZC1ldzFzaTVHTjZYYmdhVk1WQ2pVUk42ajdVbzYzbi1TajV2TmFIeEtn?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 16:21:25 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas democrat"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Donors Fuel Texas Democratic Sweep With Millions in Contributions - SuaraGarut.ID",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDbDFfRGJaU1E0dEZ1NUx4MGZQeWVjZzVvRzRUbGt6OEc4YWgyM0dVRkJZejBVclQySEF1Mm1hUlRHaWt4R0ZKY2NyUS05RnU5NGRYRXVNc0huZ3hwNUdadzhVM1p3a1gzRW04?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 15:22:14 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas democrat"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Four Candidates Vie in Runoff Elections for Harris County Appraisal District - The Texan",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVlN2TUFkbERGX1gwRm1XcmpkNUJCQXBMU3d4djJkc2RQaHlPWUFiX0M5eEJEaWQxUnV3bDdWNEdVdHAwSzRhNVBQbWhXenVoMUtWUERNWmwzbVdFZmI2c2hEY3JnMTEtVjk0X2NnMGliUVB1eVRHWUpoVDhRMGNZQVlNZWNzMkRnQ1hfdnBTS0ttc3ZGdFFZNXdvWmZaX243NzZacUkyOUtHaVhFZVVkOEttYzVucnp0OFF0OEtPNmJYeFhLejBDck85WUw4VzBucmZsOUd6OTlERzlyTVNXd21jTklGVEVhWjVTbEJ2NnlmVDR0N2c?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 20:09:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "harris county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -2034,7 +2035,12 @@
       "talarico": {
         "positive": 5,
         "negative": 3,
-        "total": 25
+        "total": 27
+      },
+      "general": {
+        "positive": 1,
+        "negative": 5,
+        "total": 19
       },
       "paxton": {
         "positive": 2,
@@ -2045,11 +2051,6 @@
         "positive": 3,
         "negative": 1,
         "total": 8
-      },
-      "general": {
-        "positive": 1,
-        "negative": 5,
-        "total": 16
       }
     },
     "2026-W29": {
@@ -2073,7 +2074,7 @@
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 15
+        "total": 10
       },
       "both": {
         "positive": 0,
