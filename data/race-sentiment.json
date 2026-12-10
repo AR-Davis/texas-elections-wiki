@@ -1,9 +1,205 @@
 {
-  "analyzedAt": "2026-12-10T05:34:16.057Z",
-  "newsFetchedAt": "2026-12-10T04:28:49.813Z",
+  "analyzedAt": "2026-12-10T21:15:20.649Z",
+  "newsFetchedAt": "2026-12-10T20:04:16.132Z",
   "totalAnalyzed": 100,
   "newThisRun": 10,
   "stories": [
+    {
+      "title": "Is James Talarico Built for This? - Texas Monthly",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjd0ZWRXa2o3ZE1nOXBjWUVKQ2hJb2RWellFUEtXenAzUXNGeXlTbmltdDVRcTNRemUwblhzQnotMEdxaWZod1VTY2xabmZrWmR3WTFuWDQ2b0RQNDhKTjdPSW5FM0E3LU5mU3N1dGJETG95eW5IdTk5dG9TZklPUGJSTzJPc1E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 12:00:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "“I’ve never even been to Ohio”: James Talarico responds after Lindner Center of Hope clarifies Texas rep never received mental health treatment - primetimer.com",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRXdlVXBOTTBHNTJVMWFnVTJYUkgzNl82aXpzek9jcV9qUnNSS2g5ZWpOQVV1WkxoS1dWLWhidnpZbHpqSWVlZFNoN19HU1NoYkV5dWo4ei1oT2xJckcwX2N0QkJZS1NRVFdrRGxBQWRMMFR5OHl4U2tyTGVJV180LW5yNFQ5ZFViSkVBNkE2c2ZaR1dHS2JCUkpfZUwtV2szeDg0UGlPWG13YVlnLUJaNVRTNEloQjY1dUhibU5OSldOMFZLaGI2UHMwT21pTlRyVjhGbUdIS1g5M3ZEeXVxWGhOXzlyMzl3Q2JzNEVHQWRuT3lfT3d4blkxMWxuNjVJMnc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 06:29:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Latest from Mormon Land: Where can Latter-day Saints find their ‘James Talarico’? - The Salt Lake Tribune",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZWdDSkJZRDZMY09IeTdhal9jc0NSYjg5VTRYSi0zSko0d1hpT21LUWtFbzlmZy1XZ1o4eGs4Y3NVNnhnMFZvT0x5Wmt3c3Y3X05jY0pZSmpfMlhxU0VOY1VEU2VmYXNEeDVKbE01ODhWbE9tMkZGNWktMUhtTHc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 13:03:47 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico and the Politics of Restraint - SZ.de",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTVLZHZYOS1MQl9iNjJhUEdlYUpEYVBrcEpvNXQtUm9ibzM5RFUxcW1mSkd3eERWYmJZOXFtLXBIWklyZmEyY2d2WXUwOVh0WHEzU3RCcklERzVENzFUcm9MU01IZVIxX0xpUEhDY1lZdjFZWjc5Y2wxbkh2eGpZRFUzRms5MzdHZ2dyZkd0VXhURnhpcWVwckNRSWdtQjcwYnNGUTBtNlFNQQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 10:22:17 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton Net Worth - Celebrity Net Worth",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd19YQS1nVXptRGpqa1c0S1h3NDZ1YkVHeFRzWEZXano5X0lHSGU5VEgtcEdrRFZWOEJoa2ZVaGZXb2dPc2tkOU02QXZiSmZsN00xWGY4cmdHZGpuN0ZTMjdhMklGZFpoa0tCLTc5VVlWZGFKVkZtYlhaYlZRWExCRnUwaGlnM0M5OEpJUmlNRGY?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "John Cornyn Net Worth - Celebrity Net Worth",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlBPczlia1htVlI2YXR1TlpVazZzWUdiTERPQWl4U0VMdE9TbkJzNkp1bkU3alVIMWU5OFRpRElMVm9iVGlhdG9FZVlQdmtFdXE4OUZfazdlQTQ4UHppY0JycTdPU0VaejN1eWNEX0VUMFpMSTA3eUM1aW13T256YUR6LWRJeHFpTXRnUkVLajFlQQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 23:40:01 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "In a final act as Texas AG, Paxton targets Dreamers with Scrooge-like cruelty - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUVOVUtuWUxIQ01GMjU2aVBUdWtjaUlOVUhMMXZBeFVMU1NJS1Jyd3FkQjhTT2NnWENxNDQtNldYbG9qUkxsSklWMTFMbnJBdGRITnYxcEVRdFVOUERQTmdzaFBEc0cwZTBwRVhlS2JQX3pYcy1OZFdkNzJybjB4N3NaNkNoeWRBbU52M0ozelVYZklaOVZzVTVZM0NnMEdicExMTXBzTEc0NUs0V3RTWWVvMFdIRUhuT1E?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 16:30:24 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Eckhardt, Johnson Resign From Texas Senate As They Prepare to Take Higher Office - The Texan",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdThuTWNDM0xTZmZJMi1hMUtMTVZPWEQ0YmNuaTZYdzdBSGlKdkxwcjZNbTk0U2RtSHBObnFySzBjSW0yVkRESlhiRkZnMDR3SDFqcXZUbGxZR18tYnpxVy1oMEF2VUJEOEpIazFKdU5ianQ2MlZDa1dJU2VWeXdnd2F3UE1QU2tkVmNrajNibjJROWl6NmxMenB6eFJzUDBtT2tITlBjSnVDWHIyV1Q1aVlKM2RxWW5hb2k5TWJHMEVFZUtMR3BfdEJXLVdlUUhHQ1BYNWdZZVpwNThGdHc0ZVdFR0FYYmczcmRMSno3UWJDWnhFWEFlN3h3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 11:05:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas senate"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "After Another ICE Shooting, Hinojosa, Talarico Must Stop Undermining Law Enforcement - The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVlYYjJnRjhaRWh2bzhnVVU0NGhHX3Y1ckE4bjVLN3FQX0s0eWFQMWNXUVRrYzdWbkhTX3lHdjRpMjl2U0dOaklKb0NlUW1zSHJjNHVLQ21XcVBGTXRXUUdtYmlycjBfVWlBeUk4b1ZkWHlHSTBUOF9lRjhjZko0Y0FjQjlkVEFHalRYejJQRHpnWUU0aTcxRWNySmhURVU?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Paxton throws a ‘Hail Mary’ against DACA before he walks out the door - Baptist News Global",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE50a3d6eGg1MjBJd3NJY1llQ0phdXZrdFl0c1VRM1dvSV9ZV2Rfb3NsV1NrTm84S3ZSVnczWEFTR3dPUGJ6LThVRjlxckl2Si1LZU5yd3JLQkZMYU1FQ2FDOVFuRjVlczhhRjFzRTlEcHNKYkRqU1ZjaDQ0c3RmdW40Y0h4YVplUXVBcV9lZ1U1U1dxY2pGSk96SkNRMm9oNVE?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 05:08:35 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ken Paxton seeks to terminate DACA in his final weeks as Texas attorney general - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0dkRlpqTEUzcXZvbUhMRlpEZm41TUZsTTlQUk1iWHFtX1ZnT2Q3RDEtQTJZcWRKYWpNVEhzQ1JDZkwzQloxODg2ZFRfTHpkbHJ1YlU1cmFDdV8wMHBuRHE1am5xN2RCMEFMX1k1X0xsVUFtdmxVM2lsZXVWZFhYNkd2aXhsNi1VelFyYmNaNmpNUVctbnpZ?oc=5",
@@ -1811,238 +2007,46 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Sen. John Cornyn uses farewell speech to defend legacy, indirectly criticizing Trump - Houston Public Media",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNnBudTBrQ244cS1xb2NRVFJuRDRWcTNZLXNJdy1XcDZjdjgteXRZb0lvRWhQeTY0elFGeUtfOXVGMG1nNzZ0QnZpQlVRdloyT2x2aEJMUjZNVEFKM1I5WHN4VS1nVmZ5SW0zYmVDVTVOQTA3bmlvWExkbm5mRFpfMENhd3JDUnp5bkpaeGkxNG8wTFhjM0tsNS12d0RpaUxYNzBDRzRxQU13UW9tUHl2ek90RVFLTjRTWFh5WF8xZFNQd05JeldJZDY5QWJ2dVJXTWZIV1plXzlPcTJkdjhqWFUwcEpsc011aGRfeFN3MUTSAfgBQVVfeXFMTkVGUm41RHhseERsQThoMDZ0OEFWdlV0NFh1U3pybXMzMzJSLWVVa3cwNG1KWXh2c0NycmEwQ19qNjlHdVFaSjBjam5MVXVISWNuQ3Z2d2lJaTU1TlRORGlfQjFLN1lPOUFRZWpmRmN4R20ybUJxbmJOT0pKSWk0RjdqTnh0eDF5MHBwR2Z4Q3JyLVdfUVk2ek1zZVNpUFdFWEZnbGdNZVdLLV9XNTFEemhRTGNvV1BiRU5YNU5ZSzZpN0E4WEdzQUFvckZUTDZ1RUU5bkZnaERCMmx0ZTZBWWVDQzYtQ3dTbTZoQlhDa1o2VjM0SUhpR0o?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 19:03:48 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn calls on politicians to show 'humility' in farewell speech that doesn't mention Trump - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUDJaaW84S3BjdVdqd013SU1uMENfb2dvck15SHB3TmFHR1JXbDVYSGo2NWtmOXAtX01iRW0zRXpFWEFNNHdaVEhscWJ3VjVPSElnSDVlZGVVVWJ1VXAwNnY2Sk1zN20tNHJEQlhNQmdCX2dGU3FRVU9pUk4tNUZZaEdaV1JhVW4xWnY2bl9Zd1UtZnJ4NmN2MlJWcw?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 18:40:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Young Texas voters swung hard to James Talarico in U.S. Senate race - MySA",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2I2RGxoalcwQjVFblhwTVNzZExDbXlIODh3N3ZqbEJRQXlRaHc1Ty16UDI0SkptRXlCMUZXN0tsUUhwaHVmYTIwZkZ5SG5TR1ZTajRQOGlmMGtJazlEY19Kc2xka0pYc2VPSEkwR0x0anpaSFA2N21sdDNad0VpTnFJbDRnQ3RxSXQ4b0Y3VWFmdlZKUkI5M1BJUVA?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 16:33:35 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico",
-        "senate race"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-Elect James Talarico is hiring in West Texas. What to know - Amarillo Globe-News",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNODJOMm9FOTZFZDVhTlU5Mm1qcm93S1V0bHpOOHFYbUdmbHNCTm5pUlU2WDNucks1X2NGZ3FEX0RFQW5ERUUwVnh5MGxKZ0Fybk50QVJuWWJlTVJ0M1hfQWYtMnB6dHM3NFdBMUdPc3o1UnNvMkRwUWlHVmtoT3l0NHFkX1VGVXhIMy1RQ0wyNU9pX2NUWjk5VHByYjFlN0x2ZW9DNDQzbm8zd1JTbUpHVUYyWk9jeFgxOTdHSUNJcnl0MUstaHRCb2s5WHdVdDA?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 22:02:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Want to work for James Talarico? His team is hiring across Texas - KHOU",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVWVKaUdUVDZXcWNZT0hUWE9DLUVkX2NDcGI1OTBwT3lvV1U0dW5nc3JSUXhreklyRHFnenRjMEYxTWgtdS1wLVdTeHV1Mk5DaFNEZk5XQURSUjkwUlJPNHhsNXRMZGdIVzBITWoyQzhkRTlVOGg1QV83bTFla3Q4RmdhUzZJQVU1ajhWcTc2VmxoS1ExamowYzlxT0tscUJ1YWdqTHBVX0hDT1lQZ3dqY0RnNTBncDFVbFBj?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 21:56:54 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump withdraws judge nomination after outgoing Texas Sen. John Cornyn objected - NBC 5 Dallas-Fort Worth",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTE9rZUhURm5xNk1tNno2cllBR3BxSUhhaVE3cmkycVVRMTFCZTJ3YV83ZWxmUFpUakRfbnZrNFFMbGVPdm43T241MnhHdnZEOGotT0M5UmZ2NEY2WlFnUFhZWl9Ca0RuYk8xSTRWODNyZnBGaXBiQXdROVcwMDlGdnpSU1J1cXpkT2FERUE0bWxYY0ZZbTg0NjE2MEtOTmh6UXBocXZRRWtoVmpGY3dlSTRDUUpaVTJwNzBVLUIyM0ZLS1Awck83TWZnOHVvWDY5UE1GNnV30gHeAUFVX3lxTE5mRm91aXdTVzdYTXFQTEl1ZV9xZWRHVjZxUUpjcXBTUm9oZ2NWcFRIbWxCTzZ6ZDNxd28wZURFMmJqNnVON3dsRnVjT2R2THB2SmZ6QklCeExVT2YxZUtydXVXcHFjOGlnS0t0dkNEbmJhcEcxSkhhRDV5cUlUQzJaTzd1Skp6SVhXRGxNWEprdnZUemVheGV0NmVaOXJXaHo2V1ppODBFMW5jVTY1OE5GbEtzVzZMNjBqWGZTQnhGWmdRcklxM29HQ0t2a09uVHNLeFZwWkVjeWJTbmo1UQ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 14:01:57 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats want to rewrite school rules, but some may not come soon enough for Austin",
-      "link": "https://feeds.texastribune.org/link/16799/17548368/austin-isd-takeover-democrats-gina-hinojosa",
-      "pubDate": "Wed, 02 Dec 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "texas politics",
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen. John Cornyn to deliver farewell speech Thursday after 24 years in Senate - Click2Houston",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS1NBU2IwdGxqM3dqdVVFQ0Uwb0htT3UyUWRaclJhVU8xbF9wTlVNSUJpdkFwaGJyR2g2d01ZU293V21JZzUtNGtHVU9Fdml6ZEZCdlFFMHZCMUoyWlZnWVNZZ3c2MFVUaTd4aXlEclNjbl9ZLXlPNDRlclRpdzJKcUlyWTNLdklPb2NWYXdZYl9Dc2NTMlk1cjhqaHJDUFphTTRjSVlmY3EzWVVsLUQ4RUtyZEpaVzFaTkZ6MzNDdlF6Sngxay14OXlYQ1B5TklHTFlJQk5hRlE0b3BlLVowYXZNSQ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 23:17:39 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Is James Talarico flipping evangelical support for the Republican party? - Premier Christianity Magazine",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVXVKNGpWaG5WVUwyeU14bHhIbnhYXzhvN294eGlwNXRySkR5c0x4YmoxX0Y2cURVaHhlc21rWno0TFhQMGZPeHpyb1lYNnVoVmZOVGJqVl9aWV93V3AzUHBNbnVKd0JTcmdEU25MTUFNTlhTbW4tZ1RhY2RtWnNCZjFxNC05TFdqNzJZcFNsVlUzNVJTTm9NQ1E2eUpOc1IwYS1BYzFQXzR1WmpVai03UVpPd09HdzdLZ0dCZXBfemFVd3JVRnVYblBFNVUtLWxm?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 12:24:21 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn is in his lame duck era. What does that look like in DC? - Texas Standard",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkZEOEdENENnMEI1RmdUZENJN1Qwei1lNF9pUzNEcDlFUVp3eUg4R0Z2eWdqdk9GTFk2d3A4WlQ0U2ljT3FMQW9aUHJ5N1pCbFlEdkpCb0ctSFotY2Y4YkF4MDIzSkxrcEtqNEVhdExBRHNZeW8ybzMtajJSUnFyNVdvNnBJdw?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 16:35:58 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
+    "2026-W50": {
+      "talarico": {
+        "positive": 1,
+        "negative": 0,
+        "total": 5
+      },
+      "paxton": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      },
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      }
+    },
     "2026-W49": {
       "paxton": {
         "positive": 2,
         "negative": 9,
-        "total": 24
-      },
-      "talarico": {
-        "positive": 5,
-        "negative": 3,
-        "total": 28
+        "total": 25
       },
       "general": {
         "positive": 2,
         "negative": 5,
         "total": 27
       },
+      "talarico": {
+        "positive": 5,
+        "negative": 3,
+        "total": 28
+      },
       "both": {
         "positive": 3,
         "negative": 1,
         "total": 8
-      }
-    },
-    "2026-W50": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     },
     "2026-W29": {
@@ -2059,14 +2063,9 @@
         "total": 1
       },
       "talarico": {
-        "positive": 1,
-        "negative": 0,
-        "total": 5
-      },
-      "general": {
         "positive": 0,
         "negative": 0,
-        "total": 4
+        "total": 1
       }
     }
   }
