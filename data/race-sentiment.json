@@ -1,9 +1,205 @@
 {
-  "analyzedAt": "2026-12-09T14:38:09.158Z",
-  "newsFetchedAt": "2026-12-09T13:26:51.635Z",
+  "analyzedAt": "2026-12-10T05:34:16.057Z",
+  "newsFetchedAt": "2026-12-10T04:28:49.813Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 10,
   "stories": [
+    {
+      "title": "Ken Paxton seeks to terminate DACA in his final weeks as Texas attorney general - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0dkRlpqTEUzcXZvbUhMRlpEZm41TUZsTTlQUk1iWHFtX1ZnT2Q3RDEtQTJZcWRKYWpNVEhzQ1JDZkwzQloxODg2ZFRfTHpkbHJ1YlU1cmFDdV8wMHBuRHE1am5xN2RCMEFMX1k1X0xsVUFtdmxVM2lsZXVWZFhYNkd2aXhsNi1VelFyYmNaNmpNUVctbnpZ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:28:19 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide",
+      "link": "https://feeds.texastribune.org/link/16799/17566607/daca-challenge-texas-paxton-immigration",
+      "pubDate": "Wed, 09 Dec 2026 17:46:40 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IREhFWWRfcWpQYk8zNnhxeU9jcWRrVzIxWlJfZXpFU2E2aU5qMDI2RE9rTTh0b1RYZEthRWZySHFrdEtXSThJZ1ZROU5aM3k0bVZTTHRXa1owbW83clF0MA?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘Satirical’ bill filed to ban Hitler, Stalin, some Texas Democrats from gun shops - KXAN Austin",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORGNxdEFNNDc1c0RwVWZjQXI4QlRXMjhrSWpXY01DYl9CMDJtY25Gc3VYYVJzdy1fUWlOdHZCbUhPRm41M3BidzEteUFSdG10VTNwaGcxWVFPSVlCVzBjSV9FQWhBbkhhYTdVZVJMZlZZNk9GWmxlWDlOXzhfUDBndFpMTk1ZRk1WeEdJSUxGUFJzTHAzVUFUb2V0bE5uZS1zQUlmZGdIanRfRzdIX0pNSWhPeDR3NDB1d0NR0gHAAUFVX3lxTE5rTWk5TUhQdE1OWUdBXzkxdWtDWmY4X3REeFRLQ095dVdzd3RpbDJobkw3UmduNTQ2R3NtR1o5UV9oWVdQQUZQSXpjMmJmdnUtRlRYVDYxSkhHS0FOd2N4WDVEV0IxbVptaHdhX3FyclZtMjYtakdkX3h0TVY4aWtDcnZONXVZcEdOeVpvelpuaHNOWFFGUE13eDVzQjc2LTFOdFJzUW1KRjdFQkUtV1dSWi1GcE5YeWxWRGcxSVBJWQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:54:07 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide - El Paso Matters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnRaR2E2bmF1MnItdThSS3hIbmNsY2s5OUxVdEJmR3lzampHTzA1OVhZVWM2VVpEZ1ViQUs5UWVDMzJhMEJ4MXI3eXBncHRPcllsVzQ3ZFFQRDJFem14cVVXTnRUcHY2OUV1S3RFSXlkSDRQNU1rZnhLLW1PTnh0a0RJVUJFdU8zU3hlTTg2dFh5ZFJDejM2SjBLUHRBODh3?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 19:21:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFhMVTR5dmhmTm5IckNtd0ZWREhQWXZRNTNlNVQ5WnlhMklpZEdzVjZ6ck5OOVFtQzVrRzR2dmhqRlVnWnMtNklGSTBNbkVNY014R1Z3TVUzblRKSTQ1RTFvZXZjVXUxZmh3Z3JRSVZwNjFBUnE5SDk0djh5Z2xKQzBFNXl0Yjg?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 17:46:40 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Senate Republican Caucus Unanimously Re-Elects Chair Tan Parker - The Texan",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQd3pOeWFEUXZDQXBUWS1BS0tPcjd2TGE4WEZTd0Y0NnY3dDB1ZUFwUzBtYzlMRk9xSXNjSFI2dTd1ZDNqS00tdkNyVFhIOElCM1U5d1N6Z2xyR1UzNWdDUU92SW9UbFpoclhEeXBvQy1MX21VQ2RGMV9qZm5XV2VsVmtNanRWWlQtZFNzTWpJbU4zU0hSVGlNd0dWUi1hV1BER2J4V3A1U1ZxcFpRb1VzMkdkSGRuS3hyMExKUGtWRGYwWmxyLWs1ZVRvOHNWSTRId2w0b1VQUERXbVNXcERHY0o4RlA5VElMcFAwdm1vSGVmMl9VQ3FocEo1UGtQYVNlQ0xFb0FGS1BwdFJobUJVbw?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 19:02:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas senate"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Congress passes Cornyn-Pfluger bill to expand Big Bend National Park",
+      "link": "https://feeds.texastribune.org/link/16799/17566807/texas-big-bend-national-park-expansion-border-land-cornyn",
+      "pubDate": "Thu, 10 Dec 2026 01:32:34 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Midland's data center project in the wider context of Texas politics - Midland Reporter-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblYxclYwWGdmTUpPYWR5VHRNSjZYbkMxNk5EVmtfN0t4aE9Ya0V3QS1YNWROLTBueFpoMzBFLXU3NFg1WFAwWDhIV2plVjN5MkhaOWREUHcxdklPZ0w1Sm1yYVlCdkJ4RkdQV2F5V3poZEJnS21VcVlWX0xEZTJJZi1GVmNpdV9LSnpvNWpzWmtEVGtnQVk1STZmQQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 13:36:51 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W49",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas U.S. Senate Election Live Results 2026 - AP News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00Vmo1MHN0Sm5aUkpnYzhncG9scWdWS3pjUS13YzdBSlBlRlRYUDdMUWg3Ry04Y3QxSzNWU3I0QXFVTGtDX0dBbFU4UV9MN2ItSnR0dEROaExzdFV6eXdlYTF1U1NSNmZnbHJQOTlULVBFZXljMHc?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 00:56:23 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "senate election"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Democrats return to Congress divided on how far left to go - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenFOOU0wMEw1VklpQ1ZoTGFDNGs5YVhpYUs3UEtDbXJHY2VRUnN6QVNPRy1kMkw5WGVjd2p3YUNlbHlNYkxmU3JJTC1mY3ZpTjVpMUo2Y3ZMa2ZRSE5sWVdOLWVSQ0NYczVIYTFsbkd4S3E3NFJJMHBYSnRnNjdnSDFWUC1jZkxCTTN6OA?oc=5",
@@ -1817,237 +2013,36 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "How to watch: John Cornyn to deliver final address on the Senate floor - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbkhiYS1TWlVGS0JhRmh4UFNrV0ZsckE3OS1qdTZzb2hCSXpybWFQQmFGS3NpbHJEU0hnaEV5ZnhsR0xtUFZBWW1NTnRMWjFCNXpfLVBDUXpPWHEzbTFoZWQ4QnlJdk9GS0YwaWt3WkdfSzNNa1VDMEFPdmdVMXpyZnpOWTlwWjNobHpkWGRwQi11TXZJRjV5azJLUnl1Y3NQaW5WVkhuV2pydkhRUzFNLVJrOWxuNVFENjVlMXBZd1RKdzVfN2RnbDAxd3VKNWUyeHBZS2dQYXBENDFyc3lTbWdYdmVESTZ2Tk80ZlNQQllUQQ?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 17:59:36 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn - Britannica",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxMlRaRi1pMVVVZ3Vhb3k2TXNiQUFvcV9PbG02T0FxV3lRTUpSZUpROVp6TzE0T19lTURfQ2dxS0l2Wlp3eXFuZHpLakwxb09JMERTMXgzbkVma3lC?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn says he ‘absolutely did not’ vote for Paxton in Texas Senate race - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZFdzWGlLM2c0Tm1USDlLSEVrRUpKXzl0LXZPTGp2dGxVZzJBZHMzSVU1a3M0RzF2Mmplb2x0dTRoR2hMVVBZZ3o4cHMxY0JHN2ZWVUlmZUoyMHMzRmM5WHRtd0txQXdFT1VjTFEzb0pwMnRXOHhkbXUxSkM5SHVlRDh5VlY5ZUYxeEhIZ1hoWWw0MS1pVXZmX0J2V2J4MzZLbDNlOHhLZnM5aGtfTzJqUFZicUJVaHpqc2RqMXF6aUc5UkRkajY1M004c2pVeEk?oc=5",
-      "pubDate": "Mon, 30 Nov 2026 23:37:46 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 25,
-      "matchedKeywords": [
-        "paxton",
-        "texas senate",
-        "senate race",
-        "texas senate race",
-        "cornyn"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn lauds vote against Ken Paxton: ‘That was easiest thing I’ve done’ - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQ1QyUmJ5NlQ0WHRUcmpsb0hzNXFsU1JNUEpublU1Ql9UTWxoUGdJYzNxaGxYdy1yOGYzMy13ai1qZXhhUEFBQUk2bkJVOTNja245S2tFVnNlTFYzajhjaWtfLUdzRkNTOUZMcnE0Mk9HU2ZBWEVtVEloRFJNQmxXWkFRNUlUSTdPSkNyVzRoS3NPNm1xYXgtRXV6LUh0REJBa3V2V2VVTG5XR0NyVTB4ZXF4TFRISTB1NVV3S2V5VndPR2xDUDhwZDNXZHEtTmhyeGRrc0lnS2h4YUtRcF9B?oc=5",
-      "pubDate": "Wed, 02 Dec 2026 00:11:47 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 20,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
-      "pubDate": "Sun, 29 Nov 2026 20:28:32 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "cornyn"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump withdraws judge nomination after outgoing Texas Republican Sen. John Cornyn objected - PBS",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWW9jUlpwQnhMeWNhdFJRWVNzblJLNW9QNDRaQ3hPMjZrNjlkbDlEWTFKaE1rQWY0U3R5M0dxYnljbmd2X2dfZ2NMbDNrRDBIMDF2SjJhLXd1TWxKdWE2aDFwZmp6SS1mMk92QUpxZGxHbnYwMFhsRW0tR0JTSTNjMkNuejYwZHBheVJyRW9QNHFPUUV1eWRFZE1OWUU0akxUek9DSFpOR2JGVFRneTRDeTE0aFVYY2psV1JSSWxOcEZjVlgxZWc?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 22:04:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn",
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘It’s a Position for Brains Not Brawn’: Texas Locals Ridicule Republican Attacks on James Talarico’s Masculinity After 79% of Young Voters Backed Him - The Nerd Stash",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMlhudjY5NjNEendNdWZocWl1T3lkWHBqc09sb1ZDUHBCaVB2aW5KTk9NVjhLUjhiWWd1eVhaT2FfV21KR3BWeFA5NEt2aXYzNW1EV1Naa0dzc2czZVEzb3ZIWVB5ckhmSWpjTGozMVgySk1STloxbzY0Ui1QU1UwTHVaLVhkSHhGMFo2cnpIVVJPSjJWWHowYTA0dUlfMTF1Z3RvTndjeHJ6TjY1Z2kwb0YwSTRtTnBUY2VjVWRVczQwWWZDdWJQRnUtT1BEc1VHTVc3X0R4dV83NXdic2dfTGdIQjBwcTZRZFlRbmdrUnBxM0F3VzVCTjc4Sy1IQQ?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 17:30:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn Reveals He Didn't Vote for Paxton in Senate Race - Newsmax",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS0xDUl93RTFNd2pSdHNYdURpQlVWRFhVVjZ6UWdjM3pJUWoxTW5Xazk2ekhScVB5T3RtZXRQS0ViNE04LXRvU3FnVkhnOGVRYzNDU2hHa2xaYXdkSlpfMXVHM0Y3M1dJOGcyQm1TVW8xN1V3ekY4bWJqS0pzSjRXXzRlcVM0QzR1OE55S3ZR?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:29:43 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "senate race",
-        "cornyn"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-elect James Talarico is hiring in West Texas. What to know - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYWV0Tjh6TjFEREYtc3V1dHRhazRYakhFbHg1aUNyRS1qVkdIQTVwYk10UVdFOEp2LVg5ZE55YUNqeS1ialVCcm9saThiSWF5MktXdmJtQ3llbEFtLUJ5UVJMMVRKcUFJMkp0Nk45cTdkeW5rV09iWmhzQUdJbUZDeTVQTE9ldVdhZHl5YXZpNkNxM25m?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:16:14 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-elect James Talarico posts jobs in 8 cities, Washington DC - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3V0ZlJGOTI4ZTUwWGFsbUpmUkpNSlZYOWJpNmZKd0xsZmxxVlFtcURhMVRlb01ieUkwLVMwcXR6cWhrTWlLN0FOR2draDZHaTc3MmVGakVLeHZnOE9DLUFsU0p0TW1DRUlhZmdOdGczZGY4NXljd2RrSjhfSnZjam9pdVJQc1F4MEgtWXp1dWVHZVdC?oc=5",
-      "pubDate": "Tue, 01 Dec 2026 16:13:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W48",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W49": {
-      "general": {
+      "paxton": {
         "positive": 2,
-        "negative": 5,
+        "negative": 9,
         "total": 24
       },
       "talarico": {
         "positive": 5,
         "negative": 3,
-        "total": 27
+        "total": 28
       },
-      "paxton": {
+      "general": {
         "positive": 2,
-        "negative": 9,
-        "total": 20
+        "negative": 5,
+        "total": 27
       },
       "both": {
         "positive": 3,
         "negative": 1,
         "total": 8
+      }
+    },
+    "2026-W50": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
       }
     },
     "2026-W29": {
@@ -2061,22 +2056,17 @@
       "paxton": {
         "positive": 0,
         "negative": 1,
-        "total": 4
+        "total": 1
       },
       "talarico": {
         "positive": 1,
-        "negative": 1,
-        "total": 8
+        "negative": 0,
+        "total": 5
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 7
-      },
-      "both": {
-        "positive": 0,
-        "negative": 0,
-        "total": 1
+        "total": 4
       }
     }
   }
