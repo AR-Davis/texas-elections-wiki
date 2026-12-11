@@ -1,6 +1,6 @@
 {
   "race": "2026 Texas U.S. Senate (Paxton vs Talarico)",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "source": "Wikipedia: 2026 United States Senate election in Texas (General election polling)",
   "polls": [
     {
@@ -11,7 +11,7 @@
       "marginError": 4.6,
       "talarico": 49,
       "paxton": 46,
-      "undecided": 1,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -44,7 +44,7 @@
       "marginError": 4.3,
       "talarico": 50,
       "paxton": 44,
-      "undecided": 4,
+      "undecided": 2,
       "method": "LV"
     },
     {
@@ -55,7 +55,7 @@
       "marginError": 2,
       "talarico": 51,
       "paxton": 45,
-      "undecided": 3,
+      "undecided": 1,
       "method": "LV"
     },
     {
@@ -66,7 +66,7 @@
       "marginError": 3.4,
       "talarico": 50,
       "paxton": 43,
-      "undecided": 0,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -77,7 +77,7 @@
       "marginError": 3.3,
       "talarico": 48,
       "paxton": 45,
-      "undecided": 0,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -88,7 +88,7 @@
       "marginError": 2.9,
       "talarico": 51,
       "paxton": 47,
-      "undecided": 2,
+      "undecided": 1,
       "method": "LV"
     },
     {
@@ -99,7 +99,7 @@
       "marginError": 3.2,
       "talarico": 48,
       "paxton": 49,
-      "undecided": 1,
+      "undecided": 2,
       "method": "LV"
     },
     {
@@ -110,7 +110,7 @@
       "marginError": 4.9,
       "talarico": 50,
       "paxton": 47,
-      "undecided": 2,
+      "undecided": 0,
       "method": "LV"
     },
     {
@@ -121,7 +121,7 @@
       "marginError": 4,
       "talarico": 49,
       "paxton": 45,
-      "undecided": 2,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -143,7 +143,7 @@
       "marginError": 4.6,
       "talarico": 51,
       "paxton": 43,
-      "undecided": 2,
+      "undecided": 5,
       "method": "RV"
     },
     {
@@ -154,7 +154,7 @@
       "marginError": 2.2,
       "talarico": 49,
       "paxton": 47,
-      "undecided": 3,
+      "undecided": 1,
       "method": "LV"
     },
     {
@@ -165,7 +165,7 @@
       "marginError": 4.2,
       "talarico": 49,
       "paxton": 43,
-      "undecided": 5,
+      "undecided": 3,
       "method": "LV"
     },
     {
@@ -209,7 +209,7 @@
       "marginError": 2.5,
       "talarico": 49,
       "paxton": 49,
-      "undecided": 0,
+      "undecided": 2,
       "method": "LV"
     },
     {
@@ -231,7 +231,7 @@
       "marginError": 6.5,
       "talarico": 48,
       "paxton": 43,
-      "undecided": 2,
+      "undecided": 5,
       "method": "RV"
     },
     {
@@ -253,7 +253,7 @@
       "marginError": 3.8,
       "talarico": 50,
       "paxton": 45,
-      "undecided": 1,
+      "undecided": 5,
       "method": "RV"
     },
     {
@@ -264,7 +264,7 @@
       "marginError": 2.8,
       "talarico": 48,
       "paxton": 49,
-      "undecided": 2,
+      "undecided": 1,
       "method": "LV"
     },
     {
@@ -275,7 +275,7 @@
       "marginError": 2.6,
       "talarico": 44,
       "paxton": 40,
-      "undecided": 0,
+      "undecided": 16,
       "method": "LV"
     },
     {
@@ -297,7 +297,7 @@
       "marginError": null,
       "talarico": 49,
       "paxton": 44,
-      "undecided": 3,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -308,7 +308,7 @@
       "marginError": 3.6,
       "talarico": 47,
       "paxton": 47,
-      "undecided": 2,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -341,7 +341,7 @@
       "marginError": 2.9,
       "talarico": 47,
       "paxton": 44,
-      "undecided": 2,
+      "undecided": 8,
       "method": "LV"
     },
     {
@@ -352,7 +352,7 @@
       "marginError": 4.4,
       "talarico": 48,
       "paxton": 44,
-      "undecided": 3,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -363,7 +363,7 @@
       "marginError": 3,
       "talarico": 50,
       "paxton": 44,
-      "undecided": 2,
+      "undecided": 3,
       "method": "LV"
     },
     {
@@ -374,7 +374,7 @@
       "marginError": 3.3,
       "talarico": 50,
       "paxton": 47,
-      "undecided": 2,
+      "undecided": 3,
       "method": "LV"
     },
     {
@@ -385,7 +385,7 @@
       "marginError": 4.3,
       "talarico": 48,
       "paxton": 45,
-      "undecided": 1,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -396,7 +396,7 @@
       "marginError": 3,
       "talarico": 46,
       "paxton": 45,
-      "undecided": 4,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -407,7 +407,7 @@
       "marginError": 3,
       "talarico": 51,
       "paxton": 49,
-      "undecided": 0,
+      "undecided": 1,
       "method": "LV"
     },
     {
@@ -418,7 +418,7 @@
       "marginError": 3.5,
       "talarico": 45,
       "paxton": 48,
-      "undecided": 0,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -440,7 +440,7 @@
       "marginError": 3.5,
       "talarico": 48,
       "paxton": 48,
-      "undecided": 0,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -451,7 +451,7 @@
       "marginError": 4.5,
       "talarico": 51,
       "paxton": 45,
-      "undecided": 0,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -462,7 +462,7 @@
       "marginError": 3.5,
       "talarico": 47,
       "paxton": 44,
-      "undecided": 4,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -473,7 +473,7 @@
       "marginError": 3.6,
       "talarico": 49,
       "paxton": 44,
-      "undecided": 1,
+      "undecided": 3,
       "method": "LV"
     },
     {
@@ -484,7 +484,7 @@
       "marginError": 4.5,
       "talarico": 45,
       "paxton": 45,
-      "undecided": 2,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -495,7 +495,7 @@
       "marginError": 4.4,
       "talarico": 50,
       "paxton": 44,
-      "undecided": 2,
+      "undecided": 4,
       "method": "RV"
     },
     {
@@ -506,7 +506,7 @@
       "marginError": 2.3,
       "talarico": 47,
       "paxton": 46,
-      "undecided": 3,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -517,7 +517,7 @@
       "marginError": 2.9,
       "talarico": 46,
       "paxton": 45,
-      "undecided": 3,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -528,7 +528,7 @@
       "marginError": 3,
       "talarico": 47,
       "paxton": 46,
-      "undecided": 2,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -539,7 +539,7 @@
       "marginError": null,
       "talarico": 50,
       "paxton": 45,
-      "undecided": 0,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -561,7 +561,7 @@
       "marginError": 4,
       "talarico": 46,
       "paxton": 43,
-      "undecided": 3,
+      "undecided": 8,
       "method": "LV"
     },
     {
@@ -572,7 +572,7 @@
       "marginError": 2.8,
       "talarico": 47,
       "paxton": 46,
-      "undecided": 2,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -583,7 +583,7 @@
       "marginError": 3.6,
       "talarico": 48,
       "paxton": 43,
-      "undecided": 1,
+      "undecided": 7,
       "method": "RV"
     },
     {
@@ -594,7 +594,7 @@
       "marginError": 3.3,
       "talarico": 48,
       "paxton": 44,
-      "undecided": 0,
+      "undecided": 8,
       "method": "LV"
     },
     {
@@ -616,7 +616,7 @@
       "marginError": 3.3,
       "talarico": 48,
       "paxton": 42,
-      "undecided": 1,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -627,7 +627,7 @@
       "marginError": 3,
       "talarico": 46,
       "paxton": 47,
-      "undecided": 2,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -638,7 +638,7 @@
       "marginError": 2.8,
       "talarico": 42,
       "paxton": 39,
-      "undecided": 1,
+      "undecided": 14,
       "method": "RV"
     },
     {
@@ -649,7 +649,7 @@
       "marginError": 4.7,
       "talarico": 47,
       "paxton": 43,
-      "undecided": 4,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -660,7 +660,7 @@
       "marginError": 2.8,
       "talarico": 47,
       "paxton": 45,
-      "undecided": 2,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -671,7 +671,7 @@
       "marginError": 3,
       "talarico": 51,
       "paxton": 48,
-      "undecided": 0,
+      "undecided": 3,
       "method": "RV"
     },
     {
@@ -682,7 +682,7 @@
       "marginError": 3.6,
       "talarico": 48,
       "paxton": 45,
-      "undecided": 0,
+      "undecided": 6,
       "method": "RV"
     },
     {
@@ -693,7 +693,7 @@
       "marginError": 3.4,
       "talarico": 45,
       "paxton": 40,
-      "undecided": 1,
+      "undecided": 14,
       "method": "LV"
     },
     {
@@ -715,7 +715,7 @@
       "marginError": null,
       "talarico": 47,
       "paxton": 49,
-      "undecided": 0,
+      "undecided": 4,
       "method": "LV"
     },
     {
@@ -726,7 +726,7 @@
       "marginError": 4.5,
       "talarico": 47,
       "paxton": 47,
-      "undecided": 1,
+      "undecided": 6,
       "method": "LV"
     },
     {
@@ -737,7 +737,7 @@
       "marginError": 2.8,
       "talarico": 42,
       "paxton": 43,
-      "undecided": 3,
+      "undecided": 10,
       "method": "RV"
     },
     {
@@ -748,7 +748,7 @@
       "marginError": 3.5,
       "talarico": 43,
       "paxton": 45,
-      "undecided": 4,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -759,7 +759,7 @@
       "marginError": 4,
       "talarico": 46,
       "paxton": 46,
-      "undecided": 4,
+      "undecided": 5,
       "method": "LV"
     },
     {
@@ -770,7 +770,7 @@
       "marginError": 2.8,
       "talarico": 47,
       "paxton": 44,
-      "undecided": 3,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -781,7 +781,7 @@
       "marginError": null,
       "talarico": 45,
       "paxton": 38,
-      "undecided": 3,
+      "undecided": 14,
       "method": "RV"
     },
     {
@@ -792,7 +792,7 @@
       "marginError": 2.8,
       "talarico": 45,
       "paxton": 45,
-      "undecided": 2,
+      "undecided": 8,
       "method": "LV"
     },
     {
@@ -803,7 +803,7 @@
       "marginError": 3.3,
       "talarico": 46,
       "paxton": 41,
-      "undecided": 0,
+      "undecided": 9,
       "method": "LV"
     },
     {
@@ -814,7 +814,7 @@
       "marginError": 2.8,
       "talarico": 42,
       "paxton": 34,
-      "undecided": 5,
+      "undecided": 19,
       "method": "RV"
     },
     {
@@ -825,7 +825,7 @@
       "marginError": 3.3,
       "talarico": 44,
       "paxton": 43,
-      "undecided": 5,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -836,7 +836,7 @@
       "marginError": 4.1,
       "talarico": 47,
       "paxton": 45,
-      "undecided": 0,
+      "undecided": 8,
       "method": "V"
     },
     {
@@ -847,7 +847,7 @@
       "marginError": 2.5,
       "talarico": 44,
       "paxton": 46,
-      "undecided": 3,
+      "undecided": 7,
       "method": "LV"
     },
     {
@@ -858,7 +858,7 @@
       "marginError": 2.8,
       "talarico": 46,
       "paxton": 46,
-      "undecided": 0,
+      "undecided": 9,
       "method": "RV"
     },
     {
@@ -869,7 +869,7 @@
       "marginError": 3,
       "talarico": 44,
       "paxton": 44,
-      "undecided": 0,
+      "undecided": 12,
       "method": "LV"
     },
     {
@@ -880,7 +880,7 @@
       "marginError": 2.4,
       "talarico": 46,
       "paxton": 49,
-      "undecided": 0,
+      "undecided": 5,
       "method": "RV"
     },
     {
@@ -891,13 +891,13 @@
       "marginError": 3.1,
       "talarico": 37,
       "paxton": 38,
-      "undecided": 8,
+      "undecided": 17,
       "method": "RV"
     }
   ],
   "averages": {
     "talarico": 47.6,
     "paxton": 45.1,
-    "undecided": 2
+    "undecided": 5.3
   }
 }
