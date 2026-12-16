@@ -1,9 +1,170 @@
 {
-  "analyzedAt": "2026-12-16T05:10:10.586Z",
-  "newsFetchedAt": "2026-12-15T11:55:02.873Z",
+  "analyzedAt": "2026-12-16T16:14:50.532Z",
+  "newsFetchedAt": "2026-12-16T05:46:55.719Z",
   "totalAnalyzed": 100,
-  "newThisRun": 15,
+  "newThisRun": 8,
   "stories": [
+    {
+      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:13:18 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn",
+        "texas gop"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton is betting the blue wave was a blip - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFpfbXV5czNVYUdDVFBxZEV5dW0yVjJ1TGt0US16RkdGTmFwV29qblZ0b0oxaV9IMW9MLVk4NGh3YW8zX09fTUxnRWhfRVR3Y0Ryb3JHVlRYZFdoMlNMcXZKTmRHaF9PYVRYM2NQTGNhVXVJQUpqbG5aeXF1cWt0U2xTUzBYT1dlY2JaMmVlQmRJaWttd1B6UV9zZFNUX1p2ZHk4T3lsMnJLSXhZUDRtMEtPLUpJVGxjQXMyUw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 12:16:40 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Democrat James Talarico flips a US Senate seat in Texas and sends a shock through the GOP - 6abc Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMihw5BVV95cUxQYlkwMmZvWjFtYWhQRG5sNHFDcXhaRWtnLVFXeWwzenZuWW1KWWJObEFObVVaWndicjBjT2pRZm8wMXZmWUo5ZVdScXQzektpbnFUQjI3REZSNnBqRHlDWldTSkJWcDlIc0hQYzR6Z3dHTkNKZjJZcWFUel84TWg3cHFxRW0tNXgzYUU0Um5DOExwQXJHZjZHUEZDd1NoZ3lUVFpKMEVDYUM1eG1rRDB5c0gtRnNBT1V0X2R4VUVwemtadTlXWl9hWnVEUGRLSng1M1FWaVM1QjYwenZCNWlRdXdMRmhQM0Q0VVBMUTBldDgwTVV6NE9NU0toTVVDYkd1bWpFbGNKeldvQ0dTZEJSYUt2THJJQ3RhdGdRVjFBNUtVVXV5YUhralBOczBCQ1hSc09vLWtPbVdSTjFTaUl5a2dXVElvcEt2LWptSkZCYXl6dXM0YTRLQ01nZm9pVXJ0bmY3MzBRUWJ3LXl4QTNFTTBMYkRIMlZTY1Qxc1VTYTBwYlQwYTdLVFh4VkdIMzM3S1hzVzNNR1ZkekdiNk9ZUDhrcTkyZzN2WjBxZGN1UWhiRE1VeGl5ZWpoVkpTU0Jaa2I4YXpZaUNwdUh4NjZrb1BjdUo5U0VTTnJRWUZIWWdmempPOW9lVlNDUnRMMm4tYzd4QXJoem8zVXpRUExXRkRZdmwyQXBkZVBZZy16UGtJWDhXQ1hoTHFOeTF3Nk4wR2lwOVlXYy1EMHhhdzVXM1c3ckc2ZTZpeWVXX1VEMkFlMDlOenNKdWd3N0RyVjVlc04wWjhpMjZianNRZE5NZ2hydGREVTJnOENVQWVKMkEyWTBUVzVoVzlaMkNuMzRoTndVR1VVZEtieHpZT1BmVmROUl8wcFhmQnZtRUJiVXpqLTd5YlczYklWbVhQaVF4QXRCSXBxdXZoV1FMUkpfMXZLcHc4ZTRvb2VlRmVxWkQ0UEZzTXFSbU56SGQ3QUl1d29BZF82T3JXR09UUmFTVUR2TkQwQzNxQXM0MzVRTFdHRzI3bUZaQmNjWkNiTDZ0MlZ0dTVYN1M2VHkxZGN5bWtVN3RpVndVQ21OX29rTGU5SzI3Unc3RWY2dHNWcGVfSzRMY1ROdDBNMzh0OVl0a00zSkx6YjlPcGpXMm9KZV9McnFIXzdoYy1GUlhNYVFiZmdoYnAxZUxrUzhkYUZJOHBCTEFUSW5VT28xN0hIbEtWTDByUHlzaFRaY19ONzMxdFBkQUNMNTlET0J4UDZqU3R2YTdZZWNJWTlnYkRfbXpFZlBtRWFFU3kwTEVmbURpd3Fid3FsWkJJakpfR0o4WjhTZzM4eExGSHozSEtuMlZlWUZWeHlPU0h6dkl1WjNsRVl5ZmVnSkdjT1Y1dXNQNjJOb3A0THNscm9vYWxkZURuWHZrYUs2OVhUNXhkUFUxNllrbHROelFfLUlydEg1Wng2d0xjTFdSeVJEcDZZd2kwWEoyUDY1UzBLaU1DaWJ1LTFGTnd0TnZTbktiNTVDOVVYMDlwZW92d2QwQmRqQjJKamk3NlJXTnVoLVNOVXdqTmpvLVB0ODlBQ2ZTc2dTeGdoM29qYnBTVEhYQU9UQVFpVjhkbl82WFB4bG5oUF82cTZDWGFGUWxjU01ORU1nSk9LTUxFWHluM3lkMGVwZDRDMjdXUVRzMnU0S0o1bVhkX1l3V25lOE1tSEItMWRZenV0LWtMU21pWldqT3pXWkhIeE5GOHNBRzQ0TzUyNzBVcC1FUnlYS0dVTExSVTlXajROQmVnaVpLRXoyUnRpUFR0SEdXeGI5Wmo1Z00wTzR6bzZ5dFNRNERIa3VzbWFDNFoyRW5qVmZkMGMzRU8wY2VUMjg1eDNtd0NwcU1waUhoWlJzT3piSDN6TzA5d09CWTRYUXNwTGNfT3ltQVE0bi1IWWVlblI0MFpKZG5HU2stR29jRDNQeWFwa05JenhRckRVbGZYSTRLeTI2am8yYmhCR3E4RjlPRHlsbjZlcHU1YTJVTC1Fd0hvYXpDbGFBTTNaQlB1dzFYWTNkQzAzRWZFTVBHQnlxTW1xMVQ0b1RrTmZ6NUphcHdqRzlrRkVjYmJIdkxtaEZDMVhodHcwRnp1TWxld3B2YXZEakgwSEl0Ql9HU2NzUTdwVTRrMktFMFlSdFRSZm82d3VGRzVOajBuTG55MFNibkJhd1E0ZmQ5VTV5a3lFNWU2OWRiVVpoLWx4M0g2eEZFenM5cHpqRVFraWVqSWFiWTRlUzVrQkZhVmxMZm02RE9Dc2JjZlhyamdQdDNVSGh3dzNxVGExYmR1VmNMYWtFZFpYbmlCaHU3SXRTRUFVc3pFNk9IYXIxZUFPVXFOdk5VdnBpLVBlbEFJWC1iOWc5Y2QzRENnaU1BaW9RWm5Hcw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 08:16:13 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico Uses Christmas Sermon to Attack Trump - National Review",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXRDMkE2dWgyemRMLVlKWExVVU1CRXFCX1dCWkhyanp5dk82c0xzbzM3Smluamg4Q1ZycGlBcFQ2UkdnN1F6Q3RYTC0wdGpjUFlERXZERVNLdnczdktwVUZBZnNYQUpZRk5lS0wwTlJsYm5YTGRRbEt2cnB0SThjMU1aYkpwUWZmcldUZE9YdUtHM0V0Zk1vY2ZDRmwzdzBoOFgxWEFjRDV6UQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 18:58:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ted Cruz, Ken Paxton react to Supreme Court's Ten Commandments decision - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSDJyMm5DRG9ZSV8zVzVpcnJ2cTJSRHpNWmhuQ2l0T2lReERCU3FUTUF3QnV2YlJyV09GWjQ2T0syamxwMERUcVl6RFNWOXVfR2VsZ3FuZlBGSGJuczhLTTJibFluUWtFWTMwT2hmbW9rbWk2cEpjM0JVN0V5emV2SGZPLTRvTXdfOW42UGxJeWYzM1FXVVdJMmU0STZjWVFzUkwwUUM0bVQyLVM5dDNqZGpxcUVjQnlIbGRuaW4xbEkzbmh2Z2ZvdzU4NXFyaE5yR0NKRw?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 18:08:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen.-elect James Talarico says ICE would detain baby Jesus, Mary and Joseph today - Washington Times",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0FxM1FHWERydkFYTFdyc1h4c3pMUkpKRVJKZGNrOF9yQWlxX1dKeHZYeEtGZVRsR2Zkc0FRc2tkTjhibzdjVUlidkpxNDZNTzY3Y29kWmljekJMbkZxdEtMUlJqTHNwLWdpbjUxbWZWVUJqVGxHR2lCV1llc2F3azE1Z0s1RDRxLUVQUUVSUEZjNnFyQ2lRNjRrZ0xQX1EwQ1FzREpwcXNFVWVYUlh4UzE1OG5zX1ByelJv?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 17:57:58 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Franklin Graham Unloads on James Talarico for Using Baby Jesus to Push Immigration Agenda - Townhall",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNFFndEJ4bGdHVVJPdHE0RWJYd2JOeTNITVlEQlVndkt1SnRRNHJBanpLaHRiNlBQX3ZXejJUYi1lSnJYN2xFcl85QVkwRkpVNERTbl81QVhOV0FRcnQ0MkhQSy1vNjdFNHlwUHk1aWt4VW91NXJ3WWdsMVk1eVA4MWhJX1NDNHdXU19TRWxnUEsxTzktZWt4SFp1OVMxYWw2R2kwY1RHcUpjbGFsRTVpcHdIMHdNVGljcU9WUUJTWmUwVW1iaDhDUmg5czZnYkJsTjNPanBwWjZTOTkxbTIyMlVR?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 16:45:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 10:49:27 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senator-elect James Talarico takes aim at ICE, compares Holy Family to immigrant families detained by ICE - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT3phT1ZYNFdiaWliQXFhTXpzb2VXMWFzYWUzdXg1emxwM09LekE5WEJFUlJDc1UzV3A1TUpfRTdPTkdMZkMwTExrT0pZQU52Nk93YWwxaTNPVE44YmRsMnF5MHNXT182R1lBYmpFdU1wWFRENG1QbGxXTjQwajlRbEhGYUNOamxxLXlR?oc=5",
@@ -1816,178 +1977,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats return to Congress divided on how far left to go - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenFOOU0wMEw1VklpQ1ZoTGFDNGs5YVhpYUs3UEtDbXJHY2VRUnN6QVNPRy1kMkw5WGVjd2p3YUNlbHlNYkxmU3JJTC1mY3ZpTjVpMUo2Y3ZMa2ZRSE5sWVdOLWVSQ0NYczVIYTFsbkd4S3E3NFJJMHBYSnRnNjdnSDFWUC1jZkxCTTN6OA?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 10:09:17 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Incoming Texas Democratic leaders tap Republicans for key roles - NBC 5 Dallas-Fort Worth",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSmhrTjIwWk9fQ0NLeG1qRXZUdWJvaVV0TjV0elJMOFhiUXlYRUlyTDdwZjFCQzFEMzk0VmhPMTFJUVdLbEpDRDBiNk00SXp3bGZ3d1UzMHNRT2lqNTVaQk4tNnpFNGtnLUlmVmdHTVNfcmgwM19JVTN5aFRxNm9wMlcxMVU5cjl4ZWVtcm8tYzhFWnM4Vm01RHIyTndKaDVtUllUZFZJZU8wdXVtcXYydVcweFI2MTRpZDBVZjNFYjlseUlxQ0dXRlhrX0FBdGfSAdcBQVVfeXFMUFNiSHBkR1R4SzBNVjd0bk9STDB3RWhka1lwMFF3S0g4aWtnTDZGSV94NklXVkVMM2g4YlIwMGE0V0NhREdvQ1hURDU2dGdXWGQ3WkpURk1OVjdhVFgwODctRGxaclZzemctNGV1RkowU0lhRHVHTFNOdHhFSmdGcWw3SlZTdzB2RTBMQTA4RUotajZYQmFENlRLS3VWc0NOMmhwLXpPM3EyYzJMRWNwVVQ1Ri1DY3JtZlFteU1naWdSQlJqRU9ZTWVUT3BQQ3N3cGllZzgwNG8?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 00:14:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas democrat"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Harris County Judge Lina Hidalgo says she wants to nix 'pay-for-play' policy before leaving office - ABC13 Houston",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUVJJb1YxZ0U3M3dJa19iOExYbXh2SjktRUFETmxfOE5CSV9WdTdqNWhzeFIwVjFGRXdveXNYYThVb1VwODZPTWxzdFZMa0xhNjE1aDZjSHJyUWpsVXFyakh3MWYxOGFXTmxyVzd5NWFHeXgycHN1SlFFZ004WnRQQ3ZaeDRvc3hjVHVHVnpjVVJqZ2hrMzVYaE04dFJEMllJRThjQzRSUQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 01:03:23 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "harris county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "In bid for more clout, Texas Republicans win just one of three top U.S. House committee races",
-      "link": "https://feeds.texastribune.org/link/16799/17561960/texas-republicans-house-committees-ranking-member-fallon-gill-gooden-jackson-congress",
-      "pubDate": "Tue, 08 Dec 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Nathan Johnson names first assistant, solicitor general as his attorney general’s office takes shape - Houston Public Media",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQaWZFUmQ5czItWjl2LTYtQ1BqZ0h0cXA5bVp6eXRGdFUxeGotR1VlWjBvbnZtV2w1NjRZVFhwUHlwTm9YeFJ0VE5ESWY1b29tejYwbVlKNktlVGdVOFhhZXZqbnBRNUhqX2FDTlptOUpoSFNDdm5FaDRkbm9yc2EtMUM2S2hqeEFIWkl0MGMtMVRJUmVvZEdrWE5yYUhsZkp3cGl2YVpBOWdJMXhzZVFLYXZWdlJRVlktSGtxM2pGWnRXOTJJekUzZlNsNWRPT3RtWTloUG9hbi1wT1JMSzhxdjRXXy0yVEVuSnNvNEw3QkpJWWQ2b2M2MGF2UnVhekRjMlJFMmxqbFQ5aXNKQ3fSAY4CQVVfeXFMUGlmRVJkOXMyLVo5di02LUNQamdIdHFwOW1aenl0RnRVMXhqLUdVZVowb252bVdsNTY0WVRYcFB5cE5vWHhSdFRORElmNW9vbXo2MG1ZSjZLZVRnVThYYWV2am5wUTVIal9hQ05abTlKaEhTQ3ZuRWg0ZG5vcnNhLTFDNktoanhBSFpJdDBjLTFUSVJlb2RHa1hOcmFIbGZKd3BpdmFaQTlnSTF4c2VRS2F2VnZSUVZZLUhrcTNqRlp0VzkySXpFM2ZTbDVkT090bVk5aFBvYW4tcE9STEs4cXY0V18tMlRFbkpzbzRMN0JKSVlkNm9jNjBhdlJ1YXpEYzJSRTJsamxUOWlzSkN3?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 14:16:09 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "attorney general"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ted Cruz Touts Alignment With James Talarico on Texas Border Funding - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd014VDF3V2pDd2kxMHRHaUx5am9CZnN0Z2JHTm5aRUMtVTlvWloyZUNuVy0xOTA1aWttRm9IbllCcWRjNk1uYnJHemd2c3RJS3RSVHNiXzIyQUc0WWlqVElsblZjM0pTVnNKNjV6VVVjeFVRbDVkQktXVEV3bnhPTzNLVml5NjZvQTRoLUZLREVCOXpwY3JJakFKXzhrMFNvTUtxY2RJUGtneTdQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 16:44:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Greg Abbott, Talarico and Hinojosa Find Common Ground on Texas Border Money - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaGFpQjdaZ3JhRDNIZ1kwRmJuck9kQjc3NC15SFo2bzBmbjNDb2pmaVRvLTRvVEl1RnBmdkpyRlBIZEtSUnBmTGc5S2xUTzcza3ViVzdWN3paRU1JU1ZaTjBJTkZCblVscHdTVUFkSFBKV3otNkc2cjR3OEdRWXJLMEpYNFVNUDg?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 17:20:41 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Harris County Judge Lina Hidalgo says she wants to nix 'pay-for-play' policy before leaving office - ABC13 Houston",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0VHSkFrQWYzWnpUbzFuaU5Mb3VzZ1hvWldkXzRUUUtHMFBINU9UcUh5NXF1TVROckdJLXllRHlaaUpqU3hoN2FNZUtjR29aZjlkZlRDeHNLVEdKY2dlaGI0b3BjX1AtTmRIekJwdEdOMjM4UWZGVEZlMEZxOXI0VEEtSkdMVkR1S2ZMUTBnSUFJMmdTdE1CekY5cURMc2VfYmxIYS1LbFJLVXA5Rmp6dHVEQm1ObkdEV1lERzJXRdIBxAFBVV95cUxQUkpyS0FrR1lPdFdac3BNaG04bXhsZThqaHBhMlZxM09yeExiMnhHX0pDcnI5NlZURWFmN1NDQWRmc1VMS1pxblFPRnFXaENEbWw1NEFDMGNVN0dxVWl1cG8ybkk4Z19MbVlxU1BtR2ZPazBQdGtfdXp1MzkyUGJWclNuN2tvT0ZTVjVWT21SYnFsVjMza3ppSTFPMGZMcjBtaGRwb2o3dWVfWnFWbXQtdDZSeG5RNE5vVlpoMF93cGpPUzQ3?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 23:42:28 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "harris county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W50": {
+      "paxton": {
+        "positive": 0,
+        "negative": 3,
+        "total": 15
+      },
       "talarico": {
         "positive": 4,
-        "negative": 2,
-        "total": 50
+        "negative": 3,
+        "total": 54
       },
       "general": {
         "positive": 0,
         "negative": 0,
         "total": 17
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 2,
-        "total": 11
       },
       "both": {
         "positive": 0,
@@ -2002,14 +2009,14 @@
         "total": 5
       },
       "general": {
-        "positive": 1,
+        "positive": 0,
         "negative": 0,
-        "total": 11
+        "total": 5
       },
       "talarico": {
         "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 1
       }
     }
   }
