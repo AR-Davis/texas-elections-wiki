@@ -1,9 +1,129 @@
 {
-  "analyzedAt": "2026-12-17T16:49:22.543Z",
-  "newsFetchedAt": "2026-12-17T10:26:05.943Z",
+  "analyzedAt": "2026-12-17T20:59:28.270Z",
+  "newsFetchedAt": "2026-12-17T16:51:30.996Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 6,
   "stories": [
+    {
+      "title": "Ken Paxton says counties can’t halt data centers in departing opinion - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWt3TFRYeW1DejhpYjZzN2NfLW9Yd1dRa2NtQl9KRTU2TktyT1I5dVNyOWVkR1loN0llYVc4dWtuOVZZOVlOUEhJaFBJQlBaRzk3ME9HZWNLSk9kU3c3cUNQZ2tkMWJ6ZGR6SGxUQXZnRVVzUHBsQWJQenFGSEhjWWJpdUE4RmtKa21TUURiTWZ1dw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 16:31:23 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico meets Pope Leo XIV, invites him to Texas - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlNUWGFoOVRfQ19VTVlqOGNJQ2xQVkVYMEh5cnJ1RGFVcDRLNF9CUE00dzBCWGpGNjBoemxMUUNnbG9oSWxwaGd2Z1JycVhyLU8ya3NERmd2TDJadldMcV9KajFWZDA0bjc2c2poaUtQSWFCQkg5TVBxVkdGb2kzdkdfdm1SbjJXaTNZeUlKOUlqUl9vZzFjcWNpeXNMYUh5VXN4dUF4YlFIUjFrUzY5TlEtcDkxdklvUmVyR0JFY0lwMzZrSHB5LXFqWQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 14:13:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico meets with Pope after Holy Family ICE message - Chron",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GUnRlcmxfLTljYlZjb1UzeGZ6Ny1ReXl2TE55T1o4OVhFX0xFaG1lUGNESFJabENDaV9jSkFSVXpCTEVZVWl5b3JsWXlIWUJtaXItZThTbkIwMnNIVTZfcHM4U2RKZnc4UmNDWE9NYnFJejctM043R1ctR2hWUQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:39:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico’s retelling of the Christmas story draws heresy claims - WORLD News Group",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uTFR6dWtWSXJlRjVWNl9qMFZWRzlPc3VjNTRpNGZXczU5ZHBkR29RejVmOTVfNU4wTDBWY2RDV2ptMElndUotOFMzSlR3WmtGblJTTVRiczlKQQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 17:57:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 10:01:06 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats Win Statewide Power as Republicans Retain Senate - bsinews.id",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92TGFkWjdDZjFXUzh4WWwtTkxycmhPUVdaTm5sX1lRbGp6dHFRcHpTWEFRendtczNWM1I0MUhrX0U4RFNFTGFlemZUZXRxUTA4clRVX1JoXzBfR2FNZVVTUk50VW16aE5Z?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:56:35 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "\"The holy family was a brown family\": The View's Sunny Hostin defends James Talarico, calls his comments 'the biblical truth' - NewsBreak: Local News &amp; Alerts",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNURDSHpOaXRYQlEtNU1BZlo0V0lSaVpUekNTZEhnMG9FRjdaTVpUeFlPRTY5Ny1GZklrZ0JPa3pqX2dXMFpaY2dwRnVjTWY1Z1RGNGQ2R2Vrd3pwQXEtUy1kOVFpMFJVMnA0dFlmeE5KUWlDX0g3dVNvS1RMQ2ZtY19ZUjlheTlVZ3ZRZklCOTZLT1pxM0JDZno0RHVnQjhDd3ZiUmNKdjc4OExQOXlBOWNWRzU2SGNRSXBRZHZUeFlBQTctdGpUM3EtejY2Z2RwUWtGOFltclJ5VHJIWS1PbzZmU0lEcW5ENUZJLXYyTUlCcDdLM1VERFFtaWJFd2RjcWNCSDJLTnZ3cmt2bmc?oc=5",
@@ -1865,158 +1985,41 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico and the Politics of Restraint - SZ.de",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeTVLZHZYOS1MQl9iNjJhUEdlYUpEYVBrcEpvNXQtUm9ibzM5RFUxcW1mSkd3eERWYmJZOXFtLXBIWklyZmEyY2d2WXUwOVh0WHEzU3RCcklERzVENzFUcm9MU01IZVIxX0xpUEhDY1lZdjFZWjc5Y2wxbkh2eGpZRFUzRms5MzdHZ2dyZkd0VXhURnhpcWVwckNRSWdtQjcwYnNGUTBtNlFNQQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 10:22:17 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton Net Worth - Celebrity Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd19YQS1nVXptRGpqa1c0S1h3NDZ1YkVHeFRzWEZXano5X0lHSGU5VEgtcEdrRFZWOEJoa2ZVaGZXb2dPc2tkOU02QXZiSmZsN00xWGY4cmdHZGpuN0ZTMjdhMklGZFpoa0tCLTc5VVlWZGFKVkZtYlhaYlZRWExCRnUwaGlnM0M5OEpJUmlNRGY?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "John Cornyn Net Worth - Celebrity Net Worth",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlBPczlia1htVlI2YXR1TlpVazZzWUdiTERPQWl4U0VMdE9TbkJzNkp1bkU3alVIMWU5OFRpRElMVm9iVGlhdG9FZVlQdmtFdXE4OUZfazdlQTQ4UHppY0JycTdPU0VaejN1eWNEX0VUMFpMSTA3eUM1aW13T256YUR6LWRJeHFpTXRnUkVLajFlQQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 23:40:01 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "In a final act as Texas AG, Paxton targets Dreamers with Scrooge-like cruelty - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUVOVUtuWUxIQ01GMjU2aVBUdWtjaUlOVUhMMXZBeFVMU1NJS1Jyd3FkQjhTT2NnWENxNDQtNldYbG9qUkxsSklWMTFMbnJBdGRITnYxcEVRdFVOUERQTmdzaFBEc0cwZTBwRVhlS2JQX3pYcy1OZFdkNzJybjB4N3NaNkNoeWRBbU52M0ozelVYZklaOVZzVTVZM0NnMEdicExMTXBzTEc0NUs0V3RTWWVvMFdIRUhuT1E?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 16:30:24 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Eckhardt, Johnson Resign From Texas Senate As They Prepare to Take Higher Office - The Texan",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdThuTWNDM0xTZmZJMi1hMUtMTVZPWEQ0YmNuaTZYdzdBSGlKdkxwcjZNbTk0U2RtSHBObnFySzBjSW0yVkRESlhiRkZnMDR3SDFqcXZUbGxZR18tYnpxVy1oMEF2VUJEOEpIazFKdU5ianQ2MlZDa1dJU2VWeXdnd2F3UE1QU2tkVmNrajNibjJROWl6NmxMenB6eFJzUDBtT2tITlBjSnVDWHIyV1Q1aVlKM2RxWW5hb2k5TWJHMEVFZUtMR3BfdEJXLVdlUUhHQ1BYNWdZZVpwNThGdHc0ZVdFR0FYYmczcmRMSno3UWJDWnhFWEFlN3h3?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 11:05:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas senate"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "After Another ICE Shooting, Hinojosa, Talarico Must Stop Undermining Law Enforcement - The Daily Signal",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVlYYjJnRjhaRWh2bzhnVVU0NGhHX3Y1ckE4bjVLN3FQX0s0eWFQMWNXUVRrYzdWbkhTX3lHdjRpMjl2U0dOaklKb0NlUW1zSHJjNHVLQ21XcVBGTXRXUUdtYmlycjBfVWlBeUk4b1ZkWHlHSTBUOF9lRjhjZko0Y0FjQjlkVEFHalRYejJQRHpnWUU0aTcxRWNySmhURVU?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
+    "2026-W51": {
+      "paxton": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      },
+      "talarico": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      }
+    },
     "2026-W50": {
       "talarico": {
         "positive": 4,
         "negative": 5,
-        "total": 65
+        "total": 64
+      },
+      "general": {
+        "positive": 1,
+        "negative": 0,
+        "total": 16
       },
       "paxton": {
         "positive": 0,
         "negative": 3,
-        "total": 14
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 15
+        "total": 13
       },
       "both": {
         "positive": 0,
         "negative": 1,
         "total": 3
-      }
-    },
-    "2026-W49": {
-      "paxton": {
-        "positive": 0,
-        "negative": 0,
-        "total": 1
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     }
   }
