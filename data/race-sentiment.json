@@ -1,9 +1,69 @@
 {
-  "analyzedAt": "2026-12-17T10:22:07.900Z",
-  "newsFetchedAt": "2026-12-17T03:27:05.498Z",
+  "analyzedAt": "2026-12-17T16:49:22.543Z",
+  "newsFetchedAt": "2026-12-17T10:26:05.943Z",
   "totalAnalyzed": 100,
   "newThisRun": 3,
   "stories": [
+    {
+      "title": "\"The holy family was a brown family\": The View's Sunny Hostin defends James Talarico, calls his comments 'the biblical truth' - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNURDSHpOaXRYQlEtNU1BZlo0V0lSaVpUekNTZEhnMG9FRjdaTVpUeFlPRTY5Ny1GZklrZ0JPa3pqX2dXMFpaY2dwRnVjTWY1Z1RGNGQ2R2Vrd3pwQXEtUy1kOVFpMFJVMnA0dFlmeE5KUWlDX0g3dVNvS1RMQ2ZtY19ZUjlheTlVZ3ZRZklCOTZLT1pxM0JDZno0RHVnQjhDd3ZiUmNKdjc4OExQOXlBOWNWRzU2SGNRSXBRZHZUeFlBQTctdGpUM3EtejY2Z2RwUWtGOFltclJ5VHJIWS1PbzZmU0lEcW5ENUZJLXYyTUlCcDdLM1VERFFtaWJFd2RjcWNCSDJLTnZ3cmt2bmc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 07:53:30 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen.-Elect James Talarico Says Jesus Would Be Arrested By ICE Today, Conservatives Blast Him For Calling Th... - uPolitics",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVGRYTkM3RXZrVW5iSnpzRFZzd0JCWmFucmFfTzR3dnMtWVktLTdreVBJLUdHS1BPZjhPWV9sT3UyRG5jOFh5ZWxhejZ6d01QS2ExUDQ2NjRfQ18wT3UzeDVfSDN4NFpTd3FNX2g1Nm9iSVRqbEp3MjFDVmpzTXdMalN4Z1J3RUFTVU5Ic00wX2owanVzcDQxOEhBNTVhbmVqU1Y0UFA5c1lyMUxEWUdyblpvODU5OGV2TXY4b0c3cmR5T283Qm52TDFqdmNCS3ptdGZuZjhBYlV3dC11YjBCLUtKM28wakttYWNXWFBJSlBOR3PSAfgBQVVfeXFMTXN5eVUxaFBUc28xZm8xTU1xSlM3NDRtcV9Ndk9qZTRpWWF0ZHdHelkwSnB5LXhDY29VcnR0MVhWQXU5cldhdTQyUG9FX2tpNUgtNVhKajRwV3p1SWZDaklMTUt2QWV1UkF1dl9kS09SMVRZMzgyY1dhLVpDZEY1a0xCTU1EeUdYdzU4dXFHWWRQYzJ4b01ZS0VBSkw3Y01sMzd2aFI3RElYVFQwSDBhdDdiUjVOUXNCUnpHbUhoVmw2Z1FWaTA0NlpaaXJwaURQckJTcTRfZ21fN3JJSy14UDliWEQ1RjQ0TjR4bXJnZDE5RGdNRkdjaDM?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "MAGA Melts Down Over James Talarico's Christmas Jab at ICE - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUjlIZDV2d0NmbU9IUlZkSlJPV2JMZWstWkdZTmJ3Nk9xdGFHWHR0MHphdHdxQWJ4dnFUQVhrWTlXaUNFazExcDBQVlNzNlhOME9pMmtyUWNLVldYaTRISXNncDFVSXc3dHdfT1dOZk1HYjlpMFVFeWtZaXBvZlk1LVg4cHVIeGNfcDFJLWdrWQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 13:16:08 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico says ICE would detain baby Jesus in Texas and Joseph would be 'picked up on his way to work' - AOL.com",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTDkwTEpzamdEVC1TVmY5YVd4TTNSOTlFSWc2dGh0YWp3Uk5nY0tEN0JOU21xVk5POG1vOE9SQ25SOXF5NnJlZlN2S1ZncnBST1RoSmdiOHpYZWlkQU5CcDNHQjlKUm1qNEVyZDR2dFZmbUplcGpOWWUxRDNpX0k?oc=5",
@@ -1922,67 +1982,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton throws a ‘Hail Mary’ against DACA before he walks out the door - Baptist News Global",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUE50a3d6eGg1MjBJd3NJY1llQ0phdXZrdFl0c1VRM1dvSV9ZV2Rfb3NsV1NrTm84S3ZSVnczWEFTR3dPUGJ6LThVRjlxckl2Si1LZU5yd3JLQkZMYU1FQ2FDOVFuRjVlczhhRjFzRTlEcHNKYkRqU1ZjaDQ0c3RmdW40Y0h4YVplUXVBcV9lZ1U1U1dxY2pGSk96SkNRMm9oNVE?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 05:08:35 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton seeks to terminate DACA in his final weeks as Texas attorney general - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0dkRlpqTEUzcXZvbUhMRlpEZm41TUZsTTlQUk1iWHFtX1ZnT2Q3RDEtQTJZcWRKYWpNVEhzQ1JDZkwzQloxODg2ZFRfTHpkbHJ1YlU1cmFDdV8wMHBuRHE1am5xN2RCMEFMX1k1X0xsVUFtdmxVM2lsZXVWZFhYNkd2aXhsNi1VelFyYmNaNmpNUVctbnpZ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 19:28:19 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide",
-      "link": "https://feeds.texastribune.org/link/16799/17566607/daca-challenge-texas-paxton-immigration",
-      "pubDate": "Wed, 09 Dec 2026 17:46:40 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W49",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1990,12 +1989,12 @@
       "talarico": {
         "positive": 4,
         "negative": 5,
-        "total": 62
+        "total": 65
       },
       "paxton": {
         "positive": 0,
         "negative": 3,
-        "total": 15
+        "total": 14
       },
       "general": {
         "positive": 0,
@@ -2012,7 +2011,7 @@
       "paxton": {
         "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 1
       },
       "general": {
         "positive": 0,
