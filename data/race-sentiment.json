@@ -1,9 +1,128 @@
 {
-  "analyzedAt": "2026-12-17T20:59:28.270Z",
-  "newsFetchedAt": "2026-12-17T16:51:30.996Z",
+  "analyzedAt": "2026-12-18T00:18:50.590Z",
+  "newsFetchedAt": "2026-12-17T21:00:47.778Z",
   "totalAnalyzed": 100,
   "newThisRun": 6,
   "stories": [
+    {
+      "title": "Sen.-elect James Talarico visits Pope Leo at in the Vatican - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHU2clUxelo5MXVNR2lEY3lyMjRzZEJVSjJZN0o2NnhXZ3pBVWcwendWVi1KSlJlajZyV2xsTlkyNWR3OGNoVXlyU3VqaWNndVFCQzFtLVNmRzEyM3lISURFRlIxbl9qSENyX1g5ZHpiVEdXS3pKbml5Tml4Qlh3RzJ5TVNsZXV3bDlIR1VMT0V3MV82?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:09:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico meets Pope Leo XIV, invites him to Texas - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFLemRlTGZwWEtEV2JNTVhZV0Q3bHUwQ09tbVMtRjd4ZnIxc0pEUkNDSTRpOGxrZ1FHVmFtOTJyVFJqV0YyYTN6MThrRENucDJfWWg2ZUp4TUQ5a2EySmRRcUp4T2FpY0FFa0hCanlFb0s5Sms2cC02OTI2STd1bU5vTXAyMFBUM1lB?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 14:13:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico meets with Pope Leo after GOP lashing over scripture interpretation - Washington Examiner",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEt4MVRTNmp5U0N2ZFFaUTVJeU9mQS1NaUJ2bEhGVEd2YjZfTk9TeFBEQnl4Rzd2aXdHVHBiUENfR0g1VGJjYV9VbDVOc3lyU0QwNjFfZkJGRFo0WHo2Ym9fVU1NU1lvYTM0UTJENEIxYmlfRElWQjNSV3ZHdDVqNzd2elZxTTZXYlZfNzVn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 15:44:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats Win Statewide Power but Face Republican Senate - BeritaJejaring.co.id",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RSkFKM2ZfS3k3SjB3TWZqekhGR19MS08xRU9JRW1iOU5VTEpJWUpxdVVTc1Y2ZlJtMlMtVy1LQmtMXzlzNkp6RFZ5UmV2eDVwR2RDSTdrMW1xSTZkdWRpcWh6U1dCWC1leXNnc1Y4a2FNV3M?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 11:52:36 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "After midterm rout, Texas GOP leaders tell party to drop the “RINO” attacks it spent years waging",
+      "link": "https://feeds.texastribune.org/link/16799/17571078/texas-gop-rino-republican-party-infighting-midterms-2028",
+      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas republican",
+        "texas gop"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Senator-elect Talarico Has a Projected Ideology Score of -37.8 - Legis1",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNndFT0JERUdyOGx1LVdONDhzWWNYNzdCU2I0UjJqS2xpMVZmRGRaeVNLSDVReGl5VDNJX3BhUHFZTEx2bm51R3Vha2xYQ0lTeWEtYkNnTWNIRnRKRjh1Q2ZQUDM0cERoeklKNEF3ZVlDNF9KVnhJ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 17:30:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ken Paxton says counties can’t halt data centers in departing opinion - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWt3TFRYeW1DejhpYjZzN2NfLW9Yd1dRa2NtQl9KRTU2TktyT1I5dVNyOWVkR1loN0llYVc4dWtuOVZZOVlOUEhJaFBJQlBaRzk3ME9HZWNLSk9kU3c3cUNQZ2tkMWJ6ZGR6SGxUQXZnRVVzUHBsQWJQenFGSEhjWWJpdUE4RmtKa21TUURiTWZ1dw?oc=5",
@@ -1868,153 +1987,36 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico and Hinojosa Midterm Margins: What Texas Audit, Final Count Reveal - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaTl6T1ZzT0lPcUhwQnBpY1BVN0hIcms3NDNlVTFxckpzWXhUNkV4aTMxZFlyX1ZOSGUteTdMN3VPbXQ4TkFYcmpYT3hBYmxRYkxoYlo3R1Y5Y1RhbWFrWk1LVVZhUFhXM2tZNmRVS3g0STRCcVd3bllVbUxDcE9Pb1BvYzJMSEVJeFcycGItQzJPeEdiWjRCZXdxM0VvMFlJdzRLYmV6dU8zZTg?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 00:38:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Paxton asks a federal judge to end DACA nationwide - KEYE",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdnllcHQ4UERvUHNwYVpGRC1YTG40Vmhzai1yZVhMcVliVDBWQWs0OFFQUDZrMzJjSk5hcW5jaUVCeEN6aW12TGJPaktWa3JUT2FtVGRVTGlMS3F1d2lmSjk3UlRXX3BzYWZ3cm1Ya29qUUdlc3NhS0VsdmlBaUxVZmRBelVDWGZjdXhfbEI5RDNWMTVWaURzOUZUSHRqUU5VQ0tRNGhTREN6Z2Z1M3lFS2pHQ04?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 14:13:58 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Second Reading: Texas Immigration Politics Resurface - The Texas Politics Project",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1luOUxweU9tSUd5Tk1Sd3pNWlVCZXFIc010cHI2R0N0U3JRUVFUOTBmb3dESW9hYkFrVmRyTXN1ZDZBbUU0OHdhY2VxTnlmQjBKOGdoNHBRMk5LdFVMaHZSaTl2WHN2NWRlZGN6UEdHNV9sTjlTME1YdVNadzNjVkhWbWFqZmpBZ3d6NVNzLXRBd3M?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 21:17:14 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Is James Talarico Built for This? - Texas Monthly",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjd0ZWRXa2o3ZE1nOXBjWUVKQ2hJb2RWellFUEtXenAzUXNGeXlTbmltdDVRcTNRemUwblhzQnotMEdxaWZod1VTY2xabmZrWmR3WTFuWDQ2b0RQNDhKTjdPSW5FM0E3LU5mU3N1dGJETG95eW5IdTk5dG9TZklPUGJSTzJPc1E?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 12:00:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "“I’ve never even been to Ohio”: James Talarico responds after Lindner Center of Hope clarifies Texas rep never received mental health treatment - primetimer.com",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRXdlVXBOTTBHNTJVMWFnVTJYUkgzNl82aXpzek9jcV9qUnNSS2g5ZWpOQVV1WkxoS1dWLWhidnpZbHpqSWVlZFNoN19HU1NoYkV5dWo4ei1oT2xJckcwX2N0QkJZS1NRVFdrRGxBQWRMMFR5OHl4U2tyTGVJV180LW5yNFQ5ZFViSkVBNkE2c2ZaR1dHS2JCUkpfZUwtV2szeDg0UGlPWG13YVlnLUJaNVRTNEloQjY1dUhibU5OSldOMFZLaGI2UHMwT21pTlRyVjhGbUdIS1g5M3ZEeXVxWGhOXzlyMzl3Q2JzNEVHQWRuT3lfT3d4blkxMWxuNjVJMnc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:29:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Latest from Mormon Land: Where can Latter-day Saints find their ‘James Talarico’? - The Salt Lake Tribune",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpZWdDSkJZRDZMY09IeTdhal9jc0NSYjg5VTRYSi0zSko0d1hpT21LUWtFbzlmZy1XZ1o4eGs4Y3NVNnhnMFZvT0x5Wmt3c3Y3X05jY0pZSmpfMlhxU0VOY1VEU2VmYXNEeDVKbE01ODhWbE9tMkZGNWktMUhtTHc?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 13:03:47 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "paxton": {
+      "talarico": {
         "positive": 0,
         "negative": 0,
-        "total": 2
+        "total": 6
       },
-      "talarico": {
+      "paxton": {
         "positive": 0,
         "negative": 0,
         "total": 2
       }
     },
     "2026-W50": {
-      "talarico": {
-        "positive": 4,
-        "negative": 5,
-        "total": 64
-      },
       "general": {
-        "positive": 1,
-        "negative": 0,
-        "total": 16
+        "positive": 2,
+        "negative": 1,
+        "total": 17
+      },
+      "talarico": {
+        "positive": 3,
+        "negative": 5,
+        "total": 60
       },
       "paxton": {
         "positive": 0,
         "negative": 3,
-        "total": 13
+        "total": 12
       },
       "both": {
         "positive": 0,
