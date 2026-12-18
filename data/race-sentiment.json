@@ -1,9 +1,126 @@
 {
-  "analyzedAt": "2026-12-18T12:17:12.546Z",
-  "newsFetchedAt": "2026-12-18T06:23:46.064Z",
+  "analyzedAt": "2026-12-18T17:48:29.016Z",
+  "newsFetchedAt": "2026-12-18T13:13:15.642Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 6,
   "stories": [
+    {
+      "title": "Timeline: Ken Paxton’s 35 years, from lawyer to attorney general and Senate loss - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jUXJaQXZtcU8xVFkwdElFSUFCWlUyV1BnWTJvamF0MEtaNnFocUZINUpkM0Z3bEpwR1BwWnR4OEw3dUpLa2J6OG1xUFA2OEhLcE05UEpPWDBMV2FSb195OG9QV1lqZnZ6aGVlVXRYUWE0YnY1MkhJ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:22:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd25OdVhJalBoVnVSTDZWVG5idldWUl9IYXlnUWY4SEVWOU9rakt4SXp2V1hOUWpFandiSk9yVFl0Z1hiNGNESEZUb1NHVlNROUpLcW5kcE5GTURjc0FleEc0dzMxd0toOHJiOEZ2aTBnTDBzVXItMm85NmRsdDZyNF9LUVE4Yy0zYXExZ05rcjdsVzd1MFBYMGpMY3BLMGNXeDE0TEpoWGlkcmhCZ3FSeHpLeGJlVmFseGZPMnkxeXR2UdIBxwFBVV95cUxQb2ZwVENJdE0wN2NwX2k2ZVhOTFJOQ3pSeFY5NHVZRnQyNmJvWlVlTTNlN3RfdHBydm9VREE0Q1hPcGpNZXlIUEFuOXBqYmtxbXJLbWs0NE1HU0dHX1dpdkthU1dmaV9CcGc3R09ISWl2V0ZLbHpwQ3RvbWRMckJKU3I1dU53cVV2NDZtQ1RPeTQwNHFBaWg4YUlqNUpmaldER3hZZ1AwSnVhVXctZnNhdWtaUU5Sa1ktT2RFZzkwVXU4NERJRXpV?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 22:14:59 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Timeline: Dan Patrick’s rise to power and 20 years reshaping Texas politics - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWXNLSDVtUlhEaDBSX1N0SXQxWEt6Vmh4TW5ZLWpjazFPZlNIYWN2Z2NNeEl3alYwcW8tTzFpTlpCZ2JfRVMtZlczS1BVRHdqR1I3QXpMTWJXNm1ZN1VCR2pCRXhTRWN0UUVRdEVhX0MzVTU5bERSaQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:08:08 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico not afraid to flash his faith-based politics ahead of Senate debut - Baltimore Sun",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVnV3bmk3R255bEpTSnVkcTVrVXlRRlhJcXJySjVkUUVfYjdseERISVBOb3Jkd2Exajh0bVM1a2VTYThfekkxQWotaFBOMnNQc3JPaEpSdnA3SGJxTzVyUU9WR2tSVnZNNGtlMEJNM1ZkZUhlRG1UaVlLRG9DZUdwVEUwYVFVcTdQU3FfdW1VZDlJa1QwVVV2b3E1SWY0OEhON3NOVHUwS0w2MTJEckRDQ3Y0UUpYb1k?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 13:02:24 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico meets with Pope Leo at the Vatican and praises his lead­ership on migrants - Spectrum News",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLXpqckxyYm1xRm9nZ3czMmVIUU12NkhLdnZ3XzlDTlN1MWF6a2UyMXlmdFd3UmZUOHhwMzNwSGNSaVc4WERTdF9oRUNsV2VDUlZ4eWExLUdjc0RuV1Vmek9YdU1HWFBKNzhCV2NHNjRfSDk2cXlTaWFYVnBESVd4ckxwWUItSXByRWFGTzBXdjl1SVdoOFJDQjZMRWRvRmp0aHZod1RRLWs0aVNOZ1FKYlhlQXJkLXZFSTBsT2NESlppZVJZZFdYQU83TjAycUEtMXNWa0d3QUFQb3hiWF9WemtldUhUdw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 20:41:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Paxton says that his Senate campaign is being run by DC in leaked audio: report - WGME",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWE5EbHNERzJrQ0tKc1U1Y0JCV201cHNuRnFtQ3Z2UWxEVlQ2blhDVmtFS0NfbHBPNzZiX0REMUtJTFZPdWJfLWhnSGN1SnROYU1ma2hTVTZ2Tm5wclhrR0J1am9jNDgxMmRGS0xmMzY3YjAwNkNGZklYUVlXTXl5UkRsUzlYZHJfZHpkTHY1NF84T1lxUVpmQ3gtNjZScVNGYjNDYUVURVZQRzNack5xeVo2bWZNR3Q1RWVEMS1PejVTRDBiZTFQZDNVY1VYQzNCcTRsWW9n?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 12:41:30 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC13 Houston",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1h3aExSa3pBWXVSclZCQ1Y0YlpEMFBkbFU1eWJTVVpUU2llNVNRUElfVGFUSlpJSTBsQjNCYVlaQ1pBNVlPY1dOcmVPR1lWTWhIbGxmcm1ISlBlTG5BSVk4SmJxSUFhNXJKNGNjWkd0NldEUlYxTTlVNndjNEY2bU5vQnBfS09kQVhtaEdiTzNnbGZLWWZjcXRXOFI0ZGl5OWg3bEdKQWprVnJzZU51Rzd1aGdPTmxtWTMxQ3Vn0gHDAUFVX3lxTE8xd204b1VjVS0xaVJFWER2OEFwR3dhc1RQVFhGVmtFWVl0R3RJWkMwbEFUZzFlLTVHcjBQUHAzZzBOODJ0MXp6a25ybFdRMlZRdlVKRUtfTVlLMS1oMGdYOXZnUkdRSEQ2UFhXZ0FTU3hQOXNCTnlHeFJ3TmduWjUzZVVqWlpNSHVtZlN1RENoQWNaRlpQTnJzYUtVWjN1Yi1lMHF2SFpjXzVORmZXV3pVREJNd1o2bTNsWVlGTWlfTkRBYw?oc=5",
@@ -1870,140 +1987,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton asks for the end of DACA nationwide - Attack of the Fanboy",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNT19Ua1VGX1ZXbzBNQjdUTGc1V2ZPbWhLN0hVRnRPWjlGV0ZNQ3htMXRvX2doWWRENENmZTN6M2VkXzNuQ28wUnBDUzJwY01TVVJYaW92aDZzQUhrNTVUd2trekh3dm4wb1M2dGQxejgzVDdsMHJHckRUTEYxS3h2NDBxWEtPZTZYV3V6WmZjRmlZWHhuV3BkMnA2VjRVa3BlQy0xN21DUE5KWDVDTzI5NGVoTEtLLWUycDNtdmpiZjBETEYzZ1UtOFdkVDNGMGlaTFdrMWdGdmJ0cmY5UE9YNWo4S3dfX2dSOU9pTnVZOE9CcXMzYUNXbXBFVWJCV1d2aVBzVk9SeVhxYkpC?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 11:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sens. Cruz, Cornyn, Sen.-Elect Talarico, Texas Leaders Urge DOJ and DHS to Reimburse Texas for Border Security Costs - EastTexasRadio.com",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZkhxdFJ0dXZjekN2NVFDWHlZTkM4TEw4SXAyaXJxR0ltYnRfMm1zN3Y5R1hOOWxNa3V1a2ZxMVI3OHF3RHprMTVReGdTZFI3TTZCLWlTZEIxR3NwTlBiYmxLNTZnOWRzR2t6aDFoMVFKTFd6YnRzRFB1SHNEMnV4TWdERTZpaEthWWtiY19pZU9FU2MwUjdiYlZNV2FoRDVhZ0xOZFNxNnJTM3ZIQ2FNME94Si1qNkxhTjIwYy1pOW1zX0dRd00wV2hlWmM0b2p6Y1BzOG9n?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 17:25:23 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "talarico",
-        "cornyn"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico says Obama’s message helped shape historic Texas victory - Periskopi",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUHVBSlcyeVJsQVZ6UjF3d2VoREJsU0xueUZhLWpCbDhtNVNHeDBQUUlJYjBmdHdud2l6Q19acE1VN0tnd0dmSFZGZ3l4U19SSWNyeHR5NUl3YzhBMFI4bTdHYnJJV29NV3ZReE9POV91QUNZazRiM0g1YTBTRDUwOWhyUHlhMXJtRXZZMkdOSHFDbmN2QXA5dWJGSzZxd1NI?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 03:34:28 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico Credits Obama for Historic Texas Win in Faith, Politics Discussion - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTlVQTVkyRWljY3dnU1VrRkltWlVWTmhiaDAyRVBIUzkyNktvc0N1MUJBOERBRGxCSGJ3cmdPSjhEMHZmRF9KTFRCLUFUTjVLMnFEbXVJU3NyeV9KVENuR1U2Y3pWdlNMZEdBWXZjOGFWTTBmbjZXS3lONkRUVGR6cWh6XzhsNmZuOVZVLWRCN0hncVVLa1h1VzlwQzEwNkxfMWpZOFZ0VHY3TTA3?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 03:26:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘The majority should be able to govern’: Talarico calls for ending Senate filibuster - Dallas News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXhCV3o0OExIQ0FCMG5SbER5Tm1UeVNpeWdRRElvOVBMV0hOdXBEeHM3dXdscDdTMFpOVzZCaVNSNFMtY2pKWVNDeDhhRGdMaVpad21FNVpXS3FwNmpFRWM2ei1WVk5pRXJLOVBmZnNGd1puTDFjeXE4XzJJN3FqZ2NycVhTRWRXUWhPUGZRa21zOTBiTTdyaHZUVTFLSVppRENZWl9EY3Y5N3ZKdWFCSA?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 23:33:27 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORGpwM3lPNXVONzlDeDI1MEtTSXRGaU0wODhsaHBhSHFwSlJkU195c3R5eURlMFhtc0pPNmZxZFpZYng2MkZmaWtuSURPbzJISGRiZUVKSkh1azZlN1kzWkNOd29ETDQydkl2MnVHMThEMDcwTGtUZ2FnbHVYNEZxM0hTcVVaZkVUc3M4SzcxUk1vWXViTEk5LVRwdkFBNHZtaWZpYlc0aU5wRlp5REExQURXeVhETzJLSDc3RFRIdkN5cXpIai1tU1M3eS00c1FqY1l4UWxYV09kMUJ5dkhlYkl6X1B0dWk0VEc5dk9kQW93WVJUNjdIY1dQQkk5YXBMb01JZnRnazlnbnVicVRN?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 01:48:20 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "talarico": {
+      "paxton": {
         "positive": 0,
         "negative": 1,
-        "total": 16
+        "total": 4
+      },
+      "talarico": {
+        "positive": 1,
+        "negative": 1,
+        "total": 19
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 2
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
+        "total": 3
       }
     },
     "2026-W50": {
@@ -2013,14 +2014,14 @@
         "total": 11
       },
       "talarico": {
-        "positive": 3,
+        "positive": 2,
         "negative": 5,
-        "total": 57
+        "total": 53
       },
       "paxton": {
         "positive": 0,
-        "negative": 3,
-        "total": 11
+        "negative": 2,
+        "total": 9
       },
       "both": {
         "positive": 0,
