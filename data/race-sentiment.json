@@ -1,9 +1,87 @@
 {
-  "analyzedAt": "2026-12-18T17:48:29.016Z",
-  "newsFetchedAt": "2026-12-18T13:13:15.642Z",
+  "analyzedAt": "2026-12-18T21:44:22.631Z",
+  "newsFetchedAt": "2026-12-18T18:18:14.228Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "How El Paso’s Seth Krasne helped James Talarico win a Texas U.S. Senate seat - El Paso Times",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaXlfVDFkX240Q19pMDQzLWRSc1F4MDRuWVhRT3NtYURUWF9NSUttY082QWpITzZVZFp3eHBURDFSYjVsVVRtYlRISHNHM2ZaQjdIbFdvWS11d09nUG9XenYyMTJhRTVZUGZJTjdkR1QzelpDWDZESngtVW4zemJKb1BjTk9qcUl3TDB5aHdZelBlNkk2eHhSZFdFVHA2empIRkFIN2FqLWtfeloteUhvemdCOXMwN3pJemJSdnZlbzdacFZfZUk3QkdGUlFWanhLYUgzOUtXbVA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:32:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "How El Paso's Seth Krasne helped James Talarico win a Texas U.S. Senate seat and more - KRWG Public Media",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORHNqTEZ0aURHOXZHSEVWLVV6NkJzTjdUaGY5UWJWUEU4elN2aTdrZ0NDS2ZXYmtuZmp2WGlhSk5YR1l0MG1SZzBLaDZFVmZ4TGp2dlg1ejB2NnF4WnNmT0lJb0UxSG5fT2NSV05aSEtVR2FUa1hGMDZDYk1MUEFfem9KeTVsaW1PX2hvTzZkdEpzTmFrVnNqN2c5aktfVkxnSS1SUEtQVThVZEswVTA3MVJ1T3Rha1VQLWl5VmY1YmI0YUhlclYzaUs0TVJxczRvQ3c?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 15:45:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "How Dan Patrick remade Texas politics: ‘I am not going to take no for an answer’ - Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTZNNW0zdTc2dENOeXotdE90cHFIMjBtcUJwMFpnUjQ5QTAtdmJZc1hNXzE1U0R2VFRUMHlUTFhZanoxMWlXX24wMHhObnBwcWVaX3JoRVNPVkZKQkNVSkZUNE94Wk5EYkpSTnNZZF9xTlhWbnFYX29kbm15U1VnbHRMdnpETFk?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:12:35 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "See Texas Republicans’ impact on the state since 2003: From abortion to vouchers - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZFpScWl0eEJWNS1wcmp2WEJJbFhQbFpiby1MNW1IbTJhQ3lvLWZHdGxTWEg1VEhBZDByRWNmN0l5S2VOVHo3UlpBekJCaUF2WU1SSkJNRWhWRExrMHBiaU1qODVabnZwVXR2ajcyTHg2Zw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 16:56:14 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Timeline: Ken Paxton’s 35 years, from lawyer to attorney general and Senate loss - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jUXJaQXZtcU8xVFkwdElFSUFCWlUyV1BnWTJvamF0MEtaNnFocUZINUpkM0Z3bEpwR1BwWnR4OEw3dUpLa2J6OG1xUFA2OEhLcE05UEpPWDBMV2FSb195OG9QV1lqZnZ6aGVlVXRYUWE0YnY1MkhJ?oc=5",
@@ -1909,102 +1987,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Paxton asks a federal judge to end DACA nationwide - KEYE",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbnBqX0pZcFNpRFROam5CUWo5UmRqaEM3SmJwVnQ0T0FicWxGSE5QY3p3NjU4MENhWUhWMGVuaUxxRzNHSGpCd2VMd2lJMEIyVzZsQ3NlNk5uQWRpTW1wS1drVGduVWltMllfQV81NHVlOGJmeWxPMmY0WjhSNnJTdHNoT0dzekFnb1B2NU91Ujl1MlNhc1VB?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 14:13:58 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Obama Urges Focus on Public Trust as Talarico Calls to Scrap Senate Filibuster - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUTdEMlFSZXFEeUY3enIwWVdMMlR1b3JieVBLWXlIY2d2ZTM5QzYxN0NIbVlhOUdHVW1KOTh2WXBlYW5FSlFwSGc5UTk1aEFxNzBhT2dkbE1yTGdtcWFyQ19yNk9fX05Dbm9YekxEUUhYVUVoZUlfVHBycEN0cTFoOFlQdjg?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 22:50:47 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘I registered voters for your 1st campaign’: James Talarico’s hearwarming moment with Obama | WATCH - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxON2lTUHo4cV9YaXM4OVhUY3IzNDhIaFZoTDQ5aVZ5bWpzbFNTMmJveEN6a1A1bm5oWmdodVFNSHpENEppR08yOXpqeHZmVy1jNWV2dnZyWXNxTUlfdHF3cmtpWnRFRDllVmRacXF2alhtME1YdHBwTGQ4RzJ4WWpReEs0LWlIT0hFQ3lHNm9vaG1LeVV0WGw2WlNvbV90Mkw0WjNiQ05xUDdmVU12Q0x0R1Rmb3Y3WDY5eXNvTThuak1vOFh0ZzhiOVdDVWVrRkV3V19lZ0dLU0tkQjRqX1dzWm81SnVhdFNUWmNtNDk4WWo5VzJ5NUVpRHJOZW95NmxHSVpjM3I2NUNSalnSAYsCQVVfeXFMTjdpU1B6OHFfWGlzODlYVGNyMzQ4SGhWaEw0OWlWeW1qc2xTUzJib3hDemtQNW5uaFpnaHVRTUh6RDRKaUdPMjl6anh2ZlctYzVldnZ2cllzcU1JX3Rxd3JraVp0RUQ5ZVZkWnFxdmpYbTBNWHRwcExkOEcyeFlqUXhLNC1pSE9IRUN5RzZvb2htS3lVdFhsNlpTb21fdDJMNFozYkNOcVA3ZlVNdkNMdEdUZm92N1g2OXlzb004bmpNbzhYdGc4YjlXQ1Vla0ZFd1dfZWdHS1NLZEI0al9Xc1pvNUp1YXRTVFpjbTQ5OFlqOVcyeTVFaURyTmVveTZsR0laYzNyNjVDUmpZ?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 18:02:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "“That’s My Senator”: James Talarico Tells Obama He Taught Millennials Cynicism Is Not Cool - The Union Star",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnV2S0JFWHg2U19YMkd3SGVMT2p0SDRYRElQSUFZWmEwSmVLalBqVlhONjdRSUpwR2YwS3ZCM0gwRmI2Y1N4VVg2ZWdQU2NCQVprTHp0WGN1RVZZQjdXVnNkYUVremt4WHM1dHhRb09BSmM0dFZoQ0xITjNYQTYtRXZVZUdHMUlQcVFzQnhaeGZJZXROSzY0VDhOYzRmdXR5ZlFWRXBDR0twMnhvdUdYS0RKdnJwSXM?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 14:59:36 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "paxton": {
-        "positive": 0,
-        "negative": 1,
-        "total": 4
-      },
       "talarico": {
-        "positive": 1,
+        "positive": 3,
         "negative": 1,
-        "total": 19
+        "total": 21
       },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 5
+      },
+      "paxton": {
+        "positive": 0,
+        "negative": 1,
+        "total": 4
       }
     },
     "2026-W50": {
@@ -2016,12 +2016,12 @@
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 53
+        "total": 50
       },
       "paxton": {
         "positive": 0,
         "negative": 2,
-        "total": 9
+        "total": 8
       },
       "both": {
         "positive": 0,
