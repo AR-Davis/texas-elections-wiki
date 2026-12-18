@@ -1,9 +1,183 @@
 {
-  "analyzedAt": "2026-12-18T00:18:50.590Z",
-  "newsFetchedAt": "2026-12-17T21:00:47.778Z",
+  "analyzedAt": "2026-12-18T05:46:59.612Z",
+  "newsFetchedAt": "2026-12-18T00:55:47.790Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 9,
   "stories": [
+    {
+      "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC11 News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVEtXR1ZWTFNocV9XREJZNldXMDVfMTVjT3NZZjNsNkUyNTdkM25hWDBkNXlnb1Nzb08tY3hCWkViYV8yNVZUVUEtTW1iUUtJNkJrSzdabGVhX3pVdk0yTXE2LTVjektYZXhJNGJHVkpLRVB4ZDNKMVNGRDZyQ2VrX3NvVENialhvWHViVXhDZ2lDSFBZLWJxNTVUc2tHMTFXRlp4LXplRlFoTHpHU1o0bzRzMW42aWsxZHp6all30gHDAUFVX3lxTE9GMnZPWlczekM2d0JIdTJYSUdGMnBZV2E1b0o1VmpHRzZma1JwcW1LVWtXZnd0b2MybW4zTXZ1aEdSVjJVUnlEWGM3M1Z3Q1BkQ1BnZG9jV1dTYWxQYkdyUW11bUdBNUYxbGNKdlZqbWRRSFNnMW52cUlKMnJpMmdRNnJEVGRVcklzVzh1WUJuYmJGS2hwcDVzZldsR3dqLTFTUV9UcFVGeTNEUlB6SlIyMG9ZMXZvQXAwR3BBSzE0WUVZOA?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 22:11:07 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico meets with Pope Leo days after saying ICE would detain Holy Family - EWTN News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3VRNTlzak5ENnYtbFFvbkctMVRBcVpsT0kwNGh5LVpEOTBDZjBxMDAwVjhOTnEtWHBJdEpnY1BuemdZaFY0NXI5cTA1N1l6TGIzU2g4YXVpbXg2bzNyVHd6dXBfQWVtbmlScFZvWXJDejFzWUFNa3lsUU43U0ZpVjRTQjc3UWw5RVJJRnRvNGI4Y0JLa290bktLWDZIUkU2ZUR1TjFhdDBkU1Q2UnJUOVpiYWE0RDhtb3NzR1B5bnQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 21:49:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico meets Pope Leo XIV at the Vatican - Wonderwall",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYm1zY0JxVUdDVW92Uk5MN1dubmtmRlVWY0lTdDlVNnZPQjlyU3RPaHBpZjF1ODRCam9CdUV6dHN6d2tUYVVtMV9EQk1WTnJpbWpDcHA4RmZKQXFTdmxOMi1Pbmt4NDRLMU12YndwdjRvVW5GZ3dkNEF2bVRsczBNOTNoaTlqRVBtclFWSGZLOVJJaThsdVRwUGdpdVBPc1pKMm9QbmJndFljcFk5OURuVkJCNlFvbm9mYUNwWjM4QkhiYXotSE5ZbGt3NlVSN21uelE2UzJ0U043VUhWYVExdVI3SjFoTVRFWUxrT1Rzb09zdFp5T05uNVNFMndsLWh4Wjk5aEszQkdIY0NUcFE?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 19:16:01 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico meets Pope Leo during Vatican City visit - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yT1pQbnRYOVpneDRldExFcG5KMjBTUlVtZzRLS3poVUg5V2VSc3FFZG1SZWljWVA0dlRiVGdCLVc4eHlaWGV2cXpyTlZrR3R3N0hpUEF4cWFxTFJWWW5ic0dEX1RoNHk4MXpsQnpDWTVzYnAzb0VFVkZNdFZCSlHSAYQBQVVfeXFMUHlQWU8wOHpoVFJTOEhzdWZpSWNOQ0hGY2RoZmRBMjdib0dSOG5DYzVFTW9oRE9GQzZJcDEzR2o3a085dXBjY0NfWjM0dndPYVVJRlNLaWNMMlBLT0xTLUZBR1dzM2ZzTnpoV2phd3JXaGpWeDhEV2dIVE5Sck41V0tibnNl?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 17:05:46 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Timeline: Greg Abbott’s 31 years in Texas politics and governor’s office - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rRnhkdWlOTGZyeU9kR1o3QU1VNXExRkY4VjF1cFlxdXAxLXVvREJnOHBudWx2QTdpUi03SElLY2tBZ1d5V21Wd3pySmJXal9ZbFZFZFNxUFpFNmRLLXduczVJeDRKY3dfQ2pxRVpJV3NMOU45YUp6eQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 12:12:27 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Democratic Party's Midterm Landslide Reshapes Texas Politics; Dallas Fed Energy Survey: Oil and Gas Industry Confidence Plummets - BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQWFhUWZTOUcwVFFMbU5wYmdWcWxaSUtqNmZfdVVTS0lUOFBISF9NLVkzSU84ZW42QU1KN0ZIZC1FMHlCWG9nbE1vV3c0MF9kcmJEUnJnRjhCXzNpUUZ1VndNX3IybmNENlB6Q3BRSmpycWozVmc?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 23:55:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "El Paso Times podcast: Rep. Joe Moody on marijuana, guns and Texas politics - El Paso Times",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3pmQl9vaHlmTkdvM1hCNTlxMDJzZDJ4SUhfYmp1Q3BmY3h5SDNORVlUeF9oZmxYdDk3cmZUZUtpUXkxY0l0MEptT2c2VTgwQTl1M2dPTmJQUFNKRnM3b3VzeENmRU51eVlGSE9oUkRvMG1KUnJwWE9neDNveUZSR09VYzFLQjJnSnFYNGVMUUZjZGdxdmNqVmJ2Y3hFRDhaWlVQN3JORTd2eVRsQTk1cmUtaVJWRktFN21SQW5qdkRwenFqNlF3Y1NQanJSUVNU?oc=5",
+      "pubDate": "Wed, 16 Dec 2026 16:34:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W50",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Looking Back and Forward After a Watershed Year In Texas Politics - The Texas Politics Project",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWNDdkJxb0RGWE45aDhZcENTdU9mdmp5WWZ4YVk2Q1JISTRheGthWXEtRUwzSGF0cjBfellMQ2x4cDZpR0ZuUEh4ZW8wdE5jRmN5YzFCRXo1eUZLa3czZ2VDajRxN0RJb1piS1hFNkRSRVk3a2lWN3U0TldWcFcxYlJBaGZsbVVjMWx3S1Z4eV90dXBvcVBHcnN3bU5HMDJidjZpZUtn?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 23:47:19 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWpkR2VYX1hNQW5BN2ZlRFhkYnlPOFRHcEJOTjhqU3dwdmthLWMwakFmM2RGeHRqXzJLWW5QcWNyc2l6bnJJRVZycUY3UXpUMVZySkNLN0xmTWNJWXNlT2d0eXJLRGd0YjN6cERtSDk0dUU0SzMwLUFqOF9ZalBCejNhYWx5OUxtaXJOUGg1cXU3OEJHR1I2cG9fZm1nNTZjMURnbnVfVkgtanhoUlBtWTNhNHRPMnlGbkFPTmhKSmhvdw?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 23:40:36 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Sen.-elect James Talarico visits Pope Leo at in the Vatican - Austin American-Statesman",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHU2clUxelo5MXVNR2lEY3lyMjRzZEJVSjJZN0o2NnhXZ3pBVWcwendWVi1KSlJlajZyV2xsTlkyNWR3OGNoVXlyU3VqaWNndVFCQzFtLVNmRzEyM3lISURFRlIxbl9qSENyX1g5ZHpiVEdXS3pKbml5Tml4Qlh3RzJ5TVNsZXV3bDlIR1VMT0V3MV82?oc=5",
@@ -1811,190 +1985,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "EAST TEXAS POLITICS: Retiring chief justice of Tyler-based appeals court on his career, what’s next - KLTV.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXZ0MU8tbVdVLUpYRl8xd3JRVDBRUmJWMEVTSjFZM2x6UDhrMWxpVUJleV9ERzBIMmVDdzVCbm5CWjU2QTJDNHY4TnhyUDFkbVRtb3J1bU9jMzZhWkM3VC1zQ0ZIZkJKT3lOd0JBaUp2Sks2dFFkVmlnQVluOERpX2tEVzdLWXNSaURyblhrVXhySTR0VDNBNk1nUDl4Y3UtR0h5c0RxOWVVQjNKR0cySW03SjllZXczSGF6ei1EX294XzRqSmxRTg?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 01:13:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: Gina Hinojosa speaks with WFAA on her commitment to all Texans - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNX1dva2VoQ1A5bXEwMGU2aHZyUzFLaG90Q0dZU082M1NZY0xCYlFORWNJRTd5RG9lYXppcHgxM0ozdUt6MmV2SDZ3clVXNnpaVUlraGR0U2Z2R0ZjaHNXQzQyZjBsWTAtRDR0ZG12bWVGamJZUXRFMTdLcTdZbndPcHlrMDc1aHJsN29uQmdZNGU3QjlhSzdNRWVnN2Z3dDVzaUdZMkRCM0tVb1BzZXcySDQyZ1NMSW5yN2RqblJPZzRtRzNDVWJLZUl2R1RPZWlNd285VFgwTEh2ZzlhNmJOaG9UcXFseHFFU0I3cmRlc3F5dnRaNklvU2NZUFJDQ3VyQnpiT3JzWVlGeU1HNXRfU1lkV3FSX0ZUc3lEalVPOExYaFU?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 00:44:40 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico Calls for Senate Democrats to End the Filibuster With Obama - Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUJ3cUV0eHpnOEtMZDdkSHprTTFlUl9vUFl2cjRJNTF4eVlBUUhLdzlZOWc2elJKTVNkYlQxQmFEVF9rT3lzZHQteGlqakxraXBXV2JTamhQN3ZaOFI1ZGZNLXA3VEpuMmFOZVJBRm5MRGtoWm5lWEFxbEthMlRQYnRkRW0?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 00:06:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: San Marcos mayor talks potential deal with major truck manufacturer - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQMG02S00yUjg1UExoMld5ME1zekV6X0xKVXBYVWkyTmRwY1dvd0tBOFRrN0M2R3c0ZDN5Z1gwNkVwSFl0UG8zbE0zaWxUMnM2VVpUWHhjWnFaMXhWUE1RbWhBWi16YXZablZhSFhGZDNsNXVyQ3FOYUF1MFphOEk0OTZ3QmxFVERfMUpwdWpKbXdrWi1QSWIwNWdKYk1VbllfZjJBY3V2N1I0cXEtTHFDVHV0X3JjQi10R1k0NHdMRGtpMmVXUjk4eDhEYUtlQmdUbUV0S0xEeFJNTnNJSnFGYnRqYXNUdURrY2pIaUM5NWxhWmk5dDVhQmR1ekQwa1gtMzRmeUtWeWt2bkxYQ0VpU3I1cktkcE1QbWx0VVp2UjlIS2FNX3hZSzJB?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 22:32:01 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: Rep. Plesa files bill promoting medical marijuana for painful periods - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNSVg5Z1UwT1J1UlNuYzR4R1l3QkFnTTdPNHRWR043c01oRWhkX1ktSUVKcVNyNGNDTVBLRG5xMVJOd2hISV9NRUE4ZmxXS21GNUU5aW5HbkkybHZwNTMwNEVxSUVjU1ZDQkJhN1k4WERZZE1kRlpESEx2YTNXVUx6ZUV1QW1DMl9fNjRQMV9faEQ3Qkk5dTJhTDAyWEw0dTR2dWRWWGViSjRGZm9vLVN6UUV1TWVHSnNXV3YzWjRPYTBQeUM0bnc3bnowZUlWNnVnTWFmMlFXS2hUbVhMU1NuamhTd1NQNlkzeEF5ZkpzOV96Um91SGFHcTVJSnh0anNrUlR1WGlsaUNYV1I5MjgxYzJRRExWWS1iaUdyWXBRT3hwUTNKYncyc0hXZw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 22:07:48 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 11:31:38 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "cornyn"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Outgoing Texas AG Ken Paxton Makes Last-Ditch Move to End DACA Nationwide - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNczI3UmFkblJ3cUNBeTZpbmx1OWxzbEZXY3V6X2UyT3BmQmhSZ0FJM011amQxTFpzX0Zwa0dBLTd6Nk1OWkdFSkhzMkpJRXA2Q2VBZnhiY0Z4c2EyV1NEa2tLc21TaWJndXduNF82bkszbkxMNjhVX3pwR2xQbkJkaG9ucEROeGxlQnY4S3VhbUR2bDVVLWhad29QdThvdl9NeXVCa25IMGtac1k?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 02:45:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Makes Rare Comment About Girlfriend Brianna Menard - TV Insider",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTZhN1ozeEpkdjRaMjM1b05DenJOMThueWFLU1FNTjB4Vk9jUWNELXBNa21jdVZnZGZ1c3ZzUGxyaFV4RmhaODVVc2tnNWRwR1NMMFNJbmRqOWZmT2haSTRvN3BkSEhhdWszczBpTzY3Sy1OeXlRRXpvQmlNdGVjMlZmeWkzY3hoUl9xNXhLMEh1TWI2M01YQ2RQWjZtdmJabU1Gd0dEODFZMGgzN2pqWWlVcXNDQQ?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 06:10:38 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sens. Cruz, Cornyn, Sen.-Elect Talarico, Texas Leaders Urge DOJ and DHS to Reimburse Texas for Border Security Costs - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeXJjc202aG8xT241LXFONjhLTW5JTUtIX0NDX2dnTzhKVXhHYTkzRkhfVlJDZER4WTR3YXJRUVJhM3JBWkdPdDZRdHFWOVZWaF83ZVpLSktHTEVYdU1yM0xBUXJuRk5naDg0Yk1lRkF2NFhaeVpIT2lIQnVhTy1vWlN1LWVfNnFMLUhfWURXLXNpOTFsYXBiYjZFTlFEZGtjbDJ5MVRRSjU4ME9obHdxN1dZQ1NkeGJmTDFPQkxYTE9CZEM5dGZENmZGTF9NNUlyVTNrQk5kTEVUWlU1eDl6UUhWOEZRQ1Z2aDB4SVZaM0lSR2w5bTZnRG1ibE1fWmV3MHVhSy1abVNvMDZnZ3Q2ag?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 16:40:12 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 10,
-      "matchedKeywords": [
-        "talarico",
-        "cornyn"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
       "talarico": {
         "positive": 0,
+        "negative": 1,
+        "total": 11
+      },
+      "general": {
+        "positive": 0,
         "negative": 0,
-        "total": 6
+        "total": 2
       },
       "paxton": {
         "positive": 0,
@@ -2006,22 +2009,22 @@
       "general": {
         "positive": 2,
         "negative": 1,
-        "total": 17
+        "total": 15
       },
       "talarico": {
         "positive": 3,
         "negative": 5,
-        "total": 60
+        "total": 57
       },
       "paxton": {
         "positive": 0,
         "negative": 3,
-        "total": 12
+        "total": 11
       },
       "both": {
         "positive": 0,
         "negative": 1,
-        "total": 3
+        "total": 2
       }
     }
   }
