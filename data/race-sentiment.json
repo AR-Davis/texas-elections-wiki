@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2026-12-18T21:44:22.631Z",
-  "newsFetchedAt": "2026-12-18T18:18:14.228Z",
+  "analyzedAt": "2026-12-19T01:04:27.222Z",
+  "newsFetchedAt": "2026-12-18T22:20:07.606Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Texas Senate Republicans have yet to lay out their plans for the 2027 session - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG5UZ2YyTWxfbkVKX3laLXc3SjZtWjVhaEkyT0otUFMwU3h5blE3WDVmOFdLODNOdHVfZHAyYVpNbDhzSHVHdlUteHJIRUJ1WGVvcUtOYWpYM09aWl9oZU1vTXQ5dTBCMVFudmt4MUZWZU5kanVrUVlTRmNSLWZoOXp6UTNFTzEtMzVOYTZpZDJBN21pZlJ5elpMOWZwLU94UnVqSjNsRy0?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 18:02:42 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas senate"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "How El Paso’s Seth Krasne helped James Talarico win a Texas U.S. Senate seat - El Paso Times",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaXlfVDFkX240Q19pMDQzLWRSc1F4MDRuWVhRT3NtYURUWF9NSUttY082QWpITzZVZFp3eHBURDFSYjVsVVRtYlRISHNHM2ZaQjdIbFdvWS11d09nUG9XenYyMTJhRTVZUGZJTjdkR1QzelpDWDZESngtVW4zemJKb1BjTk9qcUl3TDB5aHdZelBlNkk2eHhSZFdFVHA2empIRkFIN2FqLWtfeloteUhvemdCOXMwN3pJemJSdnZlbzdacFZfZUk3QkdGUlFWanhLYUgzOUtXbVA?oc=5",
@@ -1967,39 +1986,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Makes Rare Comment About Girlfriend Brianna Menard - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTjJteGxTNmVLSG1RRWNKd3R3RTMzTTlsN0RIMVY5N0ozUm5BdTB4U1RNb3l5dVhnWFFEZ0l5QVNNWm9BenlDVi1DbkFXMHo5NUt4T2lHSUxUak55MVM1QWVUNHh4R0lTQkNtc2VkTy1nQUlmdzRQZmJxQXNMYjRZMkRYY3U1SkM0SFYzR1FWcklzU1dXWllvY05aRy10NTd3YVk3aGVCR0h2anFy?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 22:35:11 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 6
+      },
       "talarico": {
         "positive": 3,
         "negative": 1,
         "total": 21
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 5
       },
       "paxton": {
         "positive": 0,
@@ -2016,7 +2015,7 @@
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 50
+        "total": 49
       },
       "paxton": {
         "positive": 0,
