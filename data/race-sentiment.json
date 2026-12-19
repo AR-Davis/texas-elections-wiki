@@ -1,9 +1,70 @@
 {
-  "analyzedAt": "2026-12-19T16:47:11.139Z",
-  "newsFetchedAt": "2026-12-19T13:57:41.401Z",
+  "analyzedAt": "2026-12-19T20:07:54.966Z",
+  "newsFetchedAt": "2026-12-19T18:14:44.365Z",
   "totalAnalyzed": 100,
-  "newThisRun": 2,
+  "newThisRun": 3,
   "stories": [
+    {
+      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 12:50:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "cornyn"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxQdTVwOU9PNjY2U1daMjRNYWE0Y0dqOVJrNW55OUlXZE1lQ29CVTFQbjJ2Z1pYUC1FWDdudUZpSUZkVjdkRDNGVFh0bmdGM2RzSVZjRkpzR0MwY2Y0Q19rVXkyNWtpMi1rdmFGVzhhLUg4SjlWeGZDR19rWFhlbHVTX2FSYlBNc2lsZUdDNWtMdGpUaVJuLXZIcndpLXdDd1ZROVhsVjhTc0pwZVlESUtLYmtjVXlSWDBwWmlmUUwzSGZtVkhOVTVxeEE1U0RpekJKcTVvS2N6ME5nZ2tSVG4tLTN1NTJ3T2lmem94aXpzTzNBZ3BwSmhzN2NsRU1xZWFKSDdnYVBKZ0R5ZEdvR3k4Yy1yUTktWF9uTGZwTW84VFpMcnZrZElSajJETHZaSDhqUlZBdk1jQm5jRTEwQTNWbkt4T3RpSUVhbEZETFJPOXRhQngwY0RzMnVYbUtYZmNSQXg0cm9Bdk5JUTVDRFE5VkgzcHJ3am85aDUyRGdSZVNwN2NBeUlNeVFMcVZoVzl1SG16RU8zYmlJZWl2Y2J5aVoxR3FmVm4wTzNJMGF2Wk5yc0F2V0ZqTWFkQUdWZGJBb1RlVTk3MHFrXzQ0NXR0aEcwcTRyZmtfeTdMd1NyVHB6cVdlT2ZsdGxWbF93X0MwV1Rucm11aTBJbF9wbm1Zd3lFamV0NFdaVjdpN3FKblo1UWFQMkFKQWRrU0QwX1doSkxrX0wwUFh6OTNYVmVyRk56QnAwQmN2ZVRNenl4Uk9wbjNKWXNiYnVDbjN6RUlqQ2hCMW52aGg3c3FqQ2F0OHItVDAwT1M2VDNDV28wcUJMUTJYYzd3U3NqTU9aVURLSXhXSnkzZmxxeVBQWDkzYU5uRHloMDFnN25jVkxCQURyNVNDZExKVDJXNi0yU3J3OTBreXQ2MGhhVHFtV3JDa2xtZko3a2d5QmM3ZFZCT1pobmthY2ZDUENOYkhObmljRzJNSXA1YVNFQ3pIVE9MRUVWQmR3dS1OQ2pTSENtdWFYSkpTYUkzYmlTOXVjNlN6M0Y1TDJ4N2VZUlZOQXBKSzJOdHFTWWxLUXc3SnpTWmViZXdleElIMmNMd0IzaC1RWnp2ZEVvZVlfSWt4dUFTaGcteElRaE10OUFPWE1XM3EyeXZ1dEdteVY1WlpzVW40aHhJUWU0UnIxeF9zNVlnTnVNd0dfOFR3RW1KMU9OUVRlT2ppNkdaS3hSMGFDVXJLSUUwZDVTNVZrMlJBOG5nT3BTMktBR2pXd0ZsWFV4MkN1WjhOdG40UHFVNEk0VzQ1SlVpU2FjcV8ydjN1c3MzTmI4WXJFdw?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 15:35:17 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IREhFWWRfcWpQYk8zNnhxeU9jcWRrVzIxWlJfZXpFU2E2aU5qMDI2RE9rTTh0b1RYZEthRWZySHFrdEtXSThJZ1ZROU5aM3k0bVZTTHRXa1owbW83clF0MA?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Trump and Paxton attack Texas Senate candidate Talarico for absence from the campaign trail - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGlUZlFrbnBNSGVINWRvajE4UkFhbDBWbi1JTnZyWUdGSzNYV214TFF0RVZNSnNhdkVEQ3ZRbjNOWmZ4b19Rc1dUbjJOV2x5U2NVYkZpVjJsY3ZGODF4N2gtZEkwblNvZFBqcHhYWDdtZUNzd1V3OHlNUTJHeHZ2VW1pcnRBSmRTdTZtOWZsLWE5VUdPVl9JeENPZERWOGpIUUZRR1hRM0ZaNEHSAbABQVVfeXFMTTVsclpzdmJJenRIUm80WmQ1VXZQWEY0ZEpHeGxUVXVjREVrejR1Y1J1X2RCY1FpbnRzZjVEa29sWGF2UWY5amhhOTh2SGt5VTlHX3cwV2laNkZ4N1duZENxcEF1U1RpajMyNzZ4WWd4Z3M1Y3NFajloNVp4X2VXZE81SldKX3hPcjBCbDBMZFlnTUlWNWhtdnRFNEwwLWg4WHhFSktIM01mUmJmencwa3U?oc=5",
@@ -1926,65 +1987,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "‘I registered voters for your 1st campaign’: James Talarico’s hearwarming moment with Obama | WATCH - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONnVhTmJrd2xZaVpiaTFtcGJWRkV5SnRLVjR3UGsyRnVkZmtiUU4xdFJYQ3UyeWZMUGFMTU94eFBiMXozUUo3UGRxNUp5Q1FCeEdDNWMwNTR6SGU4aF9SYXhoNExHNTlFRENWU2Nkamc2ckZfX2hNREFVcXd3Zkt1dHVKRTNiSUJkR3ZoYkU3R0Q3TkRZRHhXTGx2cndRVEVLNUpPU3A4TlhpeTFhSEx3WWNPMjdEbVhTcFNwUUpXY25nME1lWFZDVXJUa2cxcDRPWTFyYlM0bzJaa3YySGw4emVTTGw2aG05bmNPYzlWY0NfaWFZRWtrX1dtNVlUZjRyU3Jxbjd30gGLAkFVX3lxTE43aVNQejhxX1hpczg5WFRjcjM0OEhoVmhMNDlpVnltanNsU1MyYm94Q3prUDVubmhaZ2h1UU1IekQ0SmlHTzI5emp4dmZXLWM1ZXZ2dnJZc3FNSV90cXdya2ladEVEOWVWZFpxcXZqWG0wTVh0cHBMZDhHMnhZalF4SzQtaUhPSEVDeUc2b29obUt5VXRYbDZaU29tX3QyTDRaM2JDTnFQN2ZVTXZDTHRHVGZvdjdYNjl5c29NOG5qTW84WHRnOGI5V0NVZWtGRXdXX2VnR0tTS2RCNGpfV3NabzVKdWF0U1RaY200OThZajlXMnk1RWlEck5lb3k2bEdJWmMzcjY1Q1JqWQ?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 19:44:35 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico calls for eliminating the Senate filibuster - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX3JVT3p1XzZIYVJUUnJ5TnFXZE44R0lfenh3aGVPakx3XzZ6UWdxQ3premk0LVFmUFNfbXlqeVhKdlgxM05VX1B0d2kwZXM2MHdmUno0SDcxTjlLbFk2NWNQWEowczJIWWFIaWJQWHdEb05CUGRvNzVRVFhVWHRLcko3elJNWWZGWExPRTRnY003ODRxNVZmUmdHSndkeXpVeU1GNG1XSTBsMHdJTlJN?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 07:03:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG-Elect Vows To End Paxton’s Probes Into ‘Gender Transitions’ For Children - Dallas Express",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbGE2cm5zTWU5bUtYVVNFZnh5M2hpU1k5OUV6NDFralVSbDRnQTBSRHJSWUN5bTIzMXYtaVZ2c0gybXJrQUl6Q2tWd2lnWlExaXJFWlB1YWRuMmZHY3lBTURKWEpTcGJqWGFqX1JHVWdKYlJJRFhOTTJac3E3c3NRR2NGVTJ1YUhtbFBCOFVMdWpQLUt0MDUxMDlwSTNJNldhQ1l0UXNTbTZpX2V2clVjaA?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 13:32:25 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1992,17 +1994,17 @@
       "both": {
         "positive": 0,
         "negative": 1,
-        "total": 1
+        "total": 2
+      },
+      "paxton": {
+        "positive": 1,
+        "negative": 2,
+        "total": 6
       },
       "talarico": {
         "positive": 3,
         "negative": 1,
-        "total": 24
-      },
-      "paxton": {
-        "positive": 1,
-        "negative": 1,
-        "total": 5
+        "total": 25
       },
       "general": {
         "positive": 0,
@@ -2019,12 +2021,12 @@
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 49
+        "total": 47
       },
       "paxton": {
         "positive": 0,
         "negative": 2,
-        "total": 6
+        "total": 5
       }
     }
   }
