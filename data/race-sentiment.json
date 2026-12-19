@@ -1,9 +1,85 @@
 {
-  "analyzedAt": "2026-12-19T01:04:27.222Z",
-  "newsFetchedAt": "2026-12-18T22:20:07.606Z",
+  "analyzedAt": "2026-12-19T06:04:23.472Z",
+  "newsFetchedAt": "2026-12-19T01:32:29.088Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "The Alliance Endorses Texas Sen. Angela Paxton’s AI Accountability Act - The Alliance for Secure AI Action - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CVi1VeDNJVHI2VDRkRHc3OWxDcWY0dG5VQ0h4OXBhNXV2WFpXbDB4ZGcwYjU2V3VJWXlz?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:57:10 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico meets Pope Leo during Vatican City visit - FOX 26 Houston",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEUzb3RsR0pIX2lMcWk5X0VNZkh5NWg3MnY5RVVfMmVwamxmaWVFal9fTlZBMVpJMnBYNEJnUlNpLWNCUTlMaGlBTkNIcGlXSDA4VWEzOWRNRHpnb09IZUVEZU9qQkdXYm1Dc28yLWkwTTN4SUVDMnZmQ1p1eVZrcS1B0gGHAUFVX3lxTE9nZ2hJYWFVWktxd0Q1c2xhTVY5c3FrVy01X1pScnpGbmRPY3UzVjYxUUlGOFNkZkg3RFpqSTlvdmJlUEk4Z3NiLWg5OEE2ZEtDTWkxUHFMUk1MSF9seTVVS19LaFExQUxRUFl6bzlBaHRfcHhkaXF5ZVJKMExxWFBET25VRmF2WQ?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 17:05:46 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEFDWWlxdFQzcmNiM2tJQWgzU0Z4dS04YkFCSUtIQmR3R1dYUEhYQVpfeHFtb21ZNk5yWDNxZmV0Z0M2Rk9DYU10dUFxRk85NWVwRFhJb195Q2MxeFhiRXp2RlJfbnlmckFhdlMyNk03dHRVMnVqMTA4UTd5ZmlKWXNQY0FPR05rbWtmbWkxOTNlMXRiaTlPUmRUSVpoVlVmOGVCeG5NeU0wOEt5WGozVkZwOHdDdw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senate Republicans have yet to lay out their plans for the 2027 session - Austin American-Statesman",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG5UZ2YyTWxfbkVKX3laLXc3SjZtWjVhaEkyT0otUFMwU3h5blE3WDVmOFdLODNOdHVfZHAyYVpNbDhzSHVHdlUteHJIRUJ1WGVvcUtOYWpYM09aWl9oZU1vTXQ5dTBCMVFudmt4MUZWZU5kanVrUVlTRmNSLWZoOXp6UTNFTzEtMzVOYTZpZDJBN21pZlJ5elpMOWZwLU94UnVqSjNsRy0?oc=5",
@@ -1905,112 +1981,31 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn closes door on 2030 gubernatorial run in Texas and doubts return to public office - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZndka0tub3ZIaGhmVllrc0dqN3kyMnFETHF2VzFJNUk0NXRLZnV5RW9seGwwRFR2ZFkzUnRlR0JYV3RILWJ0VVNJc0FCa3czVG92akpyZUh2VGNYVkRhYTZINkRMem5saDNWb0R6QmI3aTVYektCY1BDZ0dxS3VDSG9iT1NjTy0tblZhUFoxbjlYQXdEdENranZDaw?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 11:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Governor-elect Gina Hinojosa talks her priorities | Inside Texas Politics: Dec. 13, 2026 - 12newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNenA2UHRkTVN2VWc2N2thbW1nRHYzYUQ1OEJPUGx0dHdYOWhVS3RhbWM4Q3Z4R2dzRmRtYmZwdEQyNXcxZGhjcnc3S3RwazZPZy1yUEJEV1dlM2M2SGg0eGZrZ0NEdDNGMzhqMjNDdjBRazkzbmZyLVhZN21XUUctTi1rYm9iMlltX0JIX1o2Y241WFBYUmZYYjY1LUxQMGpRaExUNDBFQXRUNUo3dnRTNmdybFVvaEctdXhfRi1yNTFJSnZFZEVxeUN6TkphSVNUNTBfd2t5OFVrU1R4bWR5NG9HS2t0SVBxaVJRVEpXdXk1emNCTGRNWThveGpGNkF5akhQTU1fWF9jcllid0hFNFhQV1RBWTBUaUJV?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 03:53:39 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico defeats Musk-backed Ken Paxton in Texas U.S. Senate race - Digg",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5Uc3k3OFBKaTh5MWFDeWxPckVidVlpNHJUNWNNM1FndTBNc3ZsZzduay11ZUMxOVgzVGprNFQ3MXBoNVdl?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 13:45:08 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 26,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico",
-        "paxton",
-        "ken paxton",
-        "senate race"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Election triumphs, a series of scandals dot Ken Paxton's political timeline - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVlGUDlUSDhmNnllbllSSHVTQlNIcE1iTGRpcHVsdDZfN29hTlJpdDVLSW1fM05zbXhHb2pIM0RqU1NZcXhNUG52ZzJReEVrRkhsLUEwX3JfSjViZWZwdDliZlljWVVBNHpPVWRHRzcxakUzakhrQjV4a0g3SXVzX0NGWjFoSTNlLUIwdFRwanNadmw3azJIQ1JBNXM1blBlTUM5UUZtMDB5bDjSAbABQVVfeXFMUDQyZ0RKenVWMF9sYkRyM0QxZnREc0E2SE96a2R1ZUlEYm1EaWYzdkNobkU5cFR0LVdmQkl0c2ZUYURrbm1oNmhFci1xeUlRYXZjUlBUc3hUTnlYNnJqd1JGeUxQNjF0WEhUV1N6eFhjVWFKRDJSLXR3NGd6X0kwc2hlUDhwVFpPNHAyU0FHdTJfOXNvREs1WFdGNTdJZHR4Y19OVTg0V084RVBGSDNobGE?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 04:20:42 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 6
+      "paxton": {
+        "positive": 1,
+        "negative": 1,
+        "total": 5
       },
       "talarico": {
         "positive": 3,
         "negative": 1,
-        "total": 21
+        "total": 22
       },
-      "paxton": {
+      "general": {
         "positive": 0,
-        "negative": 1,
-        "total": 4
+        "negative": 0,
+        "total": 8
       }
     },
     "2026-W50": {
       "general": {
         "positive": 2,
         "negative": 1,
-        "total": 11
+        "total": 9
       },
       "talarico": {
         "positive": 2,
@@ -2020,12 +2015,7 @@
       "paxton": {
         "positive": 0,
         "negative": 2,
-        "total": 8
-      },
-      "both": {
-        "positive": 0,
-        "negative": 0,
-        "total": 1
+        "total": 7
       }
     }
   }
