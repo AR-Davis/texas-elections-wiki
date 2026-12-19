@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T01:32:29.088Z",
+  "fetchedAt": "2026-12-19T07:39:03.252Z",
   "count": 23,
   "feedsChecked": 8,
   "itemsScanned": 90,
@@ -33,6 +33,29 @@
       "pubDate": "Fri, 18 Dec 2026 15:45:00 GMT",
       "feedSource": "google-news-race",
       "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ]
+    },
+    {
+      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 03:08:59 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn",
+        "texas gop"
+      ]
+    },
+    {
+      "title": "Pope Leo XIV receives James Talarico, Texas senator-elect, who invites him to visit the state - infovaticana",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDh6U0ExeU9TMnkzelJaRVlUWXhqVUh2b1JLU0JqdElRcUZYTTRtQnhROUdzci14QWg5dWRScjRHNTZXQ21meE96RXNaSXNHY3ZPZVhaaW5sVnlVUTRETy00dFlQbVd4eWRNOXpWdGsyOWc4WVo1c3liQVdGbVl5Z0p2a2N4LUNhZE9yRUZfckNTZktjVlhTb3JIMTdFX3FDc0tQcHB3WlVTdkdGbTE2SjBxM3c4ekNhdUhMYTNDVXZkNWVlVldQOG00dw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:21:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
       "matchedKeywords": [
         "talarico",
         "james talarico"
@@ -138,16 +161,6 @@
       ]
     },
     {
-      "title": "Texas Senate Republicans have yet to lay out their plans for the 2027 session - Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG5UZ2YyTWxfbkVKX3laLXc3SjZtWjVhaEkyT0otUFMwU3h5blE3WDVmOFdLODNOdHVfZHAyYVpNbDhzSHVHdlUteHJIRUJ1WGVvcUtOYWpYM09aWl9oZU1vTXQ5dTBCMVFudmt4MUZWZU5kanVrUVlTRmNSLWZoOXp6UTNFTzEtMzVOYTZpZDJBN21pZlJ5elpMOWZwLU94UnVqSjNsRy0?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 18:02:42 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas senate"
-      ]
-    },
-    {
       "title": "After midterm rout, Texas GOP leaders tell party to drop the “RINO” attacks it spent years waging",
       "link": "https://feeds.texastribune.org/link/16799/17571078/texas-gop-rino-republican-party-infighting-midterms-2028",
       "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
@@ -231,16 +244,6 @@
     {
       "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ]
-    },
-    {
-      "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEFDWWlxdFQzcmNiM2tJQWgzU0Z4dS04YkFCSUtIQmR3R1dYUEhYQVpfeHFtb21ZNk5yWDNxZmV0Z0M2Rk9DYU10dUFxRk85NWVwRFhJb195Q2MxeFhiRXp2RlJfbnlmckFhdlMyNk03dHRVMnVqMTA4UTd5ZmlKWXNQY0FPR05rbWtmbWkxOTNlMXRiaTlPUmRUSVpoVlVmOGVCeG5NeU0wOEt5WGozVkZwOHdDdw?oc=5",
       "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
       "feedSource": "google-news-texas",
       "raceScore": 5,
