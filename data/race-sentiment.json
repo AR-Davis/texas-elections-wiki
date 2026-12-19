@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-19T06:04:23.472Z",
-  "newsFetchedAt": "2026-12-19T01:32:29.088Z",
+  "analyzedAt": "2026-12-19T11:52:50.236Z",
+  "newsFetchedAt": "2026-12-19T07:39:03.252Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Pope Leo XIV receives James Talarico, Texas senator-elect, who invites him to visit the state - infovaticana",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDh6U0ExeU9TMnkzelJaRVlUWXhqVUh2b1JLU0JqdElRcUZYTTRtQnhROUdzci14QWg5dWRScjRHNTZXQ21meE96RXNaSXNHY3ZPZVhaaW5sVnlVUTRETy00dFlQbVd4eWRNOXpWdGsyOWc4WVo1c3liQVdGbVl5Z0p2a2N4LUNhZE9yRUZfckNTZktjVlhTb3JIMTdFX3FDc0tQcHB3WlVTdkdGbTE2SjBxM3c4ekNhdUhMYTNDVXZkNWVlVldQOG00dw?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 04:21:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "The Alliance Endorses Texas Sen. Angela Paxton’s AI Accountability Act - The Alliance for Secure AI Action - Howl.link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CVi1VeDNJVHI2VDRkRHc3OWxDcWY0dG5VQ0h4OXBhNXV2WFpXbDB4ZGcwYjU2V3VJWXlz?oc=5",
@@ -1962,38 +1982,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaG9rV1I3VEpfT0ZvcDVPa0FmNGJfMkdYWmxoS0huakYyemRwTklJY1kyZTZVZXlsc2lGRkItVExWb0V5cWF5SW1DeHg0eHM4czhLd2lpS2tFREpxYlZBZG4zOFU0M1Flc1BqZ09NRG45NHV2OFJhOTM4dmJWeFhiUUZ2bkI3aVRFQWpaUjNVeGswQ3pWRUotV0pfVHV0X1hlTzQ2Y0ZwczZCZw?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 11:30:30 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "talarico": {
+        "positive": 3,
+        "negative": 1,
+        "total": 23
+      },
       "paxton": {
         "positive": 1,
         "negative": 1,
         "total": 5
-      },
-      "talarico": {
-        "positive": 3,
-        "negative": 1,
-        "total": 22
       },
       "general": {
         "positive": 0,
@@ -2005,7 +2006,7 @@
       "general": {
         "positive": 2,
         "negative": 1,
-        "total": 9
+        "total": 8
       },
       "talarico": {
         "positive": 2,
