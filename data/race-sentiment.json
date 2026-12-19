@@ -1,9 +1,50 @@
 {
-  "analyzedAt": "2026-12-19T11:52:50.236Z",
-  "newsFetchedAt": "2026-12-19T07:39:03.252Z",
+  "analyzedAt": "2026-12-19T16:47:11.139Z",
+  "newsFetchedAt": "2026-12-19T13:57:41.401Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 2,
   "stories": [
+    {
+      "title": "Trump and Paxton attack Texas Senate candidate Talarico for absence from the campaign trail - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGlUZlFrbnBNSGVINWRvajE4UkFhbDBWbi1JTnZyWUdGSzNYV214TFF0RVZNSnNhdkVEQ3ZRbjNOWmZ4b19Rc1dUbjJOV2x5U2NVYkZpVjJsY3ZGODF4N2gtZEkwblNvZFBqcHhYWDdtZUNzd1V3OHlNUTJHeHZ2VW1pcnRBSmRTdTZtOWZsLWE5VUdPVl9JeENPZERWOGpIUUZRR1hRM0ZaNEHSAbABQVVfeXFMTTVsclpzdmJJenRIUm80WmQ1VXZQWEY0ZEpHeGxUVXVjREVrejR1Y1J1X2RCY1FpbnRzZjVEa29sWGF2UWY5amhhOTh2SGt5VTlHX3cwV2laNkZ4N1duZENxcEF1U1RpajMyNzZ4WWd4Z3M1Y3NFajloNVp4X2VXZE81SldKX3hPcjBCbDBMZFlnTUlWNWhtdnRFNEwwLWg4WHhFSktIM01mUmJmencwa3U?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 08:58:08 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 16,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "texas senate"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico meets Pope Leo XIV, invites him to Texas - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzNhQ21pbHFnV0FLb3NPemk2NkQ1Wm8wWFJwNnVsd3JSTEVrdFlOV1FOaFBMT3ZSbW9oTExhMHAxUnMxbHNBVEVfal8xOWZBcUZkZVRXUXRaN19IOUx5b2xfZHdNcnlZNVVlNnBfaGxlb1M5cTIyLTFDRGpDUndhc05HdngzZUJ4Yzk0TlVQZzg1aVhGSV80a1FBYkRIVnFMMzJ3ZE93?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:10:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Pope Leo XIV receives James Talarico, Texas senator-elect, who invites him to visit the state - infovaticana",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDh6U0ExeU9TMnkzelJaRVlUWXhqVUh2b1JLU0JqdElRcUZYTTRtQnhROUdzci14QWg5dWRScjRHNTZXQ21meE96RXNaSXNHY3ZPZVhaaW5sVnlVUTRETy00dFlQbVd4eWRNOXpWdGsyOWc4WVo1c3liQVdGbVl5Z0p2a2N4LUNhZE9yRUZfckNTZktjVlhTb3JIMTdFX3FDc0tQcHB3WlVTdkdGbTE2SjBxM3c4ekNhdUhMYTNDVXZkNWVlVldQOG00dw?oc=5",
@@ -1944,52 +1985,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "With a month in office left, Texas AG Paxton asks a federal judge to end DACA nationwide - 88.9 KETR",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdVJOdG9JMldmdEFQazJWdkhUVmhnbExLb3BQRDRQQVQtSWtEOVJINHo4WjZ5Y2xTT2VuVGt4UklaZjBORDFpaUhEa2J6UXM1NTFwNlU5UzVvM1RvT25JV195VmlyX3ROTWFfaDAyLUNETFVjTEJrc2FpenI1M0FMZFVfdWRYXzhON3JkcVcxbG5VVGd1QjR0VHRyMVJSTTRvOVJWVWRyM3hwb2JiRTM1SzlfeUJQWXFGV0RfbDBmdFBVd1QzVnpNeGFpaGdwVkExYTd4ZTNzSkctLURLaXF1bw?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 14:37:16 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - kens5.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0JPb3lnd20wMWtlcWxKajl3N2JxSUVQZVlLck1lY21Rak5WdDFleUxPdFRhZHM4OFd6bkRnbmhiSWtqTUZwX3ZadjNwcVc1ZDc0MUR4WmJqZ05NZUtyY085bFBlb002N0YzV3ROUGt4RFNIZi1MbUNlaVlhM25RNFZ6M0JWX2QxblBQb3FqUWNIbV9wRURDN1Z3MDl6bS1Q?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 21:19:45 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "both": {
+        "positive": 0,
+        "negative": 1,
+        "total": 1
+      },
       "talarico": {
         "positive": 3,
         "negative": 1,
-        "total": 23
+        "total": 24
       },
       "paxton": {
         "positive": 1,
@@ -2006,7 +2014,7 @@
       "general": {
         "positive": 2,
         "negative": 1,
-        "total": 8
+        "total": 7
       },
       "talarico": {
         "positive": 2,
@@ -2016,7 +2024,7 @@
       "paxton": {
         "positive": 0,
         "negative": 2,
-        "total": 7
+        "total": 6
       }
     }
   }
