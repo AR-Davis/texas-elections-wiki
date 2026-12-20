@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2026-12-20T08:38:59.862Z",
-  "newsFetchedAt": "2026-12-20T05:59:26.068Z",
+  "analyzedAt": "2026-12-20T15:08:53.127Z",
+  "newsFetchedAt": "2026-12-20T11:58:13.950Z",
   "totalAnalyzed": 100,
   "newThisRun": 1,
   "stories": [
+    {
+      "title": "How did almost everyone get Texas politics so wrong in 2026? - Austin American-Statesman",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW16WF9heUEzVmhaaFBnbzdxT2NtTUZmS3ZFTEc1MlpPUzhHc1B2azFGYlhJNU02cGZCbFdQMVJ4a2t3cXVzZTAwVG5zYTY4ZHRkRTlqWHh5VFNCcXpPM0NlTkRIWHdWSElNWm5QVGRMS1JDbXFGQ2ZQSmp6RVltWU1OdXFYelB6bEtfMDVQVi1sYmpxWmczNXdJV1oxYWhOWjZGTmZWRWpRS2M?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 11:07:52 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - WFAA",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNUlEZmhJQ2V4R1ZmYjNSRjZOaFN3NnpvQkxFNXlPTlk5YXE4aXJLOXM2S2ZLdUVEV05qMzlrdGVoSjBaaTVhMUlGQks1ejhVUTQyeTFUem96bHlXN0xSdUxpZWdPZ1BnNEtBRjNpVUtBeTNJVVBJaS1HR3BwLWtVSlEwdER6UjR3STUxLUVSSVlNR3hoVXBSRDZsZkpIeWU0NUlLeUxjRnJRMG1ZVFV4a2gyYkR2R3BjWTRDRThNU1hRRGRoLWpSX2pfX0FLbGswWm5vNGJtTnE1VHlZVFFpMzVzVF9IWWdyY2djVHVTZVVJblpJU2lJTXFqbzVPSHczVFVEczQwMVRfRHZGeUljMUtBTndTZjg0R3R1NVJUNnBmVjdMZy1RYnVn?oc=5",
@@ -1968,25 +1987,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "'Baby Jesus would be locked in a cell': Talarico cites ICE in Christmas speech - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3MtbVB3elI5WU5NaTdwNlF2cEplaVNGUzhwekEtUkVFQWswaV9PeHd1NUlMMFpKd2NHZDZvYUwzaHdCMTdhMWh5clAycGRHbE1Eck5Dc1NBWmlOVTJEWU53bDFZaWVtWE13Snp5UFhPOWNuX3d6a2o5TXVNSEY0QlRXYy03a0tWcVlEM2hB?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 13:30:25 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1994,7 +1994,7 @@
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 9
+        "total": 10
       },
       "talarico": {
         "positive": 4,
@@ -2021,7 +2021,7 @@
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 46
+        "total": 45
       },
       "paxton": {
         "positive": 0,
