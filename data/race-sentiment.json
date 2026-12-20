@@ -1,9 +1,108 @@
 {
-  "analyzedAt": "2026-12-20T19:30:34.250Z",
-  "newsFetchedAt": "2026-12-20T17:11:07.218Z",
+  "analyzedAt": "2026-12-20T22:40:56.054Z",
+  "newsFetchedAt": "2026-12-20T20:38:49.557Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Texas senator-elect James Talarico meets Pope Leo at Vatican - cbs19.tv",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXVRMzFWM0JFZGo2aE9TbUY5dGdLdW5aQXRrRmJCRWVRR2tpOWJ0alBqejZBOTdvVXY2OFE0YUdybEZCMWY5ajlNendHb3FVSC11MFpIVDFuT0NycXJFVDU4NFdlTS1MS2VheXJSWTJ0enJUd2RzUmE3VmJjYjdBbE1JV1hiTDVyVXFZUzg5cXo2eFVHMFM2UVNXUTF6TG8?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 00:27:16 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Election triumphs, a series of scandals dot Ken Paxton's political timeline - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSVlGUDlUSDhmNnllbllSSHVTQlNIcE1iTGRpcHVsdDZfN29hTlJpdDVLSW1fM05zbXhHb2pIM0RqU1NZcXhNUG52ZzJReEVrRkhsLUEwX3JfSjViZWZwdDliZlljWVVBNHpPVWRHRzcxakUzakhrQjV4a0g3SXVzX0NGWjFoSTNlLUIwdFRwanNadmw3azJIQ1JBNXM1blBlTUM5UUZtMDB5bDjSAbABQVVfeXFMUDQyZ0RKenVWMF9sYkRyM0QxZnREc0E2SE96a2R1ZUlEYm1EaWYzdkNobkU5cFR0LVdmQkl0c2ZUYURrbm1oNmhFci1xeUlRYXZjUlBUc3hUTnlYNnJqd1JGeUxQNjF0WEhUV1N6eFhjVWFKRDJSLXR3NGd6X0kwc2hlUDhwVFpPNHAyU0FHdTJfOXNvREs1WFdGNTdJZHR4Y19OVTg0V084RVBGSDNobGE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 15:13:38 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico walks back comments on religion and gender after Paxton's win - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlBjOGxUYUZyTnFyci04a1NVcWZMb1QwMmlXOGdxaThhd0dyRkM3cENLOGhxbUxQWDZadmtWR2ZVNDNMQVJfNG1QR2cyS2JkOHczdHR1SV9KMy1SaUJrZGdPXzAzUW92a1B1N2E1TkxoVWJHbzNqVmhBLW04NkQ1ei1xTy15R1pydjhnV1EwcEtWTlFDUlJvU2hmaU1BM01lWVBGWGhGY1Jpd9IBrwFBVV95cUxNR3ZxR0lCd3piTnlxTDFOQzZHQktKYldfSWV1dmNVcHloUlNfY28ycHR1Y054dnQxSXVDaTVUYU5pWXNadTFuak5OLTRMNWY5QXBYVW5HWmFvTGFPclU4dG9lR0tRTDgyZXRDTGVfRjNRRkdGbjhSeTRVTjZ2Vm1QbHVpUUpqam9MeUlfMXdvbFluOURGWmdidU5OcXA2X3hWQjE5dDhZb0VkcnFvUWFr?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 11:31:10 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "talarico",
+        "paxton"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn Refuses to Say Whether He Voted for Talarico · The Daily Letter - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PXzV4aklVcFF6NnhXck00WEFmYUZOOFZFUVBLRUdOMkhjU0hvNEVXUW1EYWctSmQtbEFF?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 19:53:09 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXQ1Vk0zbm1kazRrX2Vac2ttSW9KRXE5X3prQWZBOU0wbkFHd3VBSy1Wd2RrMWxRNnV3MGloeFJLaHRhc2lIMWpSdWduaTduczVrUC1fa0xpYk5xTGtBajdzNWNTa3ZnTzFYNzc2UjBHVVU0LWZlUWY4VjhEUXRBRi15Y2xGX0gtOFpnNTVSb0FqZjkxVHdyODBEWFpFQUxJUWtZUlBJSl9tZw?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 15:03:02 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - NewsBreak: Local News &amp; Alerts",
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWS1XYTA5d1hqNzhWaUx5SXBVbGlyQktRZHpZOEo5MXJHTG1mTDczRGtfZHcyekl3SkRkNTk0WDhmdGtJQUF2Ny0xVVlFaUZ4N3d6dFU0cnRyZ2s5c1NXVEQxcm5vNkppQkVtNTk2Z2lEaXppYUVTNjNSbW90a2tHd0tKN3d5X3pXTkc2TmNtTElJc3k3WjEtY2FhRUtjRDR1ZlNNM1JXYXZFdVBfM2Nvb3psTFo3SEkzZnQycHNfYVVuWVBHVEx2dHM2a0pzWE93bzktWlNtQlA?oc=5",
@@ -1883,129 +1982,29 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico says ICE would lock baby Jesus in a detention center if the Holy Family arrived today: ‘You can’t celebrate Christmas and persecute immigrants’ - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kWkMtQzNybDV4eERGY0hDa1R4VWRhbVI1aGtZT3lmNlBDZERMV1g2bktQTHE3WWs2S1JrMndHTURuS2o5T25tc1Y1M0ZjNi1aNy1BTXVZcFdJOFJlUS1kR3NlZWFPblZ2eUZpU3BrZnZSZWEwaTEwRG1UaVg?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:45:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico ripped for claim Holy Family would be locked up as illegal immigrants - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUNJV2NxTWM2ZFdlMm5uUTh2a3k1cFlVOEJXbnFrU1JzbVRoS25VZjR6ODBQcGNXckZ2MmctMzZGWXpGSVNCSEtFMVcwUVRDQVc4cUFkbUxMZ2JxUHNDRGQ1OXlQOUJDUEp3MVU2UmhHcEpuaDNGT3pkUkE5MUlXc1lqcWJYNDdvWUhpdGpIX2NUY3ZrVGRMdV9zd2l0dmtjWW50R0xnbnZMQlpDVlN6RHFvazduU3BpZnczOVpyc2ZMaDY3N0hGMTNBcDBvUGRVc2c?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:30:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico says ICE would detain baby Jesus - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02ZmVuSjU5LXpfcTJQX3dtVEhLWjh6NG5MVHIzM09WaE1rMGZJdU10QlprTlBFNDc3UjZrS3JoQmhLM0Z0MFRJSzBfdk5IelNGemNsZjBXVXJ0VF9EQi1vS3dYWXhPV1ZROG5Jd1o5YXFJYXdSYVJjRkpR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:29:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "“You’re a sick blasphemer”: Republican Jim Verdi slams James Talarico over saying 'Baby Jesus would be locked in a cell' by ICE in today's America - primetimer.com",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeDlTSy1EQ2JsUTM1RGlMUUh3d3dwLTA1eEc0UlBibjFGUVBXZUlyMkQ5TGc0UHNCRkhEV3JhbklOVDZIUmJvZ045eTcwSmMzNmJZS0xwa2xTZC1yTW5kZ2VDMmNUYnFoUDMyTHRvR1ByWXAyZENDZTdnZE5tRmdsTmQ2dDgzYnVYTnF2LWZ0X1ZUXy03d004TXRyUEFVMEh3Y0J4YnY4WUVEX0N5OHQwNVE3dU83UXVQZThWY3F3aFVWT3lYdFJ1R09sU1c5MlFuSkNyRnpCbWdaMVhGQjNGVzVUTW1iaW9aRURyOWtpcXNFR0c3Vm5ZLVN1RW45SlV4dlVNakN5Zw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:19:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "\"James Talarico isn't an idiot\": Brandon Gill slams senator as a \"wolf in sheep's clothing\" over saying Mary, Joseph and baby Jesus would be jailed by ICE - primetimer.com",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPM1JTM3RMMmZTWFhKQXZ2M0ZVYUhyTmcydEV5WndEalhDSVFycFRGXzV4ZmN1amtsbXZBU0dRSzgyWFZjX192TW9CT0prV0FBc3pMeFBsbGFQdjB4V1dONWk5c0cydjM2RmpfMzVxVmFfZkFNWTVJSDRGOU9ad3NFT0pmOVB1Q1pQc1FNcEdhbFpZUWlqcFFVZWg2bkstZWpYMnRScDlCNnlOck9OT3VDNVZ4UDJQa1VWR0FYVUxIQXVvSFlhTmhvT2syNWFZUUpidUc0TVJmQ3cxSnI0NXdzVVBQSm1EZGZmMXYweTJFMkhZN0F5RlNoV0Z2eW9qQjhpcjNDakNMVVlLZw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 06:45:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 14
-      },
       "talarico": {
         "positive": 4,
         "negative": 1,
-        "total": 26
-      },
-      "both": {
-        "positive": 0,
-        "negative": 1,
-        "total": 2
+        "total": 28
       },
       "paxton": {
         "positive": 1,
         "negative": 2,
-        "total": 6
+        "total": 7
+      },
+      "both": {
+        "positive": 1,
+        "negative": 1,
+        "total": 3
+      },
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 15
       }
     },
     "2026-W50": {
@@ -2016,8 +2015,8 @@
       },
       "talarico": {
         "positive": 2,
-        "negative": 5,
-        "total": 43
+        "negative": 3,
+        "total": 38
       },
       "paxton": {
         "positive": 0,
