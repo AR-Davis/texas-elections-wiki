@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-19T23:20:13.548Z",
-  "newsFetchedAt": "2026-12-19T18:14:44.365Z",
+  "analyzedAt": "2026-12-20T02:12:49.902Z",
+  "newsFetchedAt": "2026-12-20T00:37:13.509Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "El Paso's Seth Krasne Managed Talarico's Texas Senate Win - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDdrT1hKOG11MU1BMDBIWkhVSXNYQXNTa05lZlByOFdoWXJZRGxEVTA2QndPMUx0djkzWDlENExPUEtuUF94eFIwMWJPemdvR2ctbXlFUDI5NjJJeVVUY21NcXBkaEluZzc3UDN0SHlJdjAza3lDbDdhaDdUY3dvTTNFTnd3NkZnbDNOaDZWWnd2VHJORVRBb2RHODhGa1V0VEh2ZDNJUTA?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 23:15:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "texas senate"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
@@ -1967,30 +1987,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico condemns ICE as a 'rogue agency' - Wonderwall",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRzEtZUZlOE5abFo4MjRSSU1SdHVfSmwxb1p4elJhb2J4QXZoODJRaHlCeENaX0llWmszaUF6eW1tZjAyR0ljVC1naTRvRzVocWJySVVQa3pxUDRXX2xWYzNvMWtqcjVnY091LW5tMXBlRVZUMHhCZ2F4YkFrajAyQkFIMGpXNldNN0dBS2JSdFNtTjliTjVWazVPOF80WWxmeThUVlVGc0xYenkxYWpjVEtxaTAzdnNqWmh1TUlNTUpNMmxLRlk3YXRBSkdWUQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 17:08:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "talarico": {
+        "positive": 4,
+        "negative": 1,
+        "total": 26
+      },
       "both": {
         "positive": 0,
         "negative": 1,
@@ -2000,11 +2005,6 @@
         "positive": 1,
         "negative": 2,
         "total": 6
-      },
-      "talarico": {
-        "positive": 3,
-        "negative": 1,
-        "total": 25
       },
       "general": {
         "positive": 0,
@@ -2021,7 +2021,7 @@
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 47
+        "total": 46
       },
       "paxton": {
         "positive": 0,
