@@ -1,9 +1,86 @@
 {
-  "analyzedAt": "2026-12-20T15:08:53.127Z",
-  "newsFetchedAt": "2026-12-20T11:58:13.950Z",
+  "analyzedAt": "2026-12-20T19:30:34.250Z",
+  "newsFetchedAt": "2026-12-20T17:11:07.218Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWS1XYTA5d1hqNzhWaUx5SXBVbGlyQktRZHpZOEo5MXJHTG1mTDczRGtfZHcyekl3SkRkNTk0WDhmdGtJQUF2Ny0xVVlFaUZ4N3d6dFU0cnRyZ2s5c1NXVEQxcm5vNkppQkVtNTk2Z2lEaXppYUVTNjNSbW90a2tHd0tKN3d5X3pXTkc2TmNtTElJc3k3WjEtY2FhRUtjRDR1ZlNNM1JXYXZFdVBfM2Nvb3psTFo3SEkzZnQycHNfYVVuWVBHVEx2dHM2a0pzWE93bzktWlNtQlA?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:21:06 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "texas politics",
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - myfoxzone.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU3c1haeTRXMjB0bWlYeGNJUHRRVzhpR1FTQlNyTFh3aVRsWFgwLS1vN01YR2tnWDZya1p1azJPRU1kWUtWekJrazBHeEdyamNlaDZROXNkLUdDVXJFS2VBOWNjYmlkdnhtc0o4dkh3TmFNLWlWWEJmZlZrMXRaWHR4LTB4UmlDbjNtOWdtSktMbjFNc3d6bEM5Y3B2OWZna19LNDJFOGhOSHVvaWEyaQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 17:09:34 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - newswest9.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0szaVJEaUFkOWRGY1VVa2tYNjZNXy1KV1lUdFJNRmFPeXlIWEwteG1aM0Z6ZEtyX2JpQUpCQmlERmx3UzdBX05FQjd0cVRWcUNyVXNpLXV6QldxeWRjM2RHWGRkQXRrQUhfWkc1cVJxclIxRTVxNjRrcWlDbGpESmg3S3BOcWFMM0VQcHNRbE0wS21FUHhJa3pVR1dJQ1cxQ1BnNGhhMmpRN1ZsVVhUUQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 13:04:02 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - KVUE",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQxel9SVTVaMm95OUpZekg0RkYyenpDWUN6ZUN3SnE1Uk9PYWgtOHZFMU5FRWttTl84c2pVa1NiV3hZUThXaURGMXB4OGJObThsRWs3ckFoQmk5QzRJckx6NXJOdVFONjhMdHRJUFlHUy1wUzBRZEVXZGlZbVNrbkZDNUhRbWpHc1NGRnVXRG5NXzE3U0Y3aDJFOFlfZW9OSDJsdXVkYjlQQQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 11:31:28 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "How did almost everyone get Texas politics so wrong in 2026? - Austin American-Statesman",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW16WF9heUEzVmhaaFBnbzdxT2NtTUZmS3ZFTEc1MlpPUzhHc1B2azFGYlhJNU02cGZCbFdQMVJ4a2t3cXVzZTAwVG5zYTY4ZHRkRTlqWHh5VFNCcXpPM0NlTkRIWHdWSElNWm5QVGRMS1JDbXFGQ2ZQSmp6RVltWU1OdXFYelB6bEtfMDVQVi1sYmpxWmczNXdJV1oxYWhOWjZGTmZWRWpRS2M?oc=5",
@@ -1906,87 +1983,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "“Welcome the stranger”: James Talarico invokes the Bible’s message while criticizing America’s treatment of immigrants - primetimer.com",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRm1vbmNuNkpVX0d2SzhXS080bWhXbHJCZlpKM2lTR0lHRTFBOHBpdHRucGtGSnRrRlZYeThFeHBhSG9nbUg1S0hXcTBCUHducVI0bkNZenlKRF9McExMZlhpRDd6WnZfYmt5NXI5bjZxUnd3Qld2ckZ2Z3lDVnlackF6Zy1jekFIU1NnWkluMFFEM1pNOTZzbi1pejhtRVlZSjFiOUZ6azgwMnJnMWlrOW1jLVhiSWNpXy1wdmROUlNnS0ZYRkZNaUY3S3Rua2dpM284RnFOWkkyQmxtOGlHYg?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 06:24:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Benny Johnson accuses James Talarico of calling Holy Family “criminals” after senator says baby Jesus, Mary, and Joseph would be detained by ICE - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON0o0d0xScS1LRlJiQW11TDZhVlNkRi1sbUktMHd2VVlGc3dxNy1GU25nREd5Z21Ta2czQklrU2ViUFFldkwyRkNObGgtb01GcnVDTFR0cE13d1BxeGpPcTZLUHg1akxMUW13WHhaVmxDNENNanRWTWJ4UjNGYkFidVhIY3RXMUE?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 05:56:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: Could Texas Democrats legalize THC next legislative session? - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQX0hjWnpnQ1AzcFFJMnRBMmdMczQ2cU1vV2tjMUJBNnBLNldsN0d6OTZDOFV1enJXeFlKZFhTTmJ3a1YtekNYS1FiN2pjWEVrMmZrZ0lEamdmdGtIN0M5ZE82S3UzdTBMS3FhMXFXS1g2ek1nMTZ1MWVZZjR4dWxVSHV3Rl8yZFpsV1hsVEJ1dnUyM05OR0tMaERVQWQ4YUxuWVFKR3N1RE4tN3BrMjBJdEV1Y2NiVWIycjF2MnUtd0F2anMwajR0NlpuZ2N0V0k5VG5PU1Y2WFZDMThsQ2ZVQ1RPN1JPaF9JZmlZdjNKYnlqdmUtYTZCM2Z0S1MzUQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 04:22:15 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "texas politics",
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "With more power next year, Texas Democrats eye intercity rail, public transit",
-      "link": "https://feeds.texastribune.org/link/16799/17569747/texas-democrats-rail-transit-election",
-      "pubDate": "Mon, 14 Dec 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1994,7 +1990,7 @@
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 10
+        "total": 14
       },
       "talarico": {
         "positive": 4,
@@ -2016,12 +2012,12 @@
       "general": {
         "positive": 2,
         "negative": 1,
-        "total": 7
+        "total": 5
       },
       "talarico": {
         "positive": 2,
         "negative": 5,
-        "total": 45
+        "total": 43
       },
       "paxton": {
         "positive": 0,
