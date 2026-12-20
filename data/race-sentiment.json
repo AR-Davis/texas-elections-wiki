@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-20T02:12:49.902Z",
-  "newsFetchedAt": "2026-12-20T00:37:13.509Z",
+  "analyzedAt": "2026-12-20T08:38:59.862Z",
+  "newsFetchedAt": "2026-12-20T05:59:26.068Z",
   "totalAnalyzed": 100,
   "newThisRun": 1,
   "stories": [
+    {
+      "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNUlEZmhJQ2V4R1ZmYjNSRjZOaFN3NnpvQkxFNXlPTlk5YXE4aXJLOXM2S2ZLdUVEV05qMzlrdGVoSjBaaTVhMUlGQks1ejhVUTQyeTFUem96bHlXN0xSdUxpZWdPZ1BnNEtBRjNpVUtBeTNJVVBJaS1HR3BwLWtVSlEwdER6UjR3STUxLUVSSVlNR3hoVXBSRDZsZkpIeWU0NUlLeUxjRnJRMG1ZVFV4a2gyYkR2R3BjWTRDRThNU1hRRGRoLWpSX2pfX0FLbGswWm5vNGJtTnE1VHlZVFFpMzVzVF9IWWdyY2djVHVTZVVJblpJU2lJTXFqbzVPSHczVFVEczQwMVRfRHZGeUljMUtBTndTZjg0R3R1NVJUNnBmVjdMZy1RYnVn?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:23:31 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "texas politics",
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "El Paso's Seth Krasne Managed Talarico's Texas Senate Win - Hoodline",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDdrT1hKOG11MU1BMDBIWkhVSXNYQXNTa05lZlByOFdoWXJZRGxEVTA2QndPMUx0djkzWDlENExPUEtuUF94eFIwMWJPemdvR2ctbXlFUDI5NjJJeVVUY21NcXBkaEluZzc3UDN0SHlJdjAza3lDbDdhaDdUY3dvTTNFTnd3NkZnbDNOaDZWWnd2VHJORVRBb2RHODhGa1V0VEh2ZDNJUTA?oc=5",
@@ -1967,30 +1987,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Sarah Huckabee Sanders Slams Trump-Backed Ken Paxton After Texas Loss - RadarOnline",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUlpFS2o1dmxFNTl0VXNxeG9SX05naXlaNlctbDF6Mk5DczIzRl91S3lDNDB0Q2ZwY2xPSGJQSy1FelRPTnVhQ2taMWExWldwQVZMdTZUY1Q3QUtKTWkxS2dkNk9aT0dtR1FHYTUzRzhjQ3RPXzY5YXhSQ0tFbmNmbEJDaTl2MDZOT1RDYTBTY1JkQVVFOVpVLU1TUVFFaUFaN0hEWHdoajNLQQ?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 21:05:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 9
+      },
       "talarico": {
         "positive": 4,
         "negative": 1,
@@ -2005,11 +2010,6 @@
         "positive": 1,
         "negative": 2,
         "total": 6
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 8
       }
     },
     "2026-W50": {
@@ -2025,8 +2025,8 @@
       },
       "paxton": {
         "positive": 0,
-        "negative": 2,
-        "total": 5
+        "negative": 1,
+        "total": 4
       }
     }
   }
