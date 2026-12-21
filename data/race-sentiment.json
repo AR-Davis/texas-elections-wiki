@@ -1,9 +1,67 @@
 {
-  "analyzedAt": "2026-12-21T08:37:06.122Z",
-  "newsFetchedAt": "2026-12-21T06:06:01.050Z",
+  "analyzedAt": "2026-12-21T18:44:59.320Z",
+  "newsFetchedAt": "2026-12-21T15:59:24.636Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 3,
   "stories": [
+    {
+      "title": "Hypocrite James Talarico Supports Immigrant Children But Opposes Unborn Children - LifeNews.com",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmp5UmVqN1dyNXZ0MnZJWmh4NmhXY3IzLVpKWUJCUmI4Nng3NThvZ1QwNkdXb2FhOTFrczBPX3liMWZNb21aM0JUR24zSi1QM3NCNk1MT0ZfNVVyR05Ma05IbEhNZ0dGU1hSZWl3ZDNMcGNIVlhZSEtLOFFfQUJyT0RnUmM0RVpoYzJqdUt5RlpTam9BV2RxaHNOV1djbl83RVc0U2xNaUpkcEs1OE42Y2NnMmpWZG5f?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 14:39:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico Heads To Washington As Girlfriend Cashes In On Political Connections - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQldOc1p0QzcxemhBeUpfRGN6dG9ZTjA0MlM2cFRyMFhTSE1XUTg1cmRRcjExQVNfVHBzNFVZWEFzVHRWeG03Z3NhMkxqZURZaG1BQ0E2Q3NldzkzZFhPa3Z2N3VqN3JSb3RrRnZMMzI0OWJKRUNFck55a0IwMTdUN3Qzbm9NRU5ZU2pzcGNBdEh5dw?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 11:13:51 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Former KRBC political reporter reflects on changes in Texas politics, importance of journalism - BigCountryHomepage.com",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYWVrX0R3N3NYY1piSmVJenhsVlVnSi14QWFOTUFqWXRlSVRPNDVEaGVYMjNMMXNYV2VnbTV3cnpqMW1BVWY4d2ZlVXJrWUlyRW12enR0R1F4YWNYMGRSQ252Q2UwQVh5S3hsaVNtS3d6Qzc0ZHl6YVp6SEZ5MUVJOEpqMFlXWURhcDBIUlFkV19RT1VIa0t0RUNuMkprV25PZk1CeHVCdmRXbXE4VnJLUm5aMU8xVWxOUDdFWjl4VTBaSXpoeFJGN0dZRXJiTjk1NlJBOVdqTFR0NGNpdzNhSmM0akvSAeoBQVVfeXFMT1VNcWV3WkdwMkxBNjczQUhpMWphUnhuT3ZzXzZ6a3ZncmZUYVN4OVhhcm1VRTlKLXp0YXJSLWMzTUtUVDdxdmNTVE9BQUZDRnFnOV9YYWZlOVowc2xrRWYyVXVnallhNkZiOFBlMHlUR3pWeU5lTzdlclN0NDVxdmdIaEtTUUdNVjY4ZlVfdUdPX204c2FwYkFKMXFRVm5sNEE3RXM3ZDl0azlvd01NcHI5QWlHT21sUlF6SXFZc2dWR1JSTzVPekppMXljWE5GTzhsNkh1bWZ2ZVluQUNoOWxkMF9RY2RPbGh3?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 23:03:53 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Democratic U.S. Senate candidate James Talarico rolled up his sleeves and made tamales during a campaign stop in El Paso. - The Daily News | Texas' Oldest Newspaper",
       "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVzVfYUEwenZfOGhvVC1Oa3JOYVptd1BNa0FYa3RaaFhocE1kSHUxZ1VFcHkyTnJTRlVzNXlUcVAzTzJMRVdnZVRGM0M1ZW9yTXVwU1RPRkpFOTZ5VDh1N0pkcldvR0xVR1hkY2ZLNHBja0hINkoyYlQ2Ul9nbThhQldNeTZFT0ktekwzVHNHYjBlR0pfZGJ6TW40NWthWHItbF9Ob3dubV80TnlTcWh6bmlONm1Lc1pPanNCRGc3NXJfSEVic2ZjZ3BINGdyZDNtazRQQWdqTjRJaTVaSjRFUFplekl5YnpTdlBqbHc1R3Q4SkI5ZEVOT1FHQm1BQUp4LTRKQzYyX3JGT2ZOakRlZ09R?oc=5",
@@ -1923,66 +1981,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico says ICE would detain baby Jesus in Texas and Joseph would be 'picked up on his way to work' - The Mirror US - News, Sports, Celebrities and Showbiz",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRmRDenpZcG1MR1BxSVJrWldQeWVlR1ZjVlZfQU9LN2dHbE5FTS1MSzVDUUtwSnhQcXNack5QWHZteEt5S1FXNjVueTh3U0xfdkZrNExkWDBFR2g3eWotMUlxeEVSXzh3WmFEYnFnaTVCbC1nSGtpcGpncElZbWZGQXhR0gGHAUFVX3lxTE9Yc3RtZ05iYTVGTjRaMktKOVBhQ3FaNmxmWVE4M1FNOEl3STRSZUNubWxMcXE0MkRUTzlHcnduZ0lMb3ZRLXZXU21fa1RUWWdnTzhxMTlVTDlsdURUZGFYYlVMQ2d3UElYNExhVXg1cWJpQlFrMHFoZE8wRVlNMDB4RmpLaUtJNA?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 15:02:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘This Is Just Outright Blasphemy’: Critics Fire Back at Texas Sen.-Elect James Talarico After He Claims Baby Jesus Would Be Locked in a Texas Detention Center - The Nerd Stash",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPWllMOXhkOXdPRnBHN0c4UXRNUm1GVDFXd3VqbHN0TmJZb2t6dWhSS3NMOURZVTl1ZWlGUnFXcXRRM0ktTlVuREJsdEp5WW4zX3dpbllLMXVfZlh5enNNR1NCdlNYc1ZPdEZQa2FYbWJoNFFCNmVCRXVWX3NDSHkteUlZcmJoS2F4N1FIeHYzQWpzTFJ1YTRWbFBZcEVHQmp6dzg2UkFaa0NyOGRXSHI0QXlRN1B4R185dUppOERIZXRUWDN1X0tfc3EySjJTOGlBUzBYVUF6NWFodUFhaFJCaThkTDBBSjVGRWEtYUREUlVDemc5UmY1ZDVJR3RsMEtfVnBpWGhTSjRrY3Vq?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today - New York Post",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPd1ltWkZEQlJtYWdTN3hTX1hBbjdqVXBiNU14TzVnblFSMWtwU0dOQXZCbkV0bVExVGhMNEt3ZW9Rcmp4MmJfTTBzck85RzM5VlpxOVcxN2loTjlMODc1MnRTeGUzR085d2RKWk44RG1PbDBLVmtXSVZqb2dsbDhyOVZFVlg5RF9RU1ZqbDNfVlNFUWdxNHpHZ3ZVbElEVTdpUWd4cUZTODNnbnlTUlhDbVBLVDB0dDhtMndydmI5ZFlUUUtyck5XZ0ZJejZqVkJmVjQtRjJscTdRZjRnbkdVclZkS1VNcHU0YzZpX21HMzlFSUV5bnViMnVpdkZJV3pYVnhGWE1xSQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:30:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1990,7 +1988,12 @@
       "talarico": {
         "positive": 4,
         "negative": 1,
-        "total": 38
+        "total": 40
+      },
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 16
       },
       "paxton": {
         "positive": 1,
@@ -2001,11 +2004,6 @@
         "positive": 1,
         "negative": 1,
         "total": 3
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 15
       }
     },
     "2026-W50": {
@@ -2017,7 +2015,7 @@
       "talarico": {
         "positive": 0,
         "negative": 3,
-        "total": 23
+        "total": 20
       },
       "paxton": {
         "positive": 0,
