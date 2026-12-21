@@ -1,9 +1,190 @@
 {
-  "analyzedAt": "2026-12-20T22:40:56.054Z",
-  "newsFetchedAt": "2026-12-20T20:38:49.557Z",
+  "analyzedAt": "2026-12-21T01:55:06.822Z",
+  "newsFetchedAt": "2026-12-21T00:18:15.807Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 9,
   "stories": [
+    {
+      "title": "James Talarico flips Texas Senate seat, ending Democrats' statewide drought - The National News Desk",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQc3daa3pkWTV2Z2tmdmhwRTdjZlJFNzZ4aEEybXpYZllrM2VjMFBTaUM4ZU9EZTg3T1dzMl96MGhlVGdKd0ZBZjVWODZ6RXpYZUswWXN2MHBCNjhFYjRvRnR3a0kzVlM4ay15WTB0eXkwY1IzWVlzNUlxN1Z5UURFRkNYa3RKUnNsSzU2VzVGTk4tdUk2R21HQVN2S3VQaTZaVFZyWlVzMEw3ODViVnVaQWxacUNsMkwyTlhoVUh5QTYyc19NeHZTeEotOEp3NkVneUswQkc5Q2RpZDl1MGw1OXpwdVk2ZEp6RnFOX0l5WU5NMG4wd2s1UWpoTmgzZXBJQVJaa2YxQzVQZWd2aThFVkZtdzFndUM2SVN4SDVHdGliaWpqUnNiU1QzR2F5c0lINW5JYTNxRExmX2RBSjEyVlZ6X3ZMc2tBcWEzbXE2TUIwVUJtWmc?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 02:27:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 17,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas senate"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton’s 12 years as Texas AG: legal victories, scandals and a Senate loss - Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPakZZMVhkSFZmaENodVY2RDI5eG9CT0VtbmZaQ0s1eEpDMTgzUWVLUHBKd3VyalhrQkJaa3BtNVVsVGtUaTlZaU43RFhlRUp3RHZXZ0V1R18yRG9xM2FrQnV3VWgtemhsQ3dfR1ZMcmRsUW5uVHBGeHRPckUzRi1NRkkxOFlMaUNrenl2TmtyWmM5Yl9jcVRSU1hDZW9oUnkwdjdtbEdWeExXdGluaWFDLTFB?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 10:12:35 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen.-Elect James Talarico Meets Pope Leo XIV At Vatican, Invites Him To Texas: ‘Highest Honor’ - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaVFyZWR2U0VWMXBjNkhhbElEMUgwMTl3NXBTOG50Y0RhMzVwWm9UTVE1TjkzZHQ3RUc3OV80ZGswWjQ5UVN4R2FhdWhZei1KOE9GTVQ4YXExeXJZclNRSXJQUWhNcDM2ZmQ2RlM2MGduQXRtZlEzeHFDcS1ReXdIU1luRWc5MUF2MUxvaG9VWHZSLWtmOElHYjMwQVgxNGxVMUNpU3U3SGhGdW5mbnJmNVdiaE1PbDczTTRlNTF3WVhxbFZ6YXluSm5SSDJiTkVKaHhXZGZwV2VpZERWZlVUcGxDUQ?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 00:15:59 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton Set to Exit as Texas AG After 12 Years, Capping Run With First Election Loss - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc0xCREJCVjBHeG9uYWwwbDY0SjZYdHdVU1hzWGgyWFVjR1VtaTNRTFhPejJ5emtOUGZ0X0J6cEx0bnVnZHlCTmQ2Zl9VZGFnRUVJYWJXQ2EwNkNVY3lvYnh5Z0M5eDgycXNfV2lQenZhNGx4RENQcjRnRTFyMzZlbnBRYmVLcGdZSHlEN1JYeEJGVzVId0dJSWVyV0prN0JnS0I4V3FrQW8tUkZLS0w4NE5Zd2lQQTA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:53:42 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico meets with Pope Leo days after saying ICE would detain Holy Family - Catholic World Report",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTDdsaFBhZkdJQXJOTE82eVRiV0s5UldoMHY1cFRZLTh0UzlSbFB6SV9ueERCSjZKTFNvNXYwblRBTWRCRFBudVdJcWs3SDl2VkZhZThVTThGemJMYmhSVEZfa1FtY3FmME5qSHExaWl0V3hiVWxWbVZzZWZoWmZDMGZVQ0U1QWw0QTh2TkVmWWlxRncteWRxNzljZ0Z1LUxFM2hHVVJpR2pUTDhMTDBxMmNPUTVZVW8taWZqZXFlUnR3VG4yOGh3M0FuT1pJSWlYOFhxOTFDazNHc0dBUFE?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 01:10:46 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas senator-elect James Talarico meets Pope Leo at Vatican - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOWNUakpiYndwVnJaX3VtMWx6a3d3QlllY0ZaNGlCY1FvYzlfUHlqTWNVUlp2VE02TXdiMmd2TjkzMFlBSzZESGM4Y2ZHYlhMa3REeVJfN1RJWnZWcHEzQjY3Q1pYZDF1T2h6SFRpWnVqV0Jydmd6Qi05bllBVFY4RndEbTdnUjlDUHJ4LThwMld2bHo2UmJaSlAtb0l4SVVTeUdLYVFQSVR1ak5lSThubzcxMA?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 00:26:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico: the glory of man is fleeting - American Thinker",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzRRUU9GdGRZMWxVLTJxZmpWV3ExbHctNk9MaHVpVFFxcWtUdkVTVE1xRVdwZXQtdzE0X1JBdGtDZHhhUEdMRzE0SzViM25GSXRCMXVvQ1VaTk1vMDJkdUZrLVZ0LTdFV3R0Rzd1Ym1tWmplc05ENG9SZjJJWWw4c1owTWRUUW82RXZNRlkxRjFuMDA?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 09:43:26 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC7 Los Angeles",
+      "link": "https://news.google.com/rss/articles/CBMijwhBVV95cUxNOWphX1VtSThTRDVOR25zOW1veEpnNTFXT1VvdE9qTFpxUWhfNlp0UVRUdmduY0F6UndsajRZQzhwZW9Kcjg2WWZQT3N4dkZnN3ppcEFXV0FXcXpKMFJHSGdXOXFINGlMYnBiaFJERlNMc05DLWVibXRCRENnUDdQQmxXcUtQZkhzSHV3aU1yUVNleTBaYjBfWGFhLWtuOVdHYTBjR2ZFeDNrbzBydFFtb09QTGxveEVUZTJnOW1teEZyN3p2Qm1xLXNrRkZjbmhTUGh4MW01cC1naVp6eWZuYUhyUERYLWZaamRYMHI3eWFrRzVWMGxmWmNTcGE1NVh2QnVlVm16TkE1dS1VYUhEMGJtSGpNTjVPcVh5TUhpRElrb1hkY1BVeHdEb08tTDYzMTRseVhVUEhtUTg2Rkh2U3lpMXplYjB3UHg3Rkl6dkpOanZ0M3Z1WGtZS3JycnZRMWx4ZDJsbnJ1eDRMRUltMWVuQWx3N0ZYOVBxVDlkYm9HaVNmTVVvQlVHWW1OSE1VQ20xdDJISVE1VGprRmJUTWFoVGZLcE9KcUdzN09KQWVjcmZCVWIySEt3UERaNC1DX1VZVXJMeGw4aFU4MEpkdTZ2b3JZNS05Ui04VGhRcVdJa2NxUjE2QUx5Q1YwSlRjaE1aSUxOckNFUVpQT0gybnFXTU9KMHJBTC1WSVpBdExRMVg5ZmJtWGd5ZW9SanBZdjFDOUZtQlpQeGphNWxidGw5RDY1VVh4T1NScXRVcVBkOXhVaDQxWkVxTUhYVjYxX0tFTUVRUlE1LW1BbDM3eEJiT3daUmJMbHJfaEJMU3VySHUxU3Z4UktQTnBrMkY0dlRtU0xQbk1uMXRna2RxM0R4dFFYZUUtY29NQVdkb25ITWxKaTZMMW0yYkthdGNsdk5Xd2swUFNIeHkzR2t5bUxqVTU2QWtrbWVua25hdEs1VE9SZ0tLV0FITEtLd01ZZWQ2TjVBelBUY3ZBdFMwMXMyQ0FkZ2dGTlJubTkyZ0JpVGxNc09UQ1JzX1hfNkZmNVZXYi1XcnduWnhwUXlsb3YzZzJrZ2ctQjBXamRDWGdVR3ZqLVpUUzhrVG9xT2FZaGs5RGtqOTNqU3laZTNzRTBhTFZ0eFA0UkwwS2FLZ28zbUxWenlidXM3ZV8yNFRpX1ViTWxqYUNUVUt2QWJOeW51ak5qWEMyS0Q2MUMxT3hLa09nTm5QZjI0QUNmU3ZYSC1EeTJNNnpyeU1OTmNfX21GNjRwTGFSMzMwWUpNMnk4Z1lYVUIwR1Ytd1lXaUpna0o0TjR3d2tCQjFoMGoxQ0F0SDJoM29JOGQxeVF2VXFMT2l5MkRaYmF5NHczdG5rRFdCSmQ5eHBDMW1iRlRj?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 16:12:29 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat Talarico meets with Pope Leo - WACH.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTNBcXlWWmtqY0Q3TXd3bWdNYlB0NU1FU1BsbFQxamUtWU5rTk9VVnU2dm5kamZDeVg1N29HLWt1VG5CaFNkazdnUmlYQXNTdFN5ZkVqTWktcl9OOHZ6VXVzZEpNUWtnajFWczV4X0dZYkRHNWhpRkdfYWZ0QlZjTDFKSHVXRGc1OE9OMGt3SVVfTldZZkNQWWhuM2pZYTZ3Y0cyRldLT3JQSGhocmV0YnhpQQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 01:57:54 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas senator-elect James Talarico meets Pope Leo at Vatican - cbs19.tv",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXVRMzFWM0JFZGo2aE9TbUY5dGdLdW5aQXRrRmJCRWVRR2tpOWJ0alBqejZBOTdvVXY2OFE0YUdybEZCMWY5ajlNendHb3FVSC11MFpIVDFuT0NycXJFVDU4NFdlTS1MS2VheXJSWTJ0enJUd2RzUmE3VmJjYjdBbE1JV1hiTDVyVXFZUzg5cXo2eFVHMFM2UVNXUTF6TG8?oc=5",
@@ -1802,186 +1983,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Says ICE Would Detain Jesus, Mary and Joseph in America Today - TMZ",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92YTFJVzRtSDMzYk1lU0R5ekJGRnZYSjJPby1keTRhRHlsQi13bnhjT3NSUENmWVNnaFFpU0VDUW43bEh6TzZ6bTZWTUJiWUJNZnFDRXRFZXozaEVlMUNCVHhwb2hGZmZ0M2hTSjJwenBNZEJheGc2eHBHOFhnUQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:05:04 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "ICE Rebukes James Talarico Over Holy Family Immigration Comparison - gadget.qoo10.co.id",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDlRbFlYOVcwc09iUW9RRnRzUFgxc012eG5CV0hLalk2Y1JaVUdIb09fcE9sdUtoNWhjQl92ZWZxVG5oZFlPX3Zpb3RrbEJURkJlMk1VQWJXeFdJOVZEc1JqRkFDdGU5b05UeU03WXpDMGNIRDBNU0dRWElLcDhYZVN2WEFDNEMydG15M3YtTnI1RTEyUVp6OGFsaTg?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 12:46:37 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "How El Paso’s Seth Krasne helped James Talarico win a Texas U.S. Senate seat - El Paso Matters",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSnJ4THVpSlM3VVh5S1VzN29GeU14ZVM0R2tLMHJ5QXp2M0JUbEktdzRwLWM0QTZ6eWNqMDlOQUhEYVFBeXhoLUVzckFLTGJrcmNUMlR2OXdzRTdNMUFmdHNvdVU1a3g3T252d0Z5MGxRYkp5VUsyaW5RLWpEa2tzQ09UWU1zQXNIMHBTVkpn?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Newly elected Texas Senator James Talarico: “ICE would even arrest the Holy Family today” - la Repubblica",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZXAyTTRHQ05JSnV5NDhUVklKX3J0RE83SDRFUmNKREdDQXZKMlBzZ0FkejZjX2xqUWJlcXEyY3Q5MXg3NllGeEdKR3A3emthdzlrOUtldGZHbm1lUUQ4dGduc3lPNzhBX1ZlR1FUNVhvZVdXYlJ0RVlIa1dHZ3hpdDl6U0pucWwwd1Rpay1WWmt2VXNIbnhKaUdoSVc0UkVhcEtUUnotc2hGNUo3aU5FcWJkbkRIQ2xCRjNRd1prVWpqMVRpRmI0aEdncDNpN2dJaU1LU0RjNzdXUVVtZlpKV1NR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 14:27:34 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico says ICE would lock up Baby Jesus in Texas if the Holy Family came to America today - Periskopi",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV0lFa0hsanI4czU0aW44NGxWSnhIRFJSVmFsU19zUnI2bzZBZi03d2FfS0pOM3pBRnROWTBJcUpmRG9jckVOdkRYbTR0NkdYUEQ3dTBpR2U5Tjh2Nk9uSjNvVnBiYVVXdmxuaDVCaW5UUWNvSkFacDFkX2pweVJxNWQzdEJzVFVZUlhXMDdILXRLRkxBQ21mLVE1QmZvVmhKUGc?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 02:17:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQckxYT0Z4SGtmSnZtRlZvMi01ZTIxXzdhSUVuSTNDS0JzaGY2dFBaVURYQTlVRHFQNTJrSFcyaHk3QkJEd0kwdEZUR01DMlhab1B1MUNEZFpkRnFENFZmUy1fV2JiV1BZQU1tRmQzLW9BSFJ4NF9OT2RWc2lxbDJEVkVxelVHdDFVT0NIdlV2aG4ybzhqQ19vbkRxZlFldHJKcE1KT3RSbTVOTGozV2ljd3gtRW4zd2ZVQ0lIWdIBwgFBVV95cUxONU8tWTFUc1dfN2dESGo5NFZrR1pqV3hyNVcxWFU0VkVYczR0U3ZhYnFPQS1rTzFBam55T0txajJ1TVVEWmZMSFhwbkI4Q0N3aE9qVm1CRHBiajJUNUZMWk43SlNyWWpQS09RLUg5WkM4WWQ4anFYRVNqSkZCZzRVM3R4YWl1RVJDTkR2N2ZaNGEzdW5jNEdFNkFkakhyb091V3FuaC1zdU1jTEZjd2dtS09COXdoUy1INXh1MVgwTUcyUQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 00:58:26 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Challenges ICE Over Immigration and Christmas - Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EV0djRi05OW16RkFuZEx6VUZFODdrTXhCTUlSVGZzaGpJeXJERl94NXlrdmRIUDNibWtIU1RfU2JYS2VvcU5MbDhHSWh5OVdsbF9KOW4zc3cyNUdhS0VqOHN1UWp5TDJ5ZVE?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 13:06:33 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Says ICE Would Lock Up Baby Jesus at Dilley Detention Center - International Business Times UK",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRm1tWkJVYnROZ0VtdVU5T1hNUTUxME1YWnJYUWJKdDM0c0pzOTF6enNydmpoX0xMX0RGVll1ZEZpa1R2djY5SzF1REVNemFmVFNyQjEzWVN6cHVBd0gyUmNVQm5pek51MjRocHRJY0s5UkJ1dXd2akEtVHR1RG5MUm9BUU9OUWVuQi1qZnFR?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 11:19:31 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico says ICE would detain baby Jesus - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9McXF4Q280YW5CdmlKemVOcWp6YUg2VVg5cnpSYWNyUUZfRnZhVUNSNUVtM25CLVRKWUVKVVdXS2Z6cFNJSl9ESUFqQ21ZR0NmeTk1a1E5QzZvd29jcFU1UlBkUzFkQUxocnF1S1R2SjRVcXVaYk1XOG83WEVyVFU?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 08:05:51 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1989,12 +1990,12 @@
       "talarico": {
         "positive": 4,
         "negative": 1,
-        "total": 28
+        "total": 34
       },
       "paxton": {
         "positive": 1,
-        "negative": 2,
-        "total": 7
+        "negative": 5,
+        "total": 10
       },
       "both": {
         "positive": 1,
@@ -2014,9 +2015,9 @@
         "total": 5
       },
       "talarico": {
-        "positive": 2,
+        "positive": 0,
         "negative": 3,
-        "total": 38
+        "total": 29
       },
       "paxton": {
         "positive": 0,
