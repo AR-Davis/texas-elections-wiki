@@ -1,9 +1,47 @@
 {
-  "analyzedAt": "2026-12-22T07:51:17.910Z",
-  "newsFetchedAt": "2026-12-22T03:47:37.132Z",
+  "analyzedAt": "2026-12-22T15:40:38.690Z",
+  "newsFetchedAt": "2026-12-22T11:14:09.042Z",
   "totalAnalyzed": 100,
   "newThisRun": 2,
   "stories": [
+    {
+      "title": "The year Texas politics surprised everyone - and why it shouldn't have - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkJtc3FfdDYzdG9TVVUwRGdCMy1tWEl4WWEybmFzWFpSQkR1QnZoSzRBdjF1d25uYzZabkI1WW9sS0xJWURYLXgwMUdpemFBSXVfRE9iY2t4WGVzRHEzMnd2RGducnlmQ1BOQ3V5cDlDWjQ1NU9mUTViazV4S2dPUTZRZ0htOF96aTR0UjgtXzFobmJJb2JBa09QSHRuUQ?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 12:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Senate Election Results: Live Map of the 2026 Election - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UMFFBbzdKOXBseEd0TGY3RER5Q3d0N2NTNlN1bm5YZFN0dzVkOFpORE1sb3c2a0s3ajVDclNyaHJzME5jdExBX3hwenViU3FiTGtlTg?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 23:45:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 3,
+      "matchedKeywords": [
+        "senate election"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Pope Leo’s Hometown Cardinal Echoes Talarico: Holy Family Were Refugees - Letters from Leo",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTC1MRU16WnVWQVZLeDNOQzFkS0JkTnJtdG03Z2E3QkFXSFd1Mmttb2kwd3l2eXF6eURwZjhIV2dsTlVyQk4waU1NYWZjUmdJaHE3QnRHZ1lPejFRd0xsTkxFZUNjclh2XzlILXdXMlA0T3hkdkNlWkR3M0E4Ml9tTzJ0cEw4ajE4NnV4cU9EQlBMd3BNWTcxdlBoLXVENVdXUkNkaExvSmY?oc=5",
@@ -1938,59 +1976,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Democrat James Talarico flips a US Senate seat in Texas and sends a shock through the GOP - 6abc Philadelphia",
-      "link": "https://news.google.com/rss/articles/CBMihw5BVV95cUxQYlkwMmZvWjFtYWhQRG5sNHFDcXhaRWtnLVFXeWwzenZuWW1KWWJObEFObVVaWndicjBjT2pRZm8wMXZmWUo5ZVdScXQzektpbnFUQjI3REZSNnBqRHlDWldTSkJWcDlIc0hQYzR6Z3dHTkNKZjJZcWFUel84TWg3cHFxRW0tNXgzYUU0Um5DOExwQXJHZjZHUEZDd1NoZ3lUVFpKMEVDYUM1eG1rRDB5c0gtRnNBT1V0X2R4VUVwemtadTlXWl9hWnVEUGRLSng1M1FWaVM1QjYwenZCNWlRdXdMRmhQM0Q0VVBMUTBldDgwTVV6NE9NU0toTVVDYkd1bWpFbGNKeldvQ0dTZEJSYUt2THJJQ3RhdGdRVjFBNUtVVXV5YUhralBOczBCQ1hSc09vLWtPbVdSTjFTaUl5a2dXVElvcEt2LWptSkZCYXl6dXM0YTRLQ01nZm9pVXJ0bmY3MzBRUWJ3LXl4QTNFTTBMYkRIMlZTY1Qxc1VTYTBwYlQwYTdLVFh4VkdIMzM3S1hzVzNNR1ZkekdiNk9ZUDhrcTkyZzN2WjBxZGN1UWhiRE1VeGl5ZWpoVkpTU0Jaa2I4YXpZaUNwdUh4NjZrb1BjdUo5U0VTTnJRWUZIWWdmempPOW9lVlNDUnRMMm4tYzd4QXJoem8zVXpRUExXRkRZdmwyQXBkZVBZZy16UGtJWDhXQ1hoTHFOeTF3Nk4wR2lwOVlXYy1EMHhhdzVXM1c3ckc2ZTZpeWVXX1VEMkFlMDlOenNKdWd3N0RyVjVlc04wWjhpMjZianNRZE5NZ2hydGREVTJnOENVQWVKMkEyWTBUVzVoVzlaMkNuMzRoTndVR1VVZEtieHpZT1BmVmROUl8wcFhmQnZtRUJiVXpqLTd5YlczYklWbVhQaVF4QXRCSXBxdXZoV1FMUkpfMXZLcHc4ZTRvb2VlRmVxWkQ0UEZzTXFSbU56SGQ3QUl1d29BZF82T3JXR09UUmFTVUR2TkQwQzNxQXM0MzVRTFdHRzI3bUZaQmNjWkNiTDZ0MlZ0dTVYN1M2VHkxZGN5bWtVN3RpVndVQ21OX29rTGU5SzI3Unc3RWY2dHNWcGVfSzRMY1ROdDBNMzh0OVl0a00zSkx6YjlPcGpXMm9KZV9McnFIXzdoYy1GUlhNYVFiZmdoYnAxZUxrUzhkYUZJOHBCTEFUSW5VT28xN0hIbEtWTDByUHlzaFRaY19ONzMxdFBkQUNMNTlET0J4UDZqU3R2YTdZZWNJWTlnYkRfbXpFZlBtRWFFU3kwTEVmbURpd3Fid3FsWkJJakpfR0o4WjhTZzM4eExGSHozSEtuMlZlWUZWeHlPU0h6dkl1WjNsRVl5ZmVnSkdjT1Y1dXNQNjJOb3A0THNscm9vYWxkZURuWHZrYUs2OVhUNXhkUFUxNllrbHROelFfLUlydEg1Wng2d0xjTFdSeVJEcDZZd2kwWEoyUDY1UzBLaU1DaWJ1LTFGTnd0TnZTbktiNTVDOVVYMDlwZW92d2QwQmRqQjJKamk3NlJXTnVoLVNOVXdqTmpvLVB0ODlBQ2ZTc2dTeGdoM29qYnBTVEhYQU9UQVFpVjhkbl82WFB4bG5oUF82cTZDWGFGUWxjU01ORU1nSk9LTUxFWHluM3lkMGVwZDRDMjdXUVRzMnU0S0o1bVhkX1l3V25lOE1tSEItMWRZenV0LWtMU21pWldqT3pXWkhIeE5GOHNBRzQ0TzUyNzBVcC1FUnlYS0dVTExSVTlXajROQmVnaVpLRXoyUnRpUFR0SEdXeGI5Wmo1Z00wTzR6bzZ5dFNRNERIa3VzbWFDNFoyRW5qVmZkMGMzRU8wY2VUMjg1eDNtd0NwcU1waUhoWlJzT3piSDN6TzA5d09CWTRYUXNwTGNfT3ltQVE0bi1IWWVlblI0MFpKZG5HU2stR29jRDNQeWFwa05JenhRckRVbGZYSTRLeTI2am8yYmhCR3E4RjlPRHlsbjZlcHU1YTJVTC1Fd0hvYXpDbGFBTTNaQlB1dzFYWTNkQzAzRWZFTVBHQnlxTW1xMVQ0b1RrTmZ6NUphcHdqRzlrRkVjYmJIdkxtaEZDMVhodHcwRnp1TWxld3B2YXZEakgwSEl0Ql9HU2NzUTdwVTRrMktFMFlSdFRSZm82d3VGRzVOajBuTG55MFNibkJhd1E0ZmQ5VTV5a3lFNWU2OWRiVVpoLWx4M0g2eEZFenM5cHpqRVFraWVqSWFiWTRlUzVrQkZhVmxMZm02RE9Dc2JjZlhyamdQdDNVSGh3dzNxVGExYmR1VmNMYWtFZFpYbmlCaHU3SXRTRUFVc3pFNk9IYXIxZUFPVXFOdk5VdnBpLVBlbEFJWC1iOWc5Y2QzRENnaU1BaW9RWm5Hcw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 08:16:13 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Uses Christmas Sermon to Attack Trump - National Review",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTXRDMkE2dWgyemRMLVlKWExVVU1CRXFCX1dCWkhyanp5dk82c0xzbzM3Smluamg4Q1ZycGlBcFQ2UkdnN1F6Q3RYTC0wdGpjUFlERXZERVNLdnczdktwVUZBZnNYQUpZRk5lS0wwTlJsYm5YTGRRbEt2cnB0SThjMU1aYkpwUWZmcldUZE9YdUtHM0V0Zk1vY2ZDRmwzdzBoOFgxWEFjRDV6UQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 18:58:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 20
+      },
       "talarico": {
         "positive": 4,
         "negative": 1,
         "total": 42
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 18
       },
       "paxton": {
         "positive": 1,
@@ -2011,8 +2009,8 @@
       },
       "talarico": {
         "positive": 0,
-        "negative": 3,
-        "total": 14
+        "negative": 2,
+        "total": 12
       },
       "paxton": {
         "positive": 0,
