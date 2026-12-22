@@ -1,9 +1,109 @@
 {
-  "analyzedAt": "2026-12-22T15:40:38.690Z",
-  "newsFetchedAt": "2026-12-22T11:14:09.042Z",
+  "analyzedAt": "2026-12-22T21:18:01.713Z",
+  "newsFetchedAt": "2026-12-22T18:09:25.578Z",
   "totalAnalyzed": 100,
-  "newThisRun": 2,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "After Winning Texas Senate Race, Talarico Responds to Musk’s Attacks - International Business Times",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0U2p2d2lBN0hueE5HM2NLbUE0QmhWTFVHQ3NIUXhycFBfdmp6NVk4NWlsUkUyeEcwandvanpqUDF3WVU2Q3ZJM0tSSEg2QmZWMUhzdVZBd0tlbUJrZ1VfRGJLNG9sVGRTRS1VQnZOSQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 13:29:58 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 21,
+      "matchedKeywords": [
+        "talarico",
+        "texas senate",
+        "senate race",
+        "texas senate race"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘I Am So Glad My Pastor Doesn’t Talk Politics’: Texans Clash After Georgia Sen. Raphael Warnock Defends James Talarico’s Claim That Jesus Was an Immigrant - The Nerd Stash",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd3h3TmZRd3B5X24xdXBoQndPUEM2RHFjQzVuanV1VUN1NjVVbnJ5dTdWVU91Ymljbmw5RW1PLWd5RVNOZzRXbnlyY19KSm0zTWNmME9wdEE5TEx5TmVCNjh3eXc5U19lMHFMQlVFRGpCR2Z6a25GTloyOWtNSWY5dWVOMHFUU3ZtQlJSaVNWNTgxenI1dWxXd0V4bDVrdmM3bVRxRlBXbHVXQ05BQ1NkdkJ1U0lTS3N2ZGFjOXh6bUtpS1puenhPd25KNjlzdThtakNEWHk3UmUtNzZGSEJnUE9hLXVNWHh1UG1HalVNOFpuZEdIc2NwNFFBNzBzWXp1VEV0VA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 16:30:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn Coyly Suggests He May Have Voted for Talarico – Discern Report - Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yendod2h1U0Z6eVBLRGNRZXBhVEZaUFFFam5vVURiUkFUaDBncHFoYnRjNTJYTXk2azZj?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 09:08:10 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "cornyn"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘How Was Work?’ Turns Tricky for Talarico and His Girlfriend - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNZ1FtYnlLeHB2d25UQWVVMTlkNm9JZ2pvSEpjbUlSTE90dl9GNFBncFFHai1SQmVNWTY5cENFd0xMWTRIby10a2VtMlNQNXc1REdKaXZNZ3hBSVNMUVhMYkZ4dEV4a2hKNmt2aXpUenQtOGNvcHE3VllDWG1DcnNoZGNuUDFuNGUwY3VETE83R1RfWnJEaWhZaVZienRnbWhlZXRkNlRNMk4xNEVIak9qX2RpT0VDNHZjVW5TWHc1T2U3OUd2WGJwaHlBSWtYZldjTDlSNEp0S1h4S2RKbVRfQU5TUUllWUNWNGRfNVdyOUdPV0VCdHFjV2s3emlrVDNBNzVXLWNXbkY0c0ttQzhsREduSVc4SHRjQVA0TzFYUmV3OVVKVzhLc3RfZTJUQlRPRDJ5MFNUSm1xVjl3SDg5RDZBZ1ltZWl2Zk16UzhUdVF3WWVTQTZHSnllTVl6T1hwb3ZoanlQM3Fhc0lQOWtiS1E1bHA2eTg1MVE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 11:05:05 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Republican moves to bar AI from marrying: What we know - Geo News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2lLamM4a2xrVmVZeGNuVExXd1dJdUhJWDM3cFRMeVk5RTVPeTN1QW9sbFU5SlRMX2lqaHJMZUpwbTRJX2Z6QVRmWDZteTMyVzh6YzJZNjkwQnkzX3RqUkYzcVN3OERvSXdESGMxUlpIdElxdzROYzVrVHBoQ2pMeU9lOVQtMVZlXzlpR09XVmF6LVVTNUpv?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 14:08:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "texas republican"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "The year Texas politics surprised everyone - and why it shouldn't have - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQkJtc3FfdDYzdG9TVVUwRGdCMy1tWEl4WWEybmFzWFpSQkR1QnZoSzRBdjF1d25uYzZabkI1WW9sS0xJWURYLXgwMUdpemFBSXVfRE9iY2t4WGVzRHEzMnd2RGducnlmQ1BOQ3V5cDlDWjQ1NU9mUTViazV4S2dPUTZRZ0htOF96aTR0UjgtXzFobmJJb2JBa09QSHRuUQ?oc=5",
@@ -1875,120 +1975,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Is The Wolf In Sheep’s Clothing Jesus Warned About - The Federalist",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejVzUHhJMXlqZUFaNnNPRGFsam8zX3Z0V1FGX3dGY0ZmVGxwUGdQWk9FcTcxTWZWZXp6bzg2bWJjNm1HQjVRSWh1ZjRMUFc1bUJLVGNKUVRHNGM5Sms3NHkyTHRiUHZXd1pmV1VJQ0RRc2g2b1dfNXUyd2NTcmZCb2FEdXdQek1sVmZWdnhaTHN6dnkyZHhid3RsZGlveUpRWTQtRg?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:59:10 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "“Welcome the stranger”: James Talarico invokes the Bible’s message while criticizing America’s treatment of immigrants - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRTkybU1qb2MzMWlQRDhJTUZRQnFBT1djVktJNEdDdkxZUkhCVGU2N2NiLWhTVWRJaUlnSS1mVGpJWjBsb0ZSMHExVTNKcDFhaE5idXY1RlNCUGFEejJaMlNvSFVtOTRJYmExWHUtaDVHUHZ2SzJvRk1pM1J4UDVfcTV5WGEweUh6SnhDS3ltWmdwVUU3WFVFbl9RcGRZUm95c09LS1NKNGp4VXljSm5SWmpQeXJNRFBLV2ZuLWdUNDVybzFYRlZvVC1mUTlja2R4M0JjaV9YSWtPR0hhSG5EYktWTG1hNkVlM1BMZUFaRmxUUzNpOWNCbjZLSUZaZjh0VnppTHpObTY?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 10:04:30 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "“You’re a sick blasphemer”: Republican Jim Verdi slams James Talarico over saying 'Baby Jesus would be locked in a cell' by ICE in today's America - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPY0lKRFJwb0UtRWJlV0Ria212NnMxTHRyNDVMYmdjS0gxU2E4dWVnVzUyNXNXTXZoVU1tdVdYZGM4c1prc0kwS1V2aVBGUXBfTUtqclRobUQzQjVyc1k0Wm02Vm5fSFBXSkU5cTBtSUtaUUZQNE90VVBxS2xLTDMzRDBfQjJiXy1LQkxZaDRuSWh1WjNDdTh0eGZ5RUlEaGFWUmF0Y2JaMnRqRThqQTRCemluZGwzSHVldjVkdGZYZ0FkbGFheUFMeVlicnhIUkZOa2k0NnF5OUFDTVJOUWpiV0R3NFpkV0YwN3h5T1N4Q1FBcFRmdnJ1YkZYWmFKMmpuYnFzM0ZaajFCUG1WNkEyNnBiY2dfbHcxOFFUZlBoMC1CUjZCQmJxZjgzTQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 07:39:58 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Trump-backed Paxton will beat incumbent Cornyn in Texas GOP Senate runoff, AP projects - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmNCQVBFclB5WnZlaks4UnZiUWVkenNZdTdkYlZKOEZRZFhYcGMxNDEyemhBYUt1bV9QaEFHdzBWcW1XMDZENFdZRkVSamZuWXFDa1dQX3VnTXF6ci1MdHptZVlkb2VRd05QamF3akJDVFJGdktUeWhXOGZ2OEVRNGY5QWtJVU45dHd5QUVodDdIb2Q00gGaAUFVX3lxTFA5Q0ZVS01wSmplbWVESnVkdTJWdDRBZHlDU0ZmRWlXS2dSa2VrZFdkay1PZ21sU2FGT0xwMmszQ0xBWkhXbU1NQ2RfVWNxU1lFb09hcE9PVVY1M0tIcE9ZZ2hoZmwtUEhHaVFhSG5Na09lMW5ubUVOZ0FSYXhFYzZYUUtIczdka05UalVjOGxxaEZyRU1nb1VtM1E?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:13:18 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "paxton",
-        "cornyn",
-        "texas gop"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton is betting the blue wave was a blip - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFpfbXV5czNVYUdDVFBxZEV5dW0yVjJ1TGt0US16RkdGTmFwV29qblZ0b0oxaV9IMW9MLVk4NGh3YW8zX09fTUxnRWhfRVR3Y0Ryb3JHVlRYZFdoMlNMcXZKTmRHaF9PYVRYM2NQTGNhVXVJQUpqbG5aeXF1cWt0U2xTUzBYT1dlY2JaMmVlQmRJaWttd1B6UV9zZFNUX1p2ZHk4T3lsMnJLSXhZUDRtMEtPLUpJVGxjQXMyUw?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 12:16:40 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "talarico": {
+        "positive": 4,
+        "negative": 2,
+        "total": 46
+      },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 20
-      },
-      "talarico": {
-        "positive": 4,
-        "negative": 1,
-        "total": 42
+        "total": 21
       },
       "paxton": {
         "positive": 1,
@@ -2009,13 +2008,8 @@
       },
       "talarico": {
         "positive": 0,
-        "negative": 2,
-        "total": 12
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
+        "negative": 1,
+        "total": 9
       }
     }
   }
