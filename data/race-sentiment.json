@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-23T08:32:16.379Z",
-  "newsFetchedAt": "2026-12-23T03:34:51.407Z",
+  "analyzedAt": "2026-12-23T15:57:10.083Z",
+  "newsFetchedAt": "2026-12-23T11:17:39.917Z",
   "totalAnalyzed": 100,
-  "newThisRun": 2,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Karoline Leavitt Calls James Talarico 'Radical' And 'Not A Christian' After He Said Jesus Would Have Been 'Locked In A Cell' By ICE In Viral Clip: 'Despicable' - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxONFFPUjRVYzQycE9DTTdQZllJczVjVDI0Q0FNZ1ZxVkk2bjk0dkFqVzl6QzQ0T1N5amxQZU5RZEcyVlBBZTl3UkNHWGlsZ21fYkNON1dOT3FuNmY0SDJRM3I0S194NGpXek01QmVvX2ZkMFJkSkExUkc3bER1Q1ZaalpDcXN1LUt6X19oRDVDazBsTkxDMUFEU0lRN1RXUG5faWdZT1RqWFJrM1JGWVlqa3BDa0hDUzloQnRyUWhEQzdxTElXS3gzQm9yMnFyUU1NT3RJelZaemxOendPVnYyel9GNEtrdnZFd0h3bHhScjNtV05wdjVOMEliTGpVSEJ1OWdrMlFjc093Sm8tOUNldDgyZDBURGJZLXF0RHZhYk5EQzNoVW1nT3hwV2J4Nlk?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 02:11:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico flips Texas Senate seat, ending Democrats' statewide drought - The National News Desk",
       "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQeGgxTmU1QnphVC1mU1d0UHJCWTB6QllBdFBEcjJTek0xb21DdXZwOWM3OHgzTVZKb1JpcHpfRjhtRWo0MmRMenZQdnZCd2tWWlFSQ01TTFFodElyT3EwNl8wb2ZZNmxMVE0xUUpjZHVNZU1QRVo0LUs1WmFhZ2FYRVI3VlBheURYcWVTcjZjQndqYU5Za3R2OUROdTkyZ2tnQVhMOUUySzZpUzliaFhscHlJUUpzenl2Y1Rmb2dod2tKbndQWC0teWJNa3NyTG1wei1MUktjd21Kb2cxY3JhYk5UeGpFajZDQVdVM1hHZk02aWEwWEpsY2J1Rkd0dWRyTmR0aWpaUk5kUkdaTFhhYWxrRXc3amhxa0hzSlJJVVQ4VWZDQTE4RW1ER2hLeEdpLVVjU01KM0pYWVhWZnVxMWRPSVlJcjZXN0tHaUJJSEFoSUx3a1BTVDRHQ3RxVmxaUXZZSXpR?oc=5",
@@ -1953,26 +1973,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats Win Statewide Power as Republicans Retain Senate - bsinews.id",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92TGFkWjdDZjFXUzh4WWwtTkxycmhPUVdaTm5sX1lRbGp6dHFRcHpTWEFRendtczNWM1I0MUhrX0U4RFNFTGFlemZUZXRxUTA4clRVX1JoXzBfR2FNZVVTUk50VW16aE5Z?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:56:35 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1980,7 +1980,7 @@
       "talarico": {
         "positive": 4,
         "negative": 2,
-        "total": 50
+        "total": 51
       },
       "general": {
         "positive": 1,
@@ -2000,9 +2000,9 @@
     },
     "2026-W50": {
       "general": {
-        "positive": 2,
+        "positive": 1,
         "negative": 1,
-        "total": 5
+        "total": 4
       },
       "talarico": {
         "positive": 0,
