@@ -1,9 +1,49 @@
 {
-  "analyzedAt": "2026-12-23T01:37:27.472Z",
-  "newsFetchedAt": "2026-12-22T23:28:15.630Z",
+  "analyzedAt": "2026-12-23T08:32:16.379Z",
+  "newsFetchedAt": "2026-12-23T03:34:51.407Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 2,
   "stories": [
+    {
+      "title": "James Talarico flips Texas Senate seat, ending Democrats' statewide drought - The National News Desk",
+      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQeGgxTmU1QnphVC1mU1d0UHJCWTB6QllBdFBEcjJTek0xb21DdXZwOWM3OHgzTVZKb1JpcHpfRjhtRWo0MmRMenZQdnZCd2tWWlFSQ01TTFFodElyT3EwNl8wb2ZZNmxMVE0xUUpjZHVNZU1QRVo0LUs1WmFhZ2FYRVI3VlBheURYcWVTcjZjQndqYU5Za3R2OUROdTkyZ2tnQVhMOUUySzZpUzliaFhscHlJUUpzenl2Y1Rmb2dod2tKbndQWC0teWJNa3NyTG1wei1MUktjd21Kb2cxY3JhYk5UeGpFajZDQVdVM1hHZk02aWEwWEpsY2J1Rkd0dWRyTmR0aWpaUk5kUkdaTFhhYWxrRXc3amhxa0hzSlJJVVQ4VWZDQTE4RW1ER2hLeEdpLVVjU01KM0pYWVhWZnVxMWRPSVlJcjZXN0tHaUJJSEFoSUx3a1BTVDRHQ3RxVmxaUXZZSXpR?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 08:32:26 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 17,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas senate"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn: GOP can’t win without building up ‘traditional conservative’ coalition - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2tjcmxvT0VaS2J2elA3bVZzTVZYQnpnbm0zOGdvU2txeW1mWS1WVEp0R3NWMVNFcEhkYU4zV3VQS3M4NDVSNHBZMS12X0Q5c25IajUxRHlHcjRCME1LMDREejNrWTBnOEZwbEk0cF94SGc5c2F3V1FEc3RwcGpJUnVhYjV1LV95ZUgwN3RR0gGTAUFVX3lxTFBpTW9pRXVhN1ItcWxNeVlEQzJSTDRrUS1vZGVybVU3SHhzMTZ3ZDdMcUJiV1Q2QnNyU08xemd2NU4zVkFlRXROQzlnQW9SMWpQVUlVQ0ZoSlVaSFVCTF83Q1diakVSN1A2Mm1vNjVqRk1nVlhTMmJPem5EUmlOeUZDanJCSk5XSmhvMEhxYWt4UU5yZw?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ken Paxton's ex-wife wants to ban AI bot marriages after a gay-run company's AI agents went \"rogue\" - LGBTQ Nation",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTBnTXZBQ1JKUWd0OTFodnVGMjZ6ajVTbnltRlh0cVlVSW9KeHdoajV6WUdaV1VhVkh2bXl1N1RBdjhpbHdyVXpTckhRUUNRdEtROUd4MU1IckNkS0JsN2VPT18tdDE3cXlOeGI5T1hHc25vZmJwbVc3Xzh4aUhqWU1KTXpNdUd4a1BPOHhoMWFxa3NRTDB1d0I0NFJaUllNWGhFTjZCQnZBMTBLdFUzVm1PVEZVOTROM0JpWk44QVBwNE1KSS1mcmJQMlQ?oc=5",
@@ -1933,64 +1973,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "\"The holy family was a brown family\": The View's Sunny Hostin defends James Talarico, calls his comments 'the biblical truth' - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNURDSHpOaXRYQlEtNU1BZlo0V0lSaVpUekNTZEhnMG9FRjdaTVpUeFlPRTY5Ny1GZklrZ0JPa3pqX2dXMFpaY2dwRnVjTWY1Z1RGNGQ2R2Vrd3pwQXEtUy1kOVFpMFJVMnA0dFlmeE5KUWlDX0g3dVNvS1RMQ2ZtY19ZUjlheTlVZ3ZRZklCOTZLT1pxM0JDZno0RHVnQjhDd3ZiUmNKdjc4OExQOXlBOWNWRzU2SGNRSXBRZHZUeFlBQTctdGpUM3EtejY2Z2RwUWtGOFltclJ5VHJIWS1PbzZmU0lEcW5ENUZJLXYyTUlCcDdLM1VERFFtaWJFd2RjcWNCSDJLTnZ3cmt2bmc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 07:53:30 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen.-Elect James Talarico Says Jesus Would Be Arrested By ICE Today, Conservatives Blast Him For Calling Th... - uPolitics",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVGRYTkM3RXZrVW5iSnpzRFZzd0JCWmFucmFfTzR3dnMtWVktLTdreVBJLUdHS1BPZjhPWV9sT3UyRG5jOFh5ZWxhejZ6d01QS2ExUDQ2NjRfQ18wT3UzeDVfSDN4NFpTd3FNX2g1Nm9iSVRqbEp3MjFDVmpzTXdMalN4Z1J3RUFTVU5Ic00wX2owanVzcDQxOEhBNTVhbmVqU1Y0UFA5c1lyMUxEWUdyblpvODU5OGV2TXY4b0c3cmR5T283Qm52TDFqdmNCS3ptdGZuZjhBYlV3dC11YjBCLUtKM28wakttYWNXWFBJSlBOR3PSAfgBQVVfeXFMTXN5eVUxaFBUc28xZm8xTU1xSlM3NDRtcV9Ndk9qZTRpWWF0ZHdHelkwSnB5LXhDY29VcnR0MVhWQXU5cldhdTQyUG9FX2tpNUgtNVhKajRwV3p1SWZDaklMTUt2QWV1UkF1dl9kS09SMVRZMzgyY1dhLVpDZEY1a0xCTU1EeUdYdzU4dXFHWWRQYzJ4b01ZS0VBSkw3Y01sMzd2aFI3RElYVFQwSDBhdDdiUjVOUXNCUnpHbUhoVmw2Z1FWaTA0NlpaaXJwaURQckJTcTRfZ21fN3JJSy14UDliWEQ1RjQ0TjR4bXJnZDE5RGdNRkdjaDM?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
+      "talarico": {
+        "positive": 4,
+        "negative": 2,
+        "total": 50
+      },
+      "general": {
+        "positive": 1,
+        "negative": 0,
+        "total": 24
+      },
       "paxton": {
         "positive": 1,
         "negative": 8,
         "total": 16
-      },
-      "talarico": {
-        "positive": 4,
-        "negative": 2,
-        "total": 49
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 23
       },
       "both": {
         "positive": 2,
@@ -2007,7 +2007,7 @@
       "talarico": {
         "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 1
       }
     }
   }
