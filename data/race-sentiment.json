@@ -1,9 +1,86 @@
 {
-  "analyzedAt": "2026-12-23T15:57:10.083Z",
-  "newsFetchedAt": "2026-12-23T11:17:39.917Z",
+  "analyzedAt": "2026-12-23T21:09:28.735Z",
+  "newsFetchedAt": "2026-12-23T18:06:05.198Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "Ken Paxton’s top deputy hired by law firm that won state contracts - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2NXcE00WG5UeHJCTk80aDVSbjZzVlJ4a21qdHAyS0R1eDFBN1ctVFNMSjNNN3U2dGFDaTJmQUR1TFgzczVhM2lhM3U2MTltRGMtSHd3bkR3YlYxcU9tWTVEMi1td2N4TmdialNUZnVRUjg3YmpoMVpjRTl2c29DQzBzS0xiU1Y1TEVIRHdMZWx2eGZ1WFJfWVFpZHJuZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:53:30 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVm56emMzUDlCWUNidFZ1NVYyYUN5NjFfNkpjS2I3dUFQbmMxWGpGMUV0NURwZGE3LWN1LVU5QXM3M2RLNEtRRXZTdmFkamdydzhlMUdrOUZCbk5tbHMyZnM2SjRqd1kybEkyRHkyZ19feTVXcU1TWEd5WG9GdkljMXFSSEJMREU?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:34:27 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUnFwMlpOZXQ2aTZoTkRjdkp3OUVySDFhbmpiVzdTMzA0Tk1PdVNMamtaNVZhRTVDRndhUE1wY2hPellnelJIWmV2bDR2QmR1MXdMTkxGMGZDUk5INVlOd2MzSmVMMTljTnFkYkFHeHB2eEsydy1qOE1JYndHUmRQcDAtbEF0YlRwZVNraU9vczZaeVhDMWJsSjZxalJMclV1Q1UwTmJXVnFkeDh1eTBkRnJMSE0ta1pBeUR4WTI0Z3VOU21hSWJpTTFtTEozdEwzOEhMVVhmbkxPelNHVmsxMDBOQ0tfaHduR3ZnXzhn?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:24:33 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Cornyn’s defeat leaves Republicans with a more vulnerable Senate nominee: ANALYSIS - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUldSMmNZSWJtTlNGVkdTUks0RWJvcm5OX3ZNZjFfNnpnaUVNXzlHLWN1aW1yUDV4YlZuVG9KeTFTT3ZnVGh2SHFOc2dYblFYdWUydVJ3Wlh0NERzM21MZkRiaGtKRkpNbHdTRU9ObjBPb1VJYVhpajhZRS0zckIteFBRYWZPdGlLUVVCUnNqX2FCOXVTSVR4MDlmbXd5SGNlZzNwM0NYNTlKcmpWdzRDZjdMdUk3UDDSAbwBQVVfeXFMT2FsUFk2amdIQm1XOTlkdy1xSXVTTFYzeTB5UERFXzJuWXNMZkxXejk5UWFPYTFYSTRURWxaOGFjRV9zaG1mb0c4OEhsbTNQMzVEUlJCVFpmc01LcUpmY3FwcXRVblNRVEc4M2xta016RUNKandqbDRQQ0p6aGtEdFNlb3JqVVNuUkpkemxqaWtTODRDTzFtSUxuZWMtakpldDFFYnZtX19MbktVSGRtT2pTdlNSd2FOOWdweFY?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 11:50:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Karoline Leavitt Calls James Talarico 'Radical' And 'Not A Christian' After He Said Jesus Would Have Been 'Locked In A Cell' By ICE In Viral Clip: 'Despicable' - NewsBreak: Local News &amp; Alerts",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxONFFPUjRVYzQycE9DTTdQZllJczVjVDI0Q0FNZ1ZxVkk2bjk0dkFqVzl6QzQ0T1N5amxQZU5RZEcyVlBBZTl3UkNHWGlsZ21fYkNON1dOT3FuNmY0SDJRM3I0S194NGpXek01QmVvX2ZkMFJkSkExUkc3bER1Q1ZaalpDcXN1LUt6X19oRDVDazBsTkxDMUFEU0lRN1RXUG5faWdZT1RqWFJrM1JGWVlqa3BDa0hDUzloQnRyUWhEQzdxTElXS3gzQm9yMnFyUU1NT3RJelZaemxOendPVnYyel9GNEtrdnZFd0h3bHhScjNtV05wdjVOMEliTGpVSEJ1OWdrMlFjc093Sm8tOUNldDgyZDBURGJZLXF0RHZhYk5EQzNoVW1nT3hwV2J4Nlk?oc=5",
@@ -1893,104 +1970,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico meets Pope Leo XIV, invites him to Texas - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlNUWGFoOVRfQ19VTVlqOGNJQ2xQVkVYMEh5cnJ1RGFVcDRLNF9CUE00dzBCWGpGNjBoemxMUUNnbG9oSWxwaGd2Z1JycVhyLU8ya3NERmd2TDJadldMcV9KajFWZDA0bjc2c2poaUtQSWFCQkg5TVBxVkdGb2kzdkdfdm1SbjJXaTNZeUlKOUlqUl9vZzFjcWNpeXNMYUh5VXN4dUF4YlFIUjFrUzY5TlEtcDkxdklvUmVyR0JFY0lwMzZrSHB5LXFqWQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 14:13:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico meets with Pope after Holy Family ICE message - Chron",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GUnRlcmxfLTljYlZjb1UzeGZ6Ny1ReXl2TE55T1o4OVhFX0xFaG1lUGNESFJabENDaV9jSkFSVXpCTEVZVWl5b3JsWXlIWUJtaXItZThTbkIwMnNIVTZfcHM4U2RKZnc4UmNDWE9NYnFJejctM043R1ctR2hWUQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:39:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico’s retelling of the Christmas story draws heresy claims - WORLD News Group",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uTFR6dWtWSXJlRjVWNl9qMFZWRzlPc3VjNTRpNGZXczU5ZHBkR29RejVmOTVfNU4wTDBWY2RDV2ptMElndUotOFMzSlR3WmtGblJTTVRiczlKQQ?oc=5",
-      "pubDate": "Tue, 15 Dec 2026 17:57:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 10:01:06 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "paxton",
-        "cornyn"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "talarico": {
-        "positive": 4,
-        "negative": 2,
-        "total": 51
-      },
-      "general": {
-        "positive": 1,
-        "negative": 0,
-        "total": 24
-      },
       "paxton": {
         "positive": 1,
         "negative": 8,
         "total": 16
+      },
+      "general": {
+        "positive": 1,
+        "negative": 0,
+        "total": 27
+      },
+      "talarico": {
+        "positive": 4,
+        "negative": 2,
+        "total": 49
       },
       "both": {
         "positive": 2,
@@ -2003,11 +2000,6 @@
         "positive": 1,
         "negative": 1,
         "total": 4
-      },
-      "talarico": {
-        "positive": 0,
-        "negative": 0,
-        "total": 1
       }
     }
   }
