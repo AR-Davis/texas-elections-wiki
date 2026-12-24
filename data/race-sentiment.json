@@ -1,9 +1,67 @@
 {
-  "analyzedAt": "2026-12-24T08:31:25.596Z",
-  "newsFetchedAt": "2026-12-24T03:37:22.793Z",
+  "analyzedAt": "2026-12-24T15:52:22.742Z",
+  "newsFetchedAt": "2026-12-24T11:17:03.553Z",
   "totalAnalyzed": 100,
   "newThisRun": 3,
   "stories": [
+    {
+      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:56:21 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "paxton",
+        "cornyn"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGxrMFd0RXItMGxTSFlEd3BnY3FDb1ZPQTZISWlaSXFhME5rT1Z0N1RqQTFxb09oSDRkRVhwQWNKYmotdU1IdGdJYjBfOVptLThsM1lFcjJDZGZJY3F5MTVLZXV1ckZWbEtTZTN1eW9NWGMzSTFDNnpTWVN3OEp6Y3lpSzl3a00?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:34:27 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "These key Senate races will determine which party controls the body next year - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnowYnd1VExrSHZZNUxYVW12bkRvMlQwRWdGZVpIT0xjVnR2OFJEc0g2VmJsUFBOcGJoOU80NmJXSzU4U1kxX0l5aEozQXZfVlJLNVVMSUZSSTN6QTF5TXl5UDZ6TDJGcW9RT0lNUUU0eXI5TUFyNEkyblJZaXJqT0NpSV91NU9tSzF5bjdFYk1ZU3JJR0UzZ0pXQU5XTVpY0gGmAUFVX3lxTE8xdzcwZ1luTmFTSDFabEoxYkFxbG40UDBZbjVoaUdtZk1ubHJZVnFpYTJkblRCVGlLQndrTndiMjlRSmxZbGhSc3ZFV2VrOEZZN1NMRmloNnJTOUNXS0xJNEF3eWVmczZLTHFUWmZCbWgtR3UxbEQ1anZxNk00bk5uOE81MEJjbFZfYUEza1BWSWVnbG9OYUdZZjlwOVp4RFVmcUpNWUE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 00:11:59 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 3,
+      "matchedKeywords": [
+        "senate race"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits",
       "link": "https://feeds.texastribune.org/link/16799/17576231/texas-attorney-general-ken-paxton-settlements-roblox-gm",
@@ -1910,82 +1968,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Looking Back and Forward After a Watershed Year In Texas Politics - The Texas Politics Project",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWNDdkJxb0RGWE45aDhZcENTdU9mdmp5WWZ4YVk2Q1JISTRheGthWXEtRUwzSGF0cjBfellMQ2x4cDZpR0ZuUEh4ZW8wdE5jRmN5YzFCRXo1eUZLa3czZ2VDajRxN0RJb1piS1hFNkRSRVk3a2lWN3U0TldWcFcxYlJBaGZsbVVjMWx3S1Z4eV90dXBvcVBHcnN3bU5HMDJidjZpZUtn?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 23:47:19 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWpkR2VYX1hNQW5BN2ZlRFhkYnlPOFRHcEJOTjhqU3dwdmthLWMwakFmM2RGeHRqXzJLWW5QcWNyc2l6bnJJRVZycUY3UXpUMVZySkNLN0xmTWNJWXNlT2d0eXJLRGd0YjN6cERtSDk0dUU0SzMwLUFqOF9ZalBCejNhYWx5OUxtaXJOUGg1cXU3OEJHR1I2cG9fZm1nNTZjMURnbnVfVkgtanhoUlBtWTNhNHRPMnlGbkFPTmhKSmhvdw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 23:40:36 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen.-elect James Talarico visits Pope Leo at in the Vatican - Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHU2clUxelo5MXVNR2lEY3lyMjRzZEJVSjJZN0o2NnhXZ3pBVWcwendWVi1KSlJlajZyV2xsTlkyNWR3OGNoVXlyU3VqaWNndVFCQzFtLVNmRzEyM3lISURFRlIxbl9qSENyX1g5ZHpiVEdXS3pKbml5Tml4Qlh3RzJ5TVNsZXV3bDlIR1VMT0V3MV82?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:09:33 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "general": {
-        "positive": 1,
-        "negative": 1,
-        "total": 31
-      },
       "paxton": {
         "positive": 1,
         "negative": 9,
-        "total": 17
+        "total": 18
+      },
+      "general": {
+        "positive": 1,
+        "negative": 1,
+        "total": 32
       },
       "talarico": {
         "positive": 4,
-        "negative": 2,
-        "total": 46
+        "negative": 1,
+        "total": 44
       },
       "both": {
         "positive": 2,
