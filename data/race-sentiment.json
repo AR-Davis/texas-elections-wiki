@@ -1,9 +1,66 @@
 {
-  "analyzedAt": "2026-12-23T21:09:28.735Z",
-  "newsFetchedAt": "2026-12-23T18:06:05.198Z",
+  "analyzedAt": "2026-12-24T01:44:12.617Z",
+  "newsFetchedAt": "2026-12-23T23:24:58.149Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 3,
   "stories": [
+    {
+      "title": "Texas' Angela Paxton seeks to bar AI from marriage, leadership - Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLW1XMFhFckdwV2Rmc3U2ZW1hNXhYNGZ5ZWw2ZVVxbnE0VkxKVDVTU1Y4QUQ0VV85Vk1HRGk3ZnJ0VzF5alpLdnJzSmRRaXF6NWs4UlNyclJTR2RJcWhwSkxYa0ZVdlJPNUJXeXlKUHBRVTU5ZzY5dU80b1ZCa2NhS29zOGI4QVVmeVBtQjNtX2tiZXFVbmMyejBwejBpTFE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 20:08:05 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQM2NWOHlteEhzVlNPMVdtZWVYX3g4SG5rMnFUd040Vi1mRHBVN0tYY0k4UEUtLTdLZ2k3VGFTMEtYZnZIQ2h1Sk1jWkFHeF8tX2ZseXg5NFNiR1FOdnFfbU5naWg2aldpZ3BOd1FaOGpTZ25adFpMcUFvX2JqbEI5YklYSlFjOFhNcHlKT21DUFJPNHZPYkpYYTJPU2lFaW9Hc1hlcjExZFhFZV85LUYxOUJqTzhKWF9BbXluYmltLVJjTjQwN2Z0bHIyNFNYWTJLLTFqdzNMV05zaUF5TGZwT2VjSnQ3YzUxcmxEdEFsUHJBazlOZl9HZW1jRFY1b2d4NnhubjFLUGxNZzRsbE5tTFFNYmFyVnJIM2UxTEJIYzd3c3o1VjZKOE1R?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:19:15 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Feds release Austin man shot by ICE officer to Travis County prosecutors",
+      "link": "https://feeds.texastribune.org/link/16799/17576149/wilber-garces-perez-austin-ice-shooting-release",
+      "pubDate": "Wed, 23 Dec 2026 19:43:32 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "travis county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Ken Paxton’s top deputy hired by law firm that won state contracts - Houston Chronicle",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa2NXcE00WG5UeHJCTk80aDVSbjZzVlJ4a21qdHAyS0R1eDFBN1ctVFNMSjNNN3U2dGFDaTJmQUR1TFgzczVhM2lhM3U2MTltRGMtSHd3bkR3YlYxcU9tWTVEMi1td2N4TmdialNUZnVRUjg3YmpoMVpjRTl2c29DQzBzS0xiU1Y1TEVIRHdMZWx2eGZ1WFJfWVFpZHJuZw?oc=5",
@@ -1911,65 +1968,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "After midterm rout, Texas GOP leaders tell party to drop the “RINO” attacks it spent years waging",
-      "link": "https://feeds.texastribune.org/link/16799/17571078/texas-gop-rino-republican-party-infighting-midterms-2028",
-      "pubDate": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas republican",
-        "texas gop"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senator-elect Talarico Has a Projected Ideology Score of -37.8 - Legis1",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GNndFT0JERUdyOGx1LVdONDhzWWNYNzdCU2I0UjJqS2xpMVZmRGRaeVNLSDVReGl5VDNJX3BhUHFZTEx2bm51R3Vha2xYQ0lTeWEtYkNnTWNIRnRKRjh1Q2ZQUDM0cERoeklKNEF3ZVlDNF9KVnhJ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 17:30:02 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton says counties can’t halt data centers in departing opinion - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWt3TFRYeW1DejhpYjZzN2NfLW9Yd1dRa2NtQl9KRTU2TktyT1I5dVNyOWVkR1loN0llYVc4dWtuOVZZOVlOUEhJaFBJQlBaRzk3ME9HZWNLSk9kU3c3cUNQZ2tkMWJ6ZGR6SGxUQXZnRVVzUHBsQWJQenFGSEhjWWJpdUE4RmtKa21TUURiTWZ1dw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 16:31:23 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1982,12 +1980,12 @@
       "general": {
         "positive": 1,
         "negative": 0,
-        "total": 27
+        "total": 29
       },
       "talarico": {
         "positive": 4,
         "negative": 2,
-        "total": 49
+        "total": 48
       },
       "both": {
         "positive": 2,
@@ -1998,8 +1996,8 @@
     "2026-W50": {
       "general": {
         "positive": 1,
-        "negative": 1,
-        "total": 4
+        "negative": 0,
+        "total": 3
       }
     }
   }
