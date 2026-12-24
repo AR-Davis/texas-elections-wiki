@@ -1,9 +1,168 @@
 {
-  "analyzedAt": "2026-12-24T15:52:22.742Z",
-  "newsFetchedAt": "2026-12-24T11:17:03.553Z",
+  "analyzedAt": "2026-12-24T21:10:30.354Z",
+  "newsFetchedAt": "2026-12-24T17:53:19.866Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 8,
   "stories": [
+    {
+      "title": "Texas AG Ken Paxton drops lawsuit over Harris County’s $1.3M immigration defense fund - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOODFSc0ItNjRrbGRMNG84V01FRmM3UUlTUW5QRFdBSDR1NUhGcDZyOGdQMU5ON0JtdHlCS05PU0FyeHY1RzVaVWp3YmI3OTk3dlJHZWJoNHJvWHNkb09TeG1XaFNCUFhmN3lybllzV3E5TTR6aUQ4M1Z0V1dVajdJTnRtZmhuQQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:55:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "harris county"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton Drops Lawsuit Blocking $1.3M in Legal Aid for Immigrants After Losing Senate Race - International Business Times UK",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVpDU194VjdGWVNxb25zRzVkbENldEZRbm9HcUU3U2FCa19BTnhlZGR4V2FCYjFCU2VaLWF5ckM1LUlSbkdoUG9ZNVhPZFcxd1g3UVZodmpQeUdONWFndFd0NEkwNEFRemZmMkJJOFdZYkNhTHh3dXpvVUJuZTI2ZjJaRzNHSmM?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 16:37:14 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "senate race"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End. - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVd2ZFhZTjZQb0xkZTdxV3NsTWs1ajJzV3BoU3BPekduRHNxTDNDQXpFOE9WSnB3YVlGYk50WlhYSzViMnhFQkkzZy1DN0RwNXFzY2RaWVJpN2FfaXl2UVRzNVFiSldaQnF0dUVGTnBwcHFnZTktSGNKM2VOTjRHdEdQbF9MTjIzYUhDZ3VjNWdpNjVUOWZsbDFMT3ZDRU00MjBFemJJc3d5YkpiOGZfbFY5QUpZNW8?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 16:05:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton celebrates 64th birthday with an engraved 'Big Boy' rifle as exit nears - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGtxZF9QcGo4ZUMyRmdDQ3hyQmR4aWtYX19BLWdFZlJZREpPcDNoRnFWR18yTFpUMzR3UTdfN1NOWXRoc3F0RG9wWFBEMm9BZ0liZDVlc0dsQ21KNExOMkxqdUtTeFBRRkhQMGxQTHVQVjBJSHJsQmNJRWs3Z09ya1lWb21XWi1nNVJwWkRlWl9MNGJiX0FMank0VQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 17:36:07 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen. John Cornyn to donate decades of official records to Trinity University - AOL.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKM0tqUUktWG1SbWZ4SUdneHdmM3NWeGZGZzR1SnV2dy1jOW9DUGNFbkM5ZnRHbEwzLVUwVkRpVkdIV0g3NkFCT2xHRlFkRS0zSTZ3Mm84U1M4R2JucXRFSEJRM182cTYzRjV5UkpqcTBXbHh3S01qVmF5TzNSeU0?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 00:26:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas AG Paxton receives engraved Henry Big Boy rifle for 64th birthday - Chron",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmdOeHdUbnE4Q2ZOUE02cnExeHV3THlVcnl2SDhtVFZjWG9hODFTZ3A3aUQ4UnpPVE5zRnBpU0hkVEt4bHNYZmtNQUJTcTN5Zk9EOUNOQk4yc3pqaklaOTJiOTdHLWpTNkttV2h2VEx5QjJidW9mZDBUTDNMcjhSek01bkJ0UQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 16:45:04 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas state Sen. Angela Paxton seeks to bar AI from marriage, leadership - Marshall News Messenger",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFhlRFhBeGJsVmhyY09mMEdzZzBRVU5Ka3dnSjRic19hc1EtSDB1VUthUU5aMWtrMjlRS3h2ZXpVVHozbE9RNHZrZFRnY05xR2JJMnRhYUhvOVNWQ1k1cnAzOTJtellPMWMyT214SUVlTGt4MGxZMVlPU3oxdWpGbG13RnNubVBjblhkWlNfM0hUN3F3MXRqbHg0SExBQlhrcUY3NTloZmZzalRKdDl0d1lUendaeHM?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 11:40:11 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Angela Paxton wants to stop AI from getting married, owning homes or suing Texans - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOS1hXzJsMkhFT2IydW9yck83QXNXN3dLREpiRy1MR01PbWViRWFMcG5DR1FHUzB0aWxxdmlVX0didXRJSXpyN1NXWTZobDVXQnFsUzB1X05oTkN0SHFnRkZwOW9zODNCc2xvN3ptRWJsdHBDazN2M3F6YzVVa3VlVHRQamVGWU9vbHkyalRMd28?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 18:09:22 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
@@ -1813,191 +1972,36 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico Meets With Pope Leo at the Vatican and Praises His Leadership on Migrants - Word&amp;Way",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVEweU9JVjV3YnRBUXk5cTNLUDJjTjQ4QW4xUm5iT19FVHBWeW1qVHpkbnlhaDlXOF9aZHduQXFIX09UZHM0eHBRNVVtYVpGdnlVU1lxeXFFd3RGYjl5YS1nX1g5RW1BRk1FTldaa0FESjh2bHNUbTFPSjd2V0NtU2ltbjBrU2c4TUNPNVc2djNjY0l2WVlSd0FvOXRtZFM1SlFXaXNTUkVxeXBZOFAxU1BTU3lMTTBR?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 21:16:28 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC11 News",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVEtXR1ZWTFNocV9XREJZNldXMDVfMTVjT3NZZjNsNkUyNTdkM25hWDBkNXlnb1Nzb08tY3hCWkViYV8yNVZUVUEtTW1iUUtJNkJrSzdabGVhX3pVdk0yTXE2LTVjektYZXhJNGJHVkpLRVB4ZDNKMVNGRDZyQ2VrX3NvVENialhvWHViVXhDZ2lDSFBZLWJxNTVUc2tHMTFXRlp4LXplRlFoTHpHU1o0bzRzMW42aWsxZHp6all30gHDAUFVX3lxTE9GMnZPWlczekM2d0JIdTJYSUdGMnBZV2E1b0o1VmpHRzZma1JwcW1LVWtXZnd0b2MybW4zTXZ1aEdSVjJVUnlEWGM3M1Z3Q1BkQ1BnZG9jV1dTYWxQYkdyUW11bUdBNUYxbGNKdlZqbWRRSFNnMW52cUlKMnJpMmdRNnJEVGRVcklzVzh1WUJuYmJGS2hwcDVzZldsR3dqLTFTUV9UcFVGeTNEUlB6SlIyMG9ZMXZvQXAwR3BBSzE0WUVZOA?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 22:11:07 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-elect James Talarico meets with Pope Leo days after saying ICE would detain Holy Family - EWTN News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3VRNTlzak5ENnYtbFFvbkctMVRBcVpsT0kwNGh5LVpEOTBDZjBxMDAwVjhOTnEtWHBJdEpnY1BuemdZaFY0NXI5cTA1N1l6TGIzU2g4YXVpbXg2bzNyVHd6dXBfQWVtbmlScFZvWXJDejFzWUFNa3lsUU43U0ZpVjRTQjc3UWw5RVJJRnRvNGI4Y0JLa290bktLWDZIUkU2ZUR1TjFhdDBkU1Q2UnJUOVpiYWE0RDhtb3NzR1B5bnQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 21:49:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico meets Pope Leo XIV at the Vatican - Wonderwall",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYm1zY0JxVUdDVW92Uk5MN1dubmtmRlVWY0lTdDlVNnZPQjlyU3RPaHBpZjF1ODRCam9CdUV6dHN6d2tUYVVtMV9EQk1WTnJpbWpDcHA4RmZKQXFTdmxOMi1Pbmt4NDRLMU12YndwdjRvVW5GZ3dkNEF2bVRsczBNOTNoaTlqRVBtclFWSGZLOVJJaThsdVRwUGdpdVBPc1pKMm9QbmJndFljcFk5OURuVkJCNlFvbm9mYUNwWjM4QkhiYXotSE5ZbGt3NlVSN21uelE2UzJ0U043VUhWYVExdVI3SjFoTVRFWUxrT1Rzb09zdFp5T05uNVNFMndsLWh4Wjk5aEszQkdIY0NUcFE?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 19:16:01 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico meets Pope Leo during Vatican City visit - FOX 7 Austin",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yT1pQbnRYOVpneDRldExFcG5KMjBTUlVtZzRLS3poVUg5V2VSc3FFZG1SZWljWVA0dlRiVGdCLVc4eHlaWGV2cXpyTlZrR3R3N0hpUEF4cWFxTFJWWW5ic0dEX1RoNHk4MXpsQnpDWTVzYnAzb0VFVkZNdFZCSlHSAYQBQVVfeXFMUHlQWU8wOHpoVFJTOEhzdWZpSWNOQ0hGY2RoZmRBMjdib0dSOG5DYzVFTW9oRE9GQzZJcDEzR2o3a085dXBjY0NfWjM0dndPYVVJRlNLaWNMMlBLT0xTLUZBR1dzM2ZzTnpoV2phd3JXaGpWeDhEV2dIVE5Sck41V0tibnNl?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 17:05:46 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Timeline: Greg Abbott’s 31 years in Texas politics and governor’s office - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rRnhkdWlOTGZyeU9kR1o3QU1VNXExRkY4VjF1cFlxdXAxLXVvREJnOHBudWx2QTdpUi03SElLY2tBZ1d5V21Wd3pySmJXal9ZbFZFZFNxUFpFNmRLLXduczVJeDRKY3dfQ2pxRVpJV3NMOU45YUp6eQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 12:12:27 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Democratic Party's Midterm Landslide Reshapes Texas Politics; Dallas Fed Energy Survey: Oil and Gas Industry Confidence Plummets - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQWFhUWZTOUcwVFFMbU5wYmdWcWxaSUtqNmZfdVVTS0lUOFBISF9NLVkzSU84ZW42QU1KN0ZIZC1FMHlCWG9nbE1vV3c0MF9kcmJEUnJnRjhCXzNpUUZ1VndNX3IybmNENlB6Q3BRSmpycWozVmc?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 23:55:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "El Paso Times podcast: Rep. Joe Moody on marijuana, guns and Texas politics - El Paso Times",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT3pmQl9vaHlmTkdvM1hCNTlxMDJzZDJ4SUhfYmp1Q3BmY3h5SDNORVlUeF9oZmxYdDk3cmZUZUtpUXkxY0l0MEptT2c2VTgwQTl1M2dPTmJQUFNKRnM3b3VzeENmRU51eVlGSE9oUkRvMG1KUnJwWE9neDNveUZSR09VYzFLQjJnSnFYNGVMUUZjZGdxdmNqVmJ2Y3hFRDhaWlVQN3JORTd2eVRsQTk1cmUtaVJWRktFN21SQW5qdkRwenFqNlF3Y1NQanJSUVNU?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 16:34:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
-    "2026-W51": {
+    "2026-W52": {
       "paxton": {
         "positive": 1,
-        "negative": 9,
-        "total": 18
-      },
+        "negative": 2,
+        "total": 6
+      }
+    },
+    "2026-W51": {
       "general": {
         "positive": 1,
         "negative": 1,
         "total": 32
       },
+      "paxton": {
+        "positive": 1,
+        "negative": 9,
+        "total": 19
+      },
       "talarico": {
         "positive": 4,
         "negative": 1,
-        "total": 44
+        "total": 39
       },
       "both": {
         "positive": 2,
         "negative": 1,
         "total": 4
-      }
-    },
-    "2026-W50": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     }
   }
