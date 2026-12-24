@@ -1,9 +1,69 @@
 {
-  "analyzedAt": "2026-12-24T01:44:12.617Z",
-  "newsFetchedAt": "2026-12-23T23:24:58.149Z",
+  "analyzedAt": "2026-12-24T08:31:25.596Z",
+  "newsFetchedAt": "2026-12-24T03:37:22.793Z",
   "totalAnalyzed": 100,
   "newThisRun": 3,
   "stories": [
+    {
+      "title": "Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits",
+      "link": "https://feeds.texastribune.org/link/16799/17576231/texas-attorney-general-ken-paxton-settlements-roblox-gm",
+      "pubDate": "Wed, 23 Dec 2026 23:37:44 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 14,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 01:23:53 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd05ZTFFyaU9lS2c2RGczLTBHYjZ3S1VTMDB3a0Nyaml6STdGU3NvRzU4cHVqWDd5b243ZWtEUEp1S2VMNkdNM1JISThHRWZpT0J4UHJ2VnhQT0xha1ZNZHl6dzdENG9HSmdSVFRQdjR0YXNRaVJuQWFfLTA1QWpsZEIzMjlNWGM?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 13:34:27 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas' Angela Paxton seeks to bar AI from marriage, leadership - Dallas News",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLW1XMFhFckdwV2Rmc3U2ZW1hNXhYNGZ5ZWw2ZVVxbnE0VkxKVDVTU1Y4QUQ0VV85Vk1HRGk3ZnJ0VzF5alpLdnJzSmRRaXF6NWs4UlNyclJTR2RJcWhwSkxYa0ZVdlJPNUJXeXlKUHBRVTU5ZzY5dU80b1ZCa2NhS29zOGI4QVVmeVBtQjNtX2tiZXFVbmMyejBwejBpTFE?oc=5",
@@ -1908,84 +1968,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico meets Pope Leo XIV, invites him to Texas - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYWFLemRlTGZwWEtEV2JNTVhZV0Q3bHUwQ09tbVMtRjd4ZnIxc0pEUkNDSTRpOGxrZ1FHVmFtOTJyVFJqV0YyYTN6MThrRENucDJfWWg2ZUp4TUQ5a2EySmRRcUp4T2FpY0FFa0hCanlFb0s5Sms2cC02OTI2STd1bU5vTXAyMFBUM1lB?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 14:13:02 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico meets with Pope Leo after GOP lashing over scripture interpretation - Washington Examiner",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEt4MVRTNmp5U0N2ZFFaUTVJeU9mQS1NaUJ2bEhGVEd2YjZfTk9TeFBEQnl4Rzd2aXdHVHBiUENfR0g1VGJjYV9VbDVOc3lyU0QwNjFfZkJGRFo0WHo2Ym9fVU1NU1lvYTM0UTJENEIxYmlfRElWQjNSV3ZHdDVqNzd2elZxTTZXYlZfNzVn?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 15:44:02 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrats Win Statewide Power but Face Republican Senate - BeritaJejaring.co.id",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RSkFKM2ZfS3k3SjB3TWZqekhGR19MS08xRU9JRW1iOU5VTEpJWUpxdVVTc1Y2ZlJtMlMtVy1LQmtMXzlzNkp6RFZ5UmV2eDVwR2RDSTdrMW1xSTZkdWRpcWh6U1dCWC1leXNnc1Y4a2FNV3M?oc=5",
-      "pubDate": "Wed, 16 Dec 2026 11:52:36 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas democrat",
-        "texas democrats"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W50",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W51": {
-      "paxton": {
-        "positive": 1,
-        "negative": 8,
-        "total": 16
-      },
       "general": {
         "positive": 1,
-        "negative": 0,
-        "total": 29
+        "negative": 1,
+        "total": 31
+      },
+      "paxton": {
+        "positive": 1,
+        "negative": 9,
+        "total": 17
       },
       "talarico": {
         "positive": 4,
         "negative": 2,
-        "total": 48
+        "total": 46
       },
       "both": {
         "positive": 2,
@@ -1995,9 +1995,9 @@
     },
     "2026-W50": {
       "general": {
-        "positive": 1,
+        "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 2
       }
     }
   }
