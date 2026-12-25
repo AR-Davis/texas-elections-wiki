@@ -1,9 +1,49 @@
 {
-  "analyzedAt": "2026-12-25T01:37:41.613Z",
-  "newsFetchedAt": "2026-12-24T22:38:38.929Z",
+  "analyzedAt": "2026-12-25T08:46:58.683Z",
+  "newsFetchedAt": "2026-12-25T02:56:41.288Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 2,
   "stories": [
+    {
+      "title": "Texas AG Ken Paxton drops lawsuit over Harris County’s $1.3M immigration defense fund - FOX 26 Houston",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEc3RHZCcXN0R05EdTRzbWxJeVk0ZmhtUHU2a1czRUtrZnNzV2NWdDAzOTg3bzl2bk4yRDNHYThIVDlqNUl1SV9ENVlZWG9FaXhteEItVVdCMHcxWWZpY25UX3FSWUV0VG5zbndOWWhhSGUwOGwtQzRwNjN1TmNPWk14WmZQUlRMV2tRdlNMQ2x5Q1BEdjR5bWxxOGVsbXhhMlRBMmhCOUxxVGdjdnZyTXE2ckdzTTdj0gG-AUFVX3lxTFA2RUxQZXJjUzRCNEJEN29aQllVLWVsY2ZjTklOUUFXNmRvYlBCTzlsLWdtQ192RmM0a3ZXVkhmUUxENW5uY3Eydk93dktuRXl6V3RiNFRqY3dCbUpJVENhQXZjQUhNRmlTSGpZa2ZyTzZENHl3QU4td3F3Z09wWTdjUXdrZWFkTTU3ZU43NVRzbllQZUZPbUlKT2NTczY5cW1YbG1icy1EVDJ3OTcxWVdwUl95MU9HMXptUFQtNlE?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 02:55:58 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 16,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "harris county"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 12:49:07 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "tarrant county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Politics lost 113 years of experience - Yahoo",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWpzWE80bzFfOGltb0t5aC1kSHI4RG4yNzNVXzJvM2xtNFFvSG1WZFlCUnpaelFxMERrdU9xb0h6cVVUZ042dHNUbklPVFk3NFJsRFo3NkJpdUhRVUNhWG1IZWpGdWV5THdpeF9QSUVKUFRjV3FjYkU5M1ZaOTBqOXZKQ1Y?oc=5",
@@ -1931,58 +1971,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Paxton says that his Senate campaign is being run by DC in leaked audio: report - WGME",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWE5EbHNERzJrQ0tKc1U1Y0JCV201cHNuRnFtQ3Z2UWxEVlQ2blhDVmtFS0NfbHBPNzZiX0REMUtJTFZPdWJfLWhnSGN1SnROYU1ma2hTVTZ2Tm5wclhrR0J1am9jNDgxMmRGS0xmMzY3YjAwNkNGZklYUVlXTXl5UkRsUzlYZHJfZHpkTHY1NF84T1lxUVpmQ3gtNjZScVNGYjNDYUVURVZQRzNack5xeVo2bWZNR3Q1RWVEMS1PejVTRDBiZTFQZDNVY1VYQzNCcTRsWW9n?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 12:41:30 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC13 Houston",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd1h3aExSa3pBWXVSclZCQ1Y0YlpEMFBkbFU1eWJTVVpUU2llNVNRUElfVGFUSlpJSTBsQjNCYVlaQ1pBNVlPY1dOcmVPR1lWTWhIbGxmcm1ISlBlTG5BSVk4SmJxSUFhNXJKNGNjWkd0NldEUlYxTTlVNndjNEY2bU5vQnBfS09kQVhtaEdiTzNnbGZLWWZjcXRXOFI0ZGl5OWg3bEdKQWprVnJzZU51Rzd1aGdPTmxtWTMxQ3Vn0gHDAUFVX3lxTE8xd204b1VjVS0xaVJFWER2OEFwR3dhc1RQVFhGVmtFWVl0R3RJWkMwbEFUZzFlLTVHcjBQUHAzZzBOODJ0MXp6a25ybFdRMlZRdlVKRUtfTVlLMS1oMGdYOXZnUkdRSEQ2UFhXZ0FTU3hQOXNCTnlHeFJ3TmduWjUzZVVqWlpNSHVtZlN1RENoQWNaRlpQTnJzYUtVWjN1Yi1lMHF2SFpjXzVORmZXV3pVREJNd1o2bTNsWVlGTWlfTkRBYw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 22:15:26 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "paxton": {
+        "positive": 1,
+        "negative": 3,
+        "total": 7
+      },
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 2
-      },
-      "paxton": {
-        "positive": 1,
-        "negative": 2,
-        "total": 6
+        "total": 3
       }
     },
     "2026-W51": {
@@ -1994,12 +1995,12 @@
       "paxton": {
         "positive": 1,
         "negative": 9,
-        "total": 19
+        "total": 18
       },
       "talarico": {
         "positive": 4,
         "negative": 1,
-        "total": 36
+        "total": 35
       },
       "both": {
         "positive": 2,
