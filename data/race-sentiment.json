@@ -1,9 +1,104 @@
 {
-  "analyzedAt": "2026-12-25T16:22:17.630Z",
-  "newsFetchedAt": "2026-12-25T10:11:26.023Z",
+  "analyzedAt": "2026-12-25T21:28:27.799Z",
+  "newsFetchedAt": "2026-12-25T17:19:39.554Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Paxton’s legal battles reshaped Texas – his controversies overshadowed his final campaign. - Longview News-Journal",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDQ5Mlp6cEtkdExzQlJaWGR6UDBWTmtWTlEtQjJjNDFrSHlwME54dUVrZjJZUnFDSk1sMlN5clBLeENPelpIdDZpZS1YdHBhaWE3NGZYUWhtdUZOVDVJUFlFQkI2bW9oVEhpaHVKbXI0dHVrQjdVaV82SjM2Umx1ZDNPdk05Rk80aUdRQmtiXzNaaTBJTEVwbW9iNEhHMl9UMXFvVkJjOTRsS3B5djJoRkxUWDQxazZZMzhKd19jQy0?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 11:47:40 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - KHOU",
+      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOemJBNXhLQk02dENoRWlCZmVVMnVEVFNMNzNSN0pYa1FXSHB4eEN3eUM0cDZFdXotTENEcGFJWTZoZmotajJ2SmxyVDhWdjRKS1VKLUxBeUVGOGZGY085X2RnWlgzLXBlYjN4RE1ITl9rVk5wYm5VVjYwczh2aWxRS3lxUFFrWXRnMzA1enBqamFtYmkzWVdUMm8ycmxKdUZRMjhLV3RzMWJnbXprWTdVYTlMd2otbGZmOFRnSHJUdnpoNWtzV1hSbG5IN2ZiY3NrWk43Q2NqY3JmdnRYQW0tS2VJYXpic21rSHM4eDRzdTZTa2oydW16aF9JN3E5U3UwT01vOVhIY3Vmc1lSbUJ2OUh6Qzd1cVFKbUlucUJESG1JYTFTbndSX3Nn?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 06:48:44 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Politics lost 113 years of experience - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNM3RWWjhJWTM1VzhTb2xRQXU1bFJIdkZJWHhYSHdwOWkxRTlRNDFyM3FVd1dYOG1iUFNnaTBhWUhyZGd1bTRTYXI4VG16bng3Y1lNVGhVeUdueFFLZDZFNllzSGoyYV9MazZ1UWJ3aDl2YnFfUzlsd19XS2E0eXJQblphZTVaTVFuNFpSRmtPckVqN1F6eTJtUjBpbU5ldFVHakxrX0IxT0tRdWRuS2l4dw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 19:50:43 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - kcentv.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkV3ZTNlMWx1S2x5ZUJSNGxOWFVpVEhCZm9lRkhfSW51Zy15VExjdzZQVDgzQjB6UFZpbWlNLTJjMDVvZUFqNW8tbWJYaFozdk5ySXd0TEdUcFhKd1dvOWZCdkVUYnZ5ZXVBNVdGYk1NSHdxdGJlWTRobnVnQjdKRnlXcTBfUE1Ud3M1OHNUa2MxVzhlRTZpZHJjLXpPRTV4RVRSSXp1aWFxNjROYWpxc3VfQUFBMmFSakpWRzRTWVVmRlROSm83TTFIN1ItQm9jUVRiWDU2Ukh2ZlFjSW1VR0xjczBoeEJYeTd2ekY0YXo?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 09:45:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrat refuses to concede after hand recount confirms 5-vote loss - Chron",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHZDbzdUdkVwYmxCbG5ScDZ3eTQwSkMwdlZmTVZGUHhOWW44UkhVcUFYYXlzQ09PVTVCaXNTdnRDZS1EN0F2UHRiNjdTajctUXpHZTEwUWRrNVdPTS1LX2tMbTB2cUw2aVBJS3VQNDFXdS1hQ3NzS2p3RU0zWGE5MHdHdFdybXM2Rm9LeE5iSUU5QQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 17:20:20 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "texas democrat"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico Rewrites The Christmas Story To Attack ICE — And Gets The Bible All Wrong - The Daily Wire",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFZja3llWVhoVWVSQUg2OG40cHZJdWEzSGdxMkZCSU9pNTgtaFp0OU1YMlFuX1pEZ2U4N3FHLW8tQWFwQUFvZTdOZEo4NDgxN09oR0lGMUhaYVBndzMwNG9kVzdlWHJlNjRUbk9rdnhpT0RfS1FGOVFNR2FFMjJKWFJ0ZFJVUzdMX1ItckZTMkRUUjVfUWQ3YW1pU2cwRjJlYldqOC1MQ3A3aFNtanpjTllib3dmLWJU?oc=5",
@@ -1874,139 +1969,41 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "See Texas Republicans’ impact on the state since 2003: From abortion to vouchers - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZFpScWl0eEJWNS1wcmp2WEJJbFhQbFpiby1MNW1IbTJhQ3lvLWZHdGxTWEg1VEhBZDByRWNmN0l5S2VOVHo3UlpBekJCaUF2WU1SSkJNRWhWRExrMHBiaU1qODVabnZwVXR2ajcyTHg2Zw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:56:14 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Timeline: Ken Paxton’s 35 years, from lawyer to attorney general and Senate loss - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jUXJaQXZtcU8xVFkwdElFSUFCWlUyV1BnWTJvamF0MEtaNnFocUZINUpkM0Z3bEpwR1BwWnR4OEw3dUpLa2J6OG1xUFA2OEhLcE05UEpPWDBMV2FSb195OG9QV1lqZnZ6aGVlVXRYUWE0YnY1MkhJ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:22:33 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senator-elect James Talarico shares photo meeting Pope Leo XIV during Vatican trip - ABC7 Bay Area",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd25OdVhJalBoVnVSTDZWVG5idldWUl9IYXlnUWY4SEVWOU9rakt4SXp2V1hOUWpFandiSk9yVFl0Z1hiNGNESEZUb1NHVlNROUpLcW5kcE5GTURjc0FleEc0dzMxd0toOHJiOEZ2aTBnTDBzVXItMm85NmRsdDZyNF9LUVE4Yy0zYXExZ05rcjdsVzd1MFBYMGpMY3BLMGNXeDE0TEpoWGlkcmhCZ3FSeHpLeGJlVmFseGZPMnkxeXR2UdIBxwFBVV95cUxQb2ZwVENJdE0wN2NwX2k2ZVhOTFJOQ3pSeFY5NHVZRnQyNmJvWlVlTTNlN3RfdHBydm9VREE0Q1hPcGpNZXlIUEFuOXBqYmtxbXJLbWs0NE1HU0dHX1dpdkthU1dmaV9CcGc3R09ISWl2V0ZLbHpwQ3RvbWRMckJKU3I1dU53cVV2NDZtQ1RPeTQwNHFBaWg4YUlqNUpmaldER3hZZ1AwSnVhVXctZnNhdWtaUU5Sa1ktT2RFZzkwVXU4NERJRXpV?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 22:14:59 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Timeline: Dan Patrick’s rise to power and 20 years reshaping Texas politics - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWXNLSDVtUlhEaDBSX1N0SXQxWEt6Vmh4TW5ZLWpjazFPZlNIYWN2Z2NNeEl3alYwcW8tTzFpTlpCZ2JfRVMtZlczS1BVRHdqR1I3QXpMTWJXNm1ZN1VCR2pCRXhTRWN0UUVRdEVhX0MzVTU5bERSaQ?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:08:08 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico not afraid to flash his faith-based politics ahead of Senate debut - Baltimore Sun",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVnV3bmk3R255bEpTSnVkcTVrVXlRRlhJcXJySjVkUUVfYjdseERISVBOb3Jkd2Exajh0bVM1a2VTYThfekkxQWotaFBOMnNQc3JPaEpSdnA3SGJxTzVyUU9WR2tSVnZNNGtlMEJNM1ZkZUhlRG1UaVlLRG9DZUdwVEUwYVFVcTdQU3FfdW1VZDlJa1QwVVV2b3E1SWY0OEhON3NOVHUwS0w2MTJEckRDQ3Y0UUpYb1k?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 13:02:24 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
+    "2026-W52": {
+      "paxton": {
+        "positive": 1,
+        "negative": 3,
+        "total": 8
+      },
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 7
+      }
+    },
     "2026-W51": {
       "talarico": {
         "positive": 3,
         "negative": 2,
-        "total": 35
+        "total": 33
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 33
+        "total": 31
       },
       "paxton": {
         "positive": 1,
-        "negative": 9,
-        "total": 18
+        "negative": 8,
+        "total": 17
       },
       "both": {
         "positive": 2,
         "negative": 1,
         "total": 4
-      }
-    },
-    "2026-W52": {
-      "paxton": {
-        "positive": 1,
-        "negative": 3,
-        "total": 7
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 3
       }
     }
   }
