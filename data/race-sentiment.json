@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-25T08:46:58.683Z",
-  "newsFetchedAt": "2026-12-25T02:56:41.288Z",
+  "analyzedAt": "2026-12-25T16:22:17.630Z",
+  "newsFetchedAt": "2026-12-25T10:11:26.023Z",
   "totalAnalyzed": 100,
-  "newThisRun": 2,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "James Talarico Rewrites The Christmas Story To Attack ICE — And Gets The Bible All Wrong - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFZja3llWVhoVWVSQUg2OG40cHZJdWEzSGdxMkZCSU9pNTgtaFp0OU1YMlFuX1pEZ2U4N3FHLW8tQWFwQUFvZTdOZEo4NDgxN09oR0lGMUhaYVBndzMwNG9kVzdlWHJlNjRUbk9rdnhpT0RfS1FGOVFNR2FFMjJKWFJ0ZFJVUzdMX1ItckZTMkRUUjVfUWQ3YW1pU2cwRjJlYldqOC1MQ3A3aFNtanpjTllib3dmLWJU?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:41:11 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W51",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas AG Ken Paxton drops lawsuit over Harris County’s $1.3M immigration defense fund - FOX 26 Houston",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEc3RHZCcXN0R05EdTRzbWxJeVk0ZmhtUHU2a1czRUtrZnNzV2NWdDAzOTg3bzl2bk4yRDNHYThIVDlqNUl1SV9ENVlZWG9FaXhteEItVVdCMHcxWWZpY25UX3FSWUV0VG5zbndOWWhhSGUwOGwtQzRwNjN1TmNPWk14WmZQUlRMV2tRdlNMQ2x5Q1BEdjR5bWxxOGVsbXhhMlRBMmhCOUxxVGdjdnZyTXE2ckdzTTdj0gG-AUFVX3lxTFA2RUxQZXJjUzRCNEJEN29aQllVLWVsY2ZjTklOUUFXNmRvYlBCTzlsLWdtQ192RmM0a3ZXVkhmUUxENW5uY3Eydk93dktuRXl6V3RiNFRqY3dCbUpJVENhQXZjQUhNRmlTSGpZa2ZyTzZENHl3QU4td3F3Z09wWTdjUXdrZWFkTTU3ZU43NVRzbllQZUZPbUlKT2NTczY5cW1YbG1icy1EVDJ3OTcxWVdwUl95MU9HMXptUFQtNlE?oc=5",
@@ -1952,41 +1972,15 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his lead­ership on migrants - Spectrum News",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLXpqckxyYm1xRm9nZ3czMmVIUU12NkhLdnZ3XzlDTlN1MWF6a2UyMXlmdFd3UmZUOHhwMzNwSGNSaVc4WERTdF9oRUNsV2VDUlZ4eWExLUdjc0RuV1Vmek9YdU1HWFBKNzhCV2NHNjRfSDk2cXlTaWFYVnBESVd4ckxwWUItSXByRWFGTzBXdjl1SVdoOFJDQjZMRWRvRmp0aHZod1RRLWs0aVNOZ1FKYlhlQXJkLXZFSTBsT2NESlppZVJZZFdYQU83TjAycUEtMXNWa0d3QUFQb3hiWF9WemtldUhUdw?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 20:41:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
-    "2026-W52": {
-      "paxton": {
-        "positive": 1,
-        "negative": 3,
-        "total": 7
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 3
-      }
-    },
     "2026-W51": {
+      "talarico": {
+        "positive": 3,
+        "negative": 2,
+        "total": 35
+      },
       "general": {
         "positive": 1,
         "negative": 1,
@@ -1997,15 +1991,22 @@
         "negative": 9,
         "total": 18
       },
-      "talarico": {
-        "positive": 4,
-        "negative": 1,
-        "total": 35
-      },
       "both": {
         "positive": 2,
         "negative": 1,
         "total": 4
+      }
+    },
+    "2026-W52": {
+      "paxton": {
+        "positive": 1,
+        "negative": 3,
+        "total": 7
+      },
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 3
       }
     }
   }
