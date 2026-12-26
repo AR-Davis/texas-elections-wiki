@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-26T19:19:08.178Z",
-  "newsFetchedAt": "2026-12-26T16:08:22.730Z",
+  "analyzedAt": "2026-12-26T22:57:10.380Z",
+  "newsFetchedAt": "2026-12-26T20:17:08.229Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord - Christian Post",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUh2ZWFmZDlVYWMweWREeVdqWTdVRDU5ME43V3RaYjJrTFRRbHJocnVRTTIzUVRCakxSQXBaaS1nTFdpcWJRQk1kTTlzV2VEOUdUSDkzNEFJcXZEVnU4TmxINDZjT2t4cWR2ZFVQT2lESll1d0NBRXdkZGxhU3RtbnE5dmlqQWtJYWtXTjBJNmZ1ZmlNbHFIVw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 16:25:12 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Democrats Push Medicaid Expansion Bills for 2027 - The Daily Signal",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1kyM2VZZlZkVnhvVGNTazVaVldsbHJqREI1bFNyRTZEWTFLUmJGcHBEQmJXV2FreWdQekNnTXJfaUtJQ2VpY2pmMExpUUZBc1dGS0hNQ1hTZkpVaHhnanRfZ0JnMTNxTU9QVDBCeFgyNFdsSXp0UERnTUo2cGhkVGlzb3g3SFV0dHEzT1Zn?oc=5",
@@ -1949,39 +1969,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Pope Leo XIV receives James Talarico, Texas senator-elect, who invites him to visit the state - infovaticana",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbDh6U0ExeU9TMnkzelJaRVlUWXhqVUh2b1JLU0JqdElRcUZYTTRtQnhROUdzci14QWg5dWRScjRHNTZXQ21meE96RXNaSXNHY3ZPZVhaaW5sVnlVUTRETy00dFlQbVd4eWRNOXpWdGsyOWc4WVo1c3liQVdGbVl5Z0p2a2N4LUNhZE9yRUZfckNTZktjVlhTb3JIMTdFX3FDc0tQcHB3WlVTdkdGbTE2SjBxM3c4ekNhdUhMYTNDVXZkNWVlVldQOG00dw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 04:21:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "talarico": {
+        "positive": 0,
+        "negative": 1,
+        "total": 5
+      },
       "general": {
         "positive": 0,
         "negative": 1,
         "total": 9
-      },
-      "talarico": {
-        "positive": 0,
-        "negative": 1,
-        "total": 4
       },
       "paxton": {
         "positive": 1,
@@ -1993,7 +1993,7 @@
       "talarico": {
         "positive": 1,
         "negative": 2,
-        "total": 30
+        "total": 29
       },
       "general": {
         "positive": 1,
