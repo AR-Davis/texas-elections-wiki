@@ -1,9 +1,86 @@
 {
-  "analyzedAt": "2026-12-25T21:28:27.799Z",
-  "newsFetchedAt": "2026-12-25T17:19:39.554Z",
+  "analyzedAt": "2026-12-26T01:30:59.843Z",
+  "newsFetchedAt": "2026-12-25T22:06:02.449Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "James Talarico: The Meaning of Christmas Today - Diane Ravitch's blog",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjAxLVRFc2w3N1dhRGhlWktTOXBQYTJ2SzQxWXNHeFVlR1FtVFhqQUNmb0R0NWt2cUg3Y2FHZi1GaFp0aTBELXJ1d09yaHJWVDVPcVpqNE1IMHZRam9FYjB5MktJR01QTTdpNmIyeFFhM243ZkJxeU8zMDQzckJsN2dpRVlLVWdjMlE?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 14:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Sen. Angela Paxton wants Texas to follow other states and ban legal personhood for AI - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmpkVVRrX3ppN0hLWlA1RXlrM1d4amNhajNkYklWTWFZeVNQdTVraldsal83RVRkZEE4ci1YX3RhYkVGNU85ckJpczNHSlE2VHlELTZfaDEzam8tcXJacXNrU3prbWtpa1hBODhpa2JKR3FaMGx6R3djS3FDMUNqM1E2TlYxendOdElMaHdHcTQ3Szg?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 20:18:44 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Paxton’s legal battles reshaped Texas – his controversies overshadowed his final campaign. - Marshall News Messenger",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbW5keE9yeEpOQ1ZKZi16Sl9DYmt2V0xFMFR4cm4wSC1DRHRjVl9ZSWFwNTIzUE9KWnNMZlZSX1hvR0dlMk10VlFMamVNN3lKWDNtSUMyNUdzZWFkWm1nM2NLZzNmN2NIOEFXWHlYSVJwcUtXLUFUb2h2SVgxUmdxdEdBdmpyYWFtSlhHUTNLMVFzMlJiWTRNYWZxTzJnc3doSVUzOXV6MzJJNzVRRFhfanZ2aVZwTDUzSFJkODVLU25vMERJVC1yeUhtUGc?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 11:41:01 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico's Church Rewrote Christmas Hymns Removing King, Lord, Savior - Breitbart",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObUx5azl1NDlJOW81cU9lSVRlbjZOOG9UYlJVYXdBdE1ERnVaZFp1T1VfMVJSRnRoVmZPX2gwR3p2dGI5ZHBPTHFubGFHR0Y1UlMxb05TTXpHQzFLMFJuYXdKWlVqZGd3bllwNkpXMFZCeHd2X3FKZEo2MnQ5X0JVMUpFTWU2cjdOcGdMQlpVeWVYQlR6c01uRmlRaF9OalljR1VrSDNDbUotSml1Q01zTTc3bkc2NlpWNlVwcllaUkt1dEhnZ2NlRDRqLVN0dDB1cW1UWC1JRnpwMDBt?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 21:34:03 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Paxton’s legal battles reshaped Texas – his controversies overshadowed his final campaign. - Longview News-Journal",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDQ5Mlp6cEtkdExzQlJaWGR6UDBWTmtWTlEtQjJjNDFrSHlwME54dUVrZjJZUnFDSk1sMlN5clBLeENPelpIdDZpZS1YdHBhaWE3NGZYUWhtdUZOVDVJUFlFQkI2bW9oVEhpaHVKbXI0dHVrQjdVaV82SjM2Umx1ZDNPdk05Rk80aUdRQmtiXzNaaTBJTEVwbW9iNEhHMl9UMXFvVkJjOTRsS3B5djJoRkxUWDQxazZZMzhKd19jQy0?oc=5",
@@ -1891,92 +1968,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Senate Republicans have yet to lay out their plans for the 2027 session - Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG5UZ2YyTWxfbkVKX3laLXc3SjZtWjVhaEkyT0otUFMwU3h5blE3WDVmOFdLODNOdHVfZHAyYVpNbDhzSHVHdlUteHJIRUJ1WGVvcUtOYWpYM09aWl9oZU1vTXQ5dTBCMVFudmt4MUZWZU5kanVrUVlTRmNSLWZoOXp6UTNFTzEtMzVOYTZpZDJBN21pZlJ5elpMOWZwLU94UnVqSjNsRy0?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 18:02:42 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "texas senate"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "How El Paso’s Seth Krasne helped James Talarico win a Texas U.S. Senate seat - El Paso Times",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaXlfVDFkX240Q19pMDQzLWRSc1F4MDRuWVhRT3NtYURUWF9NSUttY082QWpITzZVZFp3eHBURDFSYjVsVVRtYlRISHNHM2ZaQjdIbFdvWS11d09nUG9XenYyMTJhRTVZUGZJTjdkR1QzelpDWDZESngtVW4zemJKb1BjTk9qcUl3TDB5aHdZelBlNkk2eHhSZFdFVHA2empIRkFIN2FqLWtfeloteUhvemdCOXMwN3pJemJSdnZlbzdacFZfZUk3QkdGUlFWanhLYUgzOUtXbVA?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 16:32:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "How El Paso's Seth Krasne helped James Talarico win a Texas U.S. Senate seat and more - KRWG Public Media",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORHNqTEZ0aURHOXZHSEVWLVV6NkJzTjdUaGY5UWJWUEU4elN2aTdrZ0NDS2ZXYmtuZmp2WGlhSk5YR1l0MG1SZzBLaDZFVmZ4TGp2dlg1ejB2NnF4WnNmT0lJb0UxSG5fT2NSV05aSEtVR2FUa1hGMDZDYk1MUEFfem9KeTVsaW1PX2hvTzZkdEpzTmFrVnNqN2c5aktfVkxnSS1SUEtQVThVZEswVTA3MVJ1T3Rha1VQLWl5VmY1YmI0YUhlclYzaUs0TVJxczRvQ3c?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 15:45:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "How Dan Patrick remade Texas politics: ‘I am not going to take no for an answer’ - Dallas News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTZNNW0zdTc2dENOeXotdE90cHFIMjBtcUJwMFpnUjQ5QTAtdmJZc1hNXzE1U0R2VFRUMHlUTFhZanoxMWlXX24wMHhObnBwcWVaX3JoRVNPVkZKQkNVSkZUNE94Wk5EYkpSTnNZZF9xTlhWbnFYX29kbm15U1VnbHRMdnpETFk?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:12:35 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "talarico": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      },
       "paxton": {
         "positive": 1,
         "negative": 3,
-        "total": 8
+        "total": 10
       },
       "general": {
         "positive": 0,
@@ -1986,14 +1990,14 @@
     },
     "2026-W51": {
       "talarico": {
-        "positive": 3,
+        "positive": 1,
         "negative": 2,
-        "total": 33
+        "total": 31
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 31
+        "total": 29
       },
       "paxton": {
         "positive": 1,
