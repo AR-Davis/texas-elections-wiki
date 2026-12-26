@@ -1,9 +1,86 @@
 {
-  "analyzedAt": "2026-12-26T14:46:31.250Z",
-  "newsFetchedAt": "2026-12-25T22:06:02.449Z",
+  "analyzedAt": "2026-12-26T19:19:08.178Z",
+  "newsFetchedAt": "2026-12-26T16:08:22.730Z",
   "totalAnalyzed": 100,
   "newThisRun": 4,
   "stories": [
+    {
+      "title": "Texas Democrats Push Medicaid Expansion Bills for 2027 - The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1kyM2VZZlZkVnhvVGNTazVaVldsbHJqREI1bFNyRTZEWTFLUmJGcHBEQmJXV2FreWdQekNnTXJfaUtJQ2VpY2pmMExpUUZBc1dGS0hNQ1hTZkpVaHhnanRfZ0JnMTNxTU9QVDBCeFgyNFdsSXp0UERnTUo2cGhkVGlzb3g3SFV0dHEzT1Zn?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 15:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Hinojosa and Talarico Broke Republicans’ Stranglehold in Texas - The New Republic",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYVVKb2l0MVRLLVkwc2ItQUk5RkZlWnN3VFBySExFVVpOWHlLWGZYXy1ZSk9PdmJ4a0ppbVNVX3Jwd3VPcG5BRVRzb0ZlTlF3NGs3ZlN3V1ZseTkzSEZiNElETkdLZGRYN2xfNlgtYU91NWoyM0xrdU9OWDZpcUpOcFNmMW9PWmxoejFOWno0ZjdJQ3NyamNURg?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 11:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "‘The View’ has a liberal problem — 95% of 2026 political guests lefties, including El-Sayed, Mamdani and Talarico: study - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmI1dEJ1RUFZV1d6cFdFLVl0NnZSWXI1bGNXVHM2QWROQnFMTHg5X1hScXNJcnBscjR3Qi0zQWloTU80OVRwZllEUHZrd05zTURLYmNUQ1lvN2pQTllvcXRzYWU4TzlYUi1NUWtPWkNQbXM4cm9fUmx6QWZuOGg1ckdBb0R1S1VZQ1FLc1NudWhJclBtTXlacDhsd2t2RjZFbElUYzBZN0s?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 13:53:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Tarrant County’s most important political moments in 2026 - Fort Worth Star-Telegram",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYXdlSUhXbURuc1hWM1liOVRPMmFySU9UNU1rOTNxV25yTlYwWTV5MTlUTlozQ25tZ3VNRk5Mem9Qa0hnZnJyX3daN3ltdEkzVlJIdlJTRjB3YkJmQ3I3TmE2TnNmZUxQQkZTSE5yMmR0WUtmeE1BSUhmVjdOZHpYNDZn0gGCAUFVX3lxTE13dEV6a3dUdXllTUtJS2VCcGdVU3ZUcU41X012ZUFpUU8xR25oQWVUdzRrS19QWkw2UEVZdTZjS2hHbm04U1YtVjFGQmVLZWtCak81ZVRrR1lkUzBFLVdSOEF3aFZOUDVacDJKbXR3ZHhsVjJCWnlMamljdjVIOWVIbnc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 10:55:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "tarrant county"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico: The Meaning of Christmas Today - Diane Ravitch's blog",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjAxLVRFc2w3N1dhRGhlWktTOXBQYTJ2SzQxWXNHeFVlR1FtVFhqQUNmb0R0NWt2cUg3Y2FHZi1GaFp0aTBELXJ1d09yaHJWVDVPcVpqNE1IMHZRam9FYjB5MktJR01QTTdpNmIyeFFhM243ZkJxeU8zMDQzckJsN2dpRVlLVWdjMlE?oc=5",
@@ -1892,117 +1969,41 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "The Alliance Endorses Texas Sen. Angela Paxton’s AI Accountability Act - The Alliance for Secure AI Action - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CVi1VeDNJVHI2VDRkRHc3OWxDcWY0dG5VQ0h4OXBhNXV2WFpXbDB4ZGcwYjU2V3VJWXlz?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:57:10 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico meets Pope Leo during Vatican City visit - FOX 26 Houston",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVEUzb3RsR0pIX2lMcWk5X0VNZkh5NWg3MnY5RVVfMmVwamxmaWVFal9fTlZBMVpJMnBYNEJnUlNpLWNCUTlMaGlBTkNIcGlXSDA4VWEzOWRNRHpnb09IZUVEZU9qQkdXYm1Dc28yLWkwTTN4SUVDMnZmQ1p1eVZrcS1B0gGHAUFVX3lxTE9nZ2hJYWFVWktxd0Q1c2xhTVY5c3FrVy01X1pScnpGbmRPY3UzVjYxUUlGOFNkZkg3RFpqSTlvdmJlUEk4Z3NiLWg5OEE2ZEtDTWkxUHFMUk1MSF9seTVVS19LaFExQUxRUFl6bzlBaHRfcHhkaXF5ZVJKMExxWFBET25VRmF2WQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 17:05:46 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNakVhWmlRcXdibjJ1eWozVGRIUzJ1Y0JKNDg4dHNpMExCXzNzU3dhVE5qa2lla05ZSmg4NWYwNFZrNFVScjBoSEh0a3h4alByNmlzNmYzVnhWbms2SHBaSWlYSDd1RTNHVDNyVDhHS2ptZmduQ2FsTzJxMERub1JTTzJ2NC1CQ1hjalBFMXdubVR5V29KVGI5QnhqSzlHWUx2VTJ0Y05GWkJpTEZkSXfSAcIBQVVfeXFMUDNtNGlhbUhya2JUSWhHMENEWGREODhCcXRGS1dWN2FaQmFPeEhGQ2R5SUV5VTBSNjdUWGpKcmw3UllIWkpiQmxsMFltWUYxRUQwT3ZDOTJaU3hLSWVZTTREeGlfdjF6VHBsWlRQOE5JTDhIR2hWcWxHVWVGVXBlSi16S2J6MG9GcjhxT292aUVyS09OVEExdldVMVVGRk1KY1k1UXE4T1Z1ZHJIblk0LVY1eWg0cEZmLVVkM1p0Nk82dUE?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "EAST TEXAS POLITICS: Rep. Nathaniel Moran on AI: ‘We’ve got to start with human control’ - KLTV.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEFDWWlxdFQzcmNiM2tJQWgzU0Z4dS04YkFCSUtIQmR3R1dYUEhYQVpfeHFtb21ZNk5yWDNxZmV0Z0M2Rk9DYU10dUFxRk85NWVwRFhJb195Q2MxeFhiRXp2RlJfbnlmckFhdlMyNk03dHRVMnVqMTA4UTd5ZmlKWXNQY0FPR05rbWtmbWkxOTNlMXRiaTlPUmRUSVpoVlVmOGVCeG5NeU0wOEt5WGozVkZwOHdDdw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:56:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 9
+      },
       "talarico": {
         "positive": 0,
-        "negative": 0,
-        "total": 2
+        "negative": 1,
+        "total": 4
       },
       "paxton": {
         "positive": 1,
         "negative": 3,
         "total": 10
-      },
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 7
       }
     },
     "2026-W51": {
       "talarico": {
         "positive": 1,
         "negative": 2,
-        "total": 31
+        "total": 30
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 29
+        "total": 27
       },
       "paxton": {
-        "positive": 1,
+        "positive": 0,
         "negative": 8,
-        "total": 17
+        "total": 16
       },
       "both": {
         "positive": 2,
