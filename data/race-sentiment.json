@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2026-12-26T22:57:10.380Z",
-  "newsFetchedAt": "2026-12-26T20:17:08.229Z",
+  "analyzedAt": "2026-12-27T02:21:24.553Z",
+  "newsFetchedAt": "2026-12-26T23:55:14.102Z",
   "totalAnalyzed": 100,
   "newThisRun": 1,
   "stories": [
+    {
+      "title": "Cornyn launches a Substack as he prepares to exit Senate - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kYkgyeGZSdmlHcFplaW15aVlrNnd3d1RzNUx0WWhfMy1BblV5WmdWck9ybkJkNFgta1VDNWFLaHlrbVBCckVTZUFQZHg0bXhld2dNTkZmbmJpVzZOZzJyR28zSmpBOFNLNmJDZzIwbXRQQ0lhZzZGRVJoajZWM2PSAYQBQVVfeXFMT2tzb1kwNzFlQWdpX1dRSTYyVm92YjJCNDU0TjBjSXJaai1oTDA1NmFsZ2dDbS1DenpSWFNlMjBFcHhTM3FmZl9IZU82SzFwekotUEhDWDJJUHRSNnM2Y3RxTjZ2dVV0dlVjZXlVTzdTeU9MbUNTVEZROXRicnYwSDR3X1Fm?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 22:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 4,
+      "matchedKeywords": [
+        "cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord - Christian Post",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLUh2ZWFmZDlVYWMweWREeVdqWTdVRDU5ME43V3RaYjJrTFRRbHJocnVRTTIzUVRCakxSQXBaaS1nTFdpcWJRQk1kTTlzV2VEOUdUSDkzNEFJcXZEVnU4TmxINDZjT2t4cWR2ZFVQT2lESll1d0NBRXdkZGxhU3RtbnE5dmlqQWtJYWtXTjBJNmZ1ZmlNbHFIVw?oc=5",
@@ -1949,39 +1968,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Sen.-elect James Talarico meets Pope Leo XIV, invites him to Texas - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzNhQ21pbHFnV0FLb3NPemk2NkQ1Wm8wWFJwNnVsd3JSTEVrdFlOV1FOaFBMT3ZSbW9oTExhMHAxUnMxbHNBVEVfal8xOWZBcUZkZVRXUXRaN19IOUx5b2xfZHdNcnlZNVVlNnBfaGxlb1M5cTIyLTFDRGpDUndhc05HdngzZUJ4Yzk0TlVQZzg1aVhGSV80a1FBYkRIVnFMMzJ3ZE93?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 02:10:02 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 10
+      },
       "talarico": {
         "positive": 0,
         "negative": 1,
         "total": 5
-      },
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 9
       },
       "paxton": {
         "positive": 1,
@@ -1993,7 +1992,7 @@
       "talarico": {
         "positive": 1,
         "negative": 2,
-        "total": 29
+        "total": 28
       },
       "general": {
         "positive": 1,
