@@ -1,9 +1,108 @@
 {
-  "analyzedAt": "2026-12-27T16:29:28.249Z",
-  "newsFetchedAt": "2026-12-27T11:58:44.928Z",
+  "analyzedAt": "2026-12-27T20:54:02.098Z",
+  "newsFetchedAt": "2026-12-27T17:58:23.759Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Texas Senator-Elect James Talarico's Austin Church Removes 'King' and 'Lord' From Christmas Eve Hymns - International Business Times UK",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHpLd2RsVTVzY0tQTWt3dTYwR05SX3JPOThXRHFkb1VSU3ZBYmE1T1pnd0VteEJEcnZ5c0swSmktSDVYTVAxRHozdW5fSnlfTHdGMDZtdnE5blJzaUQtZ0JuWE9TbXVfRW42SVh3cGxDWjBVUmJnM3V0ZjVWLWJUQ19iUHNITGlHeWVhVkVycExLSUowWEVLX0dQUG9xMVBWaFBBSkRtYkl1TlJ4QmVZbF9XOVREWWtxeUpJYUtn?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:25:55 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Top Texas religion stories of 2026: From Talarico vs. Paxton to the Ten Commandments in schools - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLXZxaWp5SlB4Z3llQTVkMzAtQzBqaGs1eS00Tzl2QnRFdTNuanBmclpuSG1EWlFDX2lsR1dCZ3dXalJmbndIS3ExLUVPSFRNR3prbFJoY2J4Zml2VnJKdmN0Q2k4MzRvQkdOY2dLblNIcmlCQUZqYXJFVDdGajl6ajJYaWg4U0otX2dMWkJheDc5VDNxZFpvaTVRQmJYTVFLTWx3cWplU0tpdDBwcThHVExOS2hlZmxUN3hXZXNWLUpodw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 12:07:45 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "paxton"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Top Texas religion stories of 2026: From Talarico vs. Paxton to the Ten Commandments in schools - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWmFzZkVVVWNuemJBbHlUNEtuQm1xR2NuenhYSGRCSGpYYTVKeS1YQjE2X1hYX1o0OHNRdngtTjVYMHlRdFF4VUplTGc3MzBrTTJYTGkzWW1ZcXg5QkpuZTNGN0dYRG5ZNXZiaDlHT1U5MU40OEVBX3ZvU2hLSEFoS0l6eHViYXNkMWZLbFln?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 13:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "paxton"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats Target ICE Cooperation Laws for 2027 - The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGk1elFNTEhXNWMyZlpSakl4OHpTbG1SQWJPWjNWQnJNaUhNUGdRcDVKT1ZYZE9aSks2UHB6SF9PdHNpOHAxT0dsRmJuMEFxOHEydlc3WlFvSmh1ZWNGV19QVXA4b3FEUEd0Q0RfMDRZSXBDZWRzR042WmpNRlVQeFJBZXhkVmVIRjhEdHNjYlExM3pBZEM5Wll0ZHdUTmpQb2c?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 17:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics - newswest9.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZThRWEZlUVlfTmlaNDdwWUJ4azFvbnlLczdnODN2aUc3RmVlQl9rZ19uUW1WYUZPdHFkbnRUVlUyUHBOWVU3OHd5S3pTQXUtbkNTbjhHaWM5WFJzSUdPdk9zZmdhd3l6M2VNVDd1UXpFM3NHRFk2YU02ZUtRaVV4Yi11OW10QUhXUFllQ2hiZnVpYXRVYUhOMVV2SDFMajhOSnFCVWZRUWhGRTNWd1RvZw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 13:03:44 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico made a promise to Texans. As a Washington star, can he keep it? - Dallas News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkVRMWF6eDlNa0F5bTBHdDA1MjVScWFzSHhlSzA5Um9lS3ptX0hlYl8tM3FNV08zaGdUMEtpY09remszclVLVzZKdFRfU1ByeXZ6dWE1cGZya2tPZ0w0c21ycmlTNFhUSXp5SFJ5dGlxeFRaR29kZEJNV3ExMzJvTFk0UGJOZ3dtWS1lbEtsd21DX1o1OUdWRk5DWi1VTmV0NjZkM0ZqUHRHaDNfTUQ1cVp5MA?oc=5",
@@ -1867,105 +1966,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - KVUE",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQxel9SVTVaMm95OUpZekg0RkYyenpDWUN6ZUN3SnE1Uk9PYWgtOHZFMU5FRWttTl84c2pVa1NiV3hZUThXaURGMXB4OGJObThsRWs3ckFoQmk5QzRJckx6NXJOdVFONjhMdHRJUFlHUy1wUzBRZEVXZGlZbVNrbkZDNUhRbWpHc1NGRnVXRG5NXzE3U0Y3aDJFOFlfZW9OSDJsdXVkYjlQQQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 11:31:28 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "How did almost everyone get Texas politics so wrong in 2026? - Austin American-Statesman",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOW16WF9heUEzVmhaaFBnbzdxT2NtTUZmS3ZFTEc1MlpPUzhHc1B2azFGYlhJNU02cGZCbFdQMVJ4a2t3cXVzZTAwVG5zYTY4ZHRkRTlqWHh5VFNCcXpPM0NlTkRIWHdWSElNWm5QVGRMS1JDbXFGQ2ZQSmp6RVltWU1OdXFYelB6bEtfMDVQVi1sYmpxWmczNXdJV1oxYWhOWjZGTmZWRWpRS2M?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 11:07:52 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNUlEZmhJQ2V4R1ZmYjNSRjZOaFN3NnpvQkxFNXlPTlk5YXE4aXJLOXM2S2ZLdUVEV05qMzlrdGVoSjBaaTVhMUlGQks1ejhVUTQyeTFUem96bHlXN0xSdUxpZWdPZ1BnNEtBRjNpVUtBeTNJVVBJaS1HR3BwLWtVSlEwdER6UjR3STUxLUVSSVlNR3hoVXBSRDZsZkpIeWU0NUlLeUxjRnJRMG1ZVFV4a2gyYkR2R3BjWTRDRThNU1hRRGRoLWpSX2pfX0FLbGswWm5vNGJtTnE1VHlZVFFpMzVzVF9IWWdyY2djVHVTZVVJblpJU2lJTXFqbzVPSHczVFVEczQwMVRfRHZGeUljMUtBTndTZjg0R3R1NVJUNnBmVjdMZy1RYnVn?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 04:23:31 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "texas politics",
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "El Paso's Seth Krasne Managed Talarico's Texas Senate Win - Hoodline",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTDdrT1hKOG11MU1BMDBIWkhVSXNYQXNTa05lZlByOFdoWXJZRGxEVTA2QndPMUx0djkzWDlENExPUEtuUF94eFIwMWJPemdvR2ctbXlFUDI5NjJJeVVUY21NcXBkaEluZzc3UDN0SHlJdjAza3lDbDdhaDdUY3dvTTNFTnd3NkZnbDNOaDZWWnd2VHJORVRBb2RHODhGa1V0VEh2ZDNJUTA?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 23:15:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "texas senate"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 12:50:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "cornyn"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1973,29 +1973,34 @@
       "talarico": {
         "positive": 0,
         "negative": 1,
-        "total": 6
+        "total": 7
+      },
+      "both": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      },
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 13
       },
       "paxton": {
         "positive": 1,
         "negative": 3,
         "total": 11
-      },
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 11
       }
     },
     "2026-W51": {
       "talarico": {
-        "positive": 1,
+        "positive": 0,
         "negative": 2,
-        "total": 27
+        "total": 26
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 27
+        "total": 24
       },
       "paxton": {
         "positive": 0,
@@ -2005,7 +2010,7 @@
       "both": {
         "positive": 2,
         "negative": 0,
-        "total": 3
+        "total": 2
       }
     }
   }
