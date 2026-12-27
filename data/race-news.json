@@ -1,21 +1,9 @@
 {
-  "fetchedAt": "2026-12-27T17:58:23.759Z",
-  "count": 21,
+  "fetchedAt": "2026-12-27T22:05:24.779Z",
+  "count": 22,
   "feedsChecked": 8,
-  "itemsScanned": 90,
+  "itemsScanned": 88,
   "items": [
-    {
-      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 00:05:09 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "cornyn"
-      ]
-    },
     {
       "title": "Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits",
       "link": "https://feeds.texastribune.org/link/16799/17576231/texas-attorney-general-ken-paxton-settlements-roblox-gm",
@@ -37,6 +25,17 @@
       "matchedKeywords": [
         "talarico",
         "james talarico"
+      ]
+    },
+    {
+      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End. - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVd2ZFhZTjZQb0xkZTdxV3NsTWs1ajJzV3BoU3BPekduRHNxTDNDQXpFOE9WSnB3YVlGYk50WlhYSzViMnhFQkkzZy1DN0RwNXFzY2RaWVJpN2FfaXl2UVRzNVFiSldaQnF0dUVGTnBwcHFnZTktSGNKM2VOTjRHdEdQbF9MTjIzYUhDZ3VjNWdpNjVUOWZsbDFMT3ZDRU00MjBFemJJc3d5YkpiOGZfbFY5QUpZNW8?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 21:03:31 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
       ]
     },
     {
@@ -169,13 +168,23 @@
       ]
     },
     {
-      "title": "Inside Texas Politics - newswest9.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZThRWEZlUVlfTmlaNDdwWUJ4azFvbnlLczdnODN2aUc3RmVlQl9rZ19uUW1WYUZPdHFkbnRUVlUyUHBOWVU3OHd5S3pTQXUtbkNTbjhHaWM5WFJzSUdPdk9zZmdhd3l6M2VNVDd1UXpFM3NHRFk2YU02ZUtRaVV4Yi11OW10QUhXUFllQ2hiZnVpYXRVYUhOMVV2SDFMajhOSnFCVWZRUWhGRTNWd1RvZw?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 13:03:44 GMT",
+      "title": "Inside Texas Politics - myfoxzone.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlRxT2hZd1Z4NUpMeFNqVzNlZmN4VUVGRmtkdkhHUXRMVFVOYV96U1llMUxOb0Zmc2Z4VjU1MzRHMkUzQmw5cEJoMUt2Z3I2RldxUnBZQ3dIMXI3S01HQ05EVGxJTUYyVnRSejNEbllEM0RkaXhNRkFSTmFaa0hUVk9NUjZFTDJQUTZRb3ViVkFCWGE3T3BuWk0xZHZ4MXpKLWZ1bXU3WXM5N3hsQm02VQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 20:17:13 GMT",
       "feedSource": "google-news-texas",
       "raceScore": 5,
       "matchedKeywords": [
         "texas politics"
+      ]
+    },
+    {
+      "title": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’ - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXliYk1ISHl2cnBtZEpRZDdYaTRXZXVXMGx4QjNUVFpwbzBqYjY0aEZnLXZPREhTZ1Y0MmRSSWRwMmRid29sNklodjBGd3ZoRFE4SElQWWw4SFVLZEYxTFZkbWpmYU5iN01DZE1yWTNrVXk0emNtS1VkWGtjdDdCeC05TlNQNkV5UlllNHRlalRKZFFtaGpONVJsUnBPOUQyV0dxalZ4ZmNJX0Q4djJGRzFUbFktbVlWVGc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 19:58:41 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
       ]
     },
     {
