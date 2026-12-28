@@ -1,9 +1,47 @@
 {
-  "analyzedAt": "2026-12-27T20:54:02.098Z",
-  "newsFetchedAt": "2026-12-27T17:58:23.759Z",
+  "analyzedAt": "2026-12-28T00:46:55.182Z",
+  "newsFetchedAt": "2026-12-27T22:05:24.779Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 2,
   "stories": [
+    {
+      "title": "Inside Texas Politics - myfoxzone.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlRxT2hZd1Z4NUpMeFNqVzNlZmN4VUVGRmtkdkhHUXRMVFVOYV96U1llMUxOb0Zmc2Z4VjU1MzRHMkUzQmw5cEJoMUt2Z3I2RldxUnBZQ3dIMXI3S01HQ05EVGxJTUYyVnRSejNEbllEM0RkaXhNRkFSTmFaa0hUVk9NUjZFTDJQUTZRb3ViVkFCWGE3T3BuWk0xZHZ4MXpKLWZ1bXU3WXM5N3hsQm02VQ?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 20:17:13 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico’s Church Scrubs ‘King’ And ‘Lord’ Jesus From Christmas Hymns For ‘Inclusive Language’ - The Daily Wire",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObXliYk1ISHl2cnBtZEpRZDdYaTRXZXVXMGx4QjNUVFpwbzBqYjY0aEZnLXZPREhTZ1Y0MmRSSWRwMmRid29sNklodjBGd3ZoRFE4SElQWWw4SFVLZEYxTFZkbWpmYU5iN01DZE1yWTNrVXk0emNtS1VkWGtjdDdCeC05TlNQNkV5UlllNHRlalRKZFFtaGpONVJsUnBPOUQyV0dxalZ4ZmNJX0Q4djJGRzFUbFktbVlWVGc?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 19:58:41 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senator-Elect James Talarico's Austin Church Removes 'King' and 'Lord' From Christmas Eve Hymns - International Business Times UK",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHpLd2RsVTVzY0tQTWt3dTYwR05SX3JPOThXRHFkb1VSU3ZBYmE1T1pnd0VteEJEcnZ5c0swSmktSDVYTVAxRHozdW5fSnlfTHdGMDZtdnE5blJzaUQtZ0JuWE9TbXVfRW42SVh3cGxDWjBVUmJnM3V0ZjVWLWJUQ19iUHNITGlHeWVhVkVycExLSUowWEVLX0dQUG9xMVBWaFBBSkRtYkl1TlJ4QmVZbF9XOVREWWtxeUpJYUtn?oc=5",
@@ -1928,62 +1966,24 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - myfoxzone.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDU3c1haeTRXMjB0bWlYeGNJUHRRVzhpR1FTQlNyTFh3aVRsWFgwLS1vN01YR2tnWDZya1p1azJPRU1kWUtWekJrazBHeEdyamNlaDZROXNkLUdDVXJFS2VBOWNjYmlkdnhtc0o4dkh3TmFNLWlWWEJmZlZrMXRaWHR4LTB4UmlDbjNtOWdtSktMbjFNc3d6bEM5Y3B2OWZna19LNDJFOGhOSHVvaWEyaQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 17:09:34 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - newswest9.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa0szaVJEaUFkOWRGY1VVa2tYNjZNXy1KV1lUdFJNRmFPeXlIWEwteG1aM0Z6ZEtyX2JpQUpCQmlERmx3UzdBX05FQjd0cVRWcUNyVXNpLXV6QldxeWRjM2RHWGRkQXRrQUhfWkc1cVJxclIxRTVxNjRrcWlDbGpESmg3S3BOcWFMM0VQcHNRbE0wS21FUHhJa3pVR1dJQ1cxQ1BnNGhhMmpRN1ZsVVhUUQ?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 13:04:02 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 14
+      },
       "talarico": {
         "positive": 0,
         "negative": 1,
-        "total": 7
+        "total": 8
       },
       "both": {
         "positive": 0,
         "negative": 0,
         "total": 2
-      },
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 13
       },
       "paxton": {
         "positive": 1,
@@ -2000,7 +2000,7 @@
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 24
+        "total": 22
       },
       "paxton": {
         "positive": 0,
