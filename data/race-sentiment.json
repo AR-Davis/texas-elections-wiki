@@ -1,9 +1,48 @@
 {
-  "analyzedAt": "2026-12-28T07:52:31.943Z",
-  "newsFetchedAt": "2026-12-27T22:05:24.779Z",
+  "analyzedAt": "2026-12-28T18:46:55.117Z",
+  "newsFetchedAt": "2026-12-28T10:12:47.085Z",
   "totalAnalyzed": 100,
   "newThisRun": 2,
   "stories": [
+    {
+      "title": "Texas Senator-Elect James Talarico's Austin Church Removes 'King' and 'Lord' From Christmas Eve Hymns - inkl",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSC1PZlpUenl2N1ozVUtFcVJBdGNVVWhwaHVobTJLN0NFYkNDejdtODN5dXRyZmljSXAtQTNvTGtVZFpoRTR6YlNDNFdrSFNUYmN2dVNqMXgyN19TVHdQWkR0ZFdVZTFnUGlxTVJjenFFZGJaaF96dHUtc1dHZmh3d0NjYjRiaTdmSGV1YW5ObERLMmY3ZFNraENYMHVrSldCZmpYOURpU19Wa01YVHlmczVhelA5Vng0MFFfX2tHdw?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 14:25:55 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: After Plano voters said no, where will the Dallas Stars go? - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPS1FiZHpMZjdLMnBrMUlUalF1aHRvUXpGd016R21fLUc3ai12bmF5T2RTb3Z5d3p5c0kzTUxEcmpIQi1ZQ0s1ekt0NXQwamJmVk5GMUxaQUlhNWNwRW1ndGR3ZnpSeGNqQl8yVkFzS1dUZ25lMG1nczZwQXVEdFVrMlFzV3pQekdpZVVfa1M0UG5QeE5SZnIxck5NTThMNVdKYXd5dmJpNHk0VXpEZFJsZ3ZTajhGMXRkVDNUYk5GZ3JWR2JBeTIxOUZ3WF9zdFBaV2hONC1CQTU4OFlhZGptOVVMR0IxZmxiUks1NHRqTG9CVzBpR2NIWk54M0FMYkxSNmdkckZVcU00SXJ3ZTdN?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 04:28:07 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Inside Texas Politics - myfoxzone.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlRxT2hZd1Z4NUpMeFNqVzNlZmN4VUVGRmtkdkhHUXRMVFVOYV96U1llMUxOb0Zmc2Z4VjU1MzRHMkUzQmw5cEJoMUt2Z3I2RldxUnBZQ3dIMXI3S01HQ05EVGxJTUYyVnRSejNEbllEM0RkaXhNRkFSTmFaa0hUVk9NUjZFTDJQUTZRb3ViVkFCWGE3T3BuWk0xZHZ4MXpKLWZ1bXU3WXM5N3hsQm02VQ?oc=5",
@@ -1927,58 +1966,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXQ1Vk0zbm1kazRrX2Vac2ttSW9KRXE5X3prQWZBOU0wbkFHd3VBSy1Wd2RrMWxRNnV3MGloeFJLaHRhc2lIMWpSdWduaTduczVrUC1fa0xpYk5xTGtBajdzNWNTa3ZnTzFYNzc2UjBHVVU0LWZlUWY4VjhEUXRBRi15Y2xGX0gtOFpnNTVSb0FqZjkxVHdyODBEWFpFQUxJUWtZUlBJSl9tZw?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 15:03:02 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Inside Texas Politics: Texas Republicans want to stop infighting and lay off the word 'RINO' - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWS1XYTA5d1hqNzhWaUx5SXBVbGlyQktRZHpZOEo5MXJHTG1mTDczRGtfZHcyekl3SkRkNTk0WDhmdGtJQUF2Ny0xVVlFaUZ4N3d6dFU0cnRyZ2s5c1NXVEQxcm5vNkppQkVtNTk2Z2lEaXppYUVTNjNSbW90a2tHd0tKN3d5X3pXTkc2TmNtTElJc3k3WjEtY2FhRUtjRDR1ZlNNM1JXYXZFdVBfM2Nvb3psTFo3SEkzZnQycHNfYVVuWVBHVEx2dHM2a0pzWE93bzktWlNtQlA?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 04:21:06 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 8,
-      "matchedKeywords": [
-        "texas politics",
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
-      "general": {
-        "positive": 0,
-        "negative": 1,
-        "total": 14
-      },
       "talarico": {
         "positive": 0,
         "negative": 1,
-        "total": 8
+        "total": 9
+      },
+      "general": {
+        "positive": 0,
+        "negative": 1,
+        "total": 15
       },
       "both": {
         "positive": 0,
@@ -2000,7 +2000,7 @@
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 22
+        "total": 20
       },
       "paxton": {
         "positive": 0,
