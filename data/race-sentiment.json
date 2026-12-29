@@ -1,9 +1,105 @@
 {
-  "analyzedAt": "2026-12-29T17:47:58.058Z",
-  "newsFetchedAt": "2026-12-29T12:12:32.732Z",
+  "analyzedAt": "2026-12-29T23:17:00.574Z",
+  "newsFetchedAt": "2026-12-29T20:20:10.063Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Here's when James Talarico will be sworn in as a U.S. Senator - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhHM2FBNlZhNUVSLUV6RGNQUXdERTJyVkhMX2d5WHRob3JzYnNVV2ZOQmtJbEZtSEdROHE3Q3c0Skd1MkhzM0xxbWNWdlI2OGJQNmhicnliRXJFdDNVNThXd1daRURRbDFRckZUZGdVdW83UkdCWjdfWlFkbFczQnJLODczZ18x?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 16:24:29 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "These 6 Republicans could shape Texas politics in 2027 - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGIzUUNySnM5YXhTOWFOY0pIQlFVeGRVN0JyR0kxU3FDTUEydXRmbnZLejlHSVVINTJCTFVicWhRbXJwMkhuWW5qRHRrT1BqU2dkOXI4dkFCTTg4NjlQUk1MT09zWkdnQVZhZ1NnN3JKRFRxNTFuRUpxam9yUzdYcFRPSG9Rakh2M0kzbXhlbF83cmt0dGJwNGFxb3BXUUc0SU9QN3FGZEJaVGFUQXcxQnZOZw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 10:19:29 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Republicans in Texas Senate Debate the Future: Bipartisanship or Blockade? - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVdObWNPVENRQTdQcEdscEY1dldnd1J3cURBNDc3ZkZzUHJETXBzbmpJdjFVbF93NDhQUnlodFZTNFVKUDBTTXpmREdzTVI1dGQ5WmpYVGtscXpZS1JvTjJCZUVmRmw5QUJLT013djZ2LTdpRGdnbE9oU040WGN3anVNR3JVdExuZlE?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 10:02:04 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas senate"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Did Talarico's church remove mentions of Jesus as 'King' and 'Lord' from hymns? - Snopes",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3MzdrbENoVXQyT0NFemJYVEg3Sk9tQ203My1mbXhJeUpGcU5fY2xmRGFNckxqY3dXVmpwcEZGVnhNX1o4VzRBUE5TcDZhZW0zMno2UUxfem9GdU41eHZtT0tvdl82Z203eU1WSHVRU2pxcGJuSVNpaHln?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 17:48:01 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Five Things to Watch as Texas Politics Enters a New Era in 2027 - NewsBreak: Local News &amp; Alerts",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSms5dVBzTnhQMkJaajZTd2E4aWVuaDFDWnl2RkFjM1cyc1FvVmMyRGJFT2hMMmt4cXFKcXlHNE5RVi1PTGRmWnZWeEJLc3dxZVhaLWpaa0xDMTFrWE04Q0lrX2VKUlIxWmM0MmEwa1FpNGJxZUF0ekpxRV9sTEp3a3VJdE5RdmtyQ2hLdXFjUnlVMlR4S0NXTS03ZmV4aGhmWHVKUmp0VmtjM2Y5LWFlbVdOdjdDQQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 16:30:11 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Senators Cruz and Talarico, congressional delegation split on Trump strikes against Cuba - Just The News",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOWh1SS1WeGRnM2tyelBOTWJzdjMtUWRmVDhMc0tiNjdrN1R6bVUwaVJlSXJjLTJFUkhNRWxDMGRVSjZiNVpOdEd5RGJYejdScUlkTUNWQzIzaF9XYl90bE9GNnZVSmY2cjVjS3Z2VkxpR0R1Tm83N29RaVdwSEJYc2hXUm8zWXpjTDVjQmg1enJhUG9iTWJtTWtOeXAyeUwxSWJSSDZRV0ZZQ2w0RVp1Wmg4YjZBUQ?oc=5",
@@ -1860,103 +1956,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Republican pushes to end data center tax breaks worth $6.6B - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNkpwWl9aYmUwQXlSdm0wcjNydHFybTNYbzltdzdDbjFJYzVmZm5HYkU3ZjZjc1E4TmJLdm03V254SUFRdFRPQ2FqdzZneXp1VzJEeURyUXNUczJ1OXllSzFwWTRiY1I1c2xXbnp5MW04QmR1QnJ1QS11VG44VWZIUUoyc0FzeDlydXl4M1hheU9SbHBPZzRVcGFoVFFRVTEwSnVHSWZzbw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:03:16 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Hypocrite James Talarico Supports Immigrant Children But Opposes Unborn Children - LifeNews.com",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNmp5UmVqN1dyNXZ0MnZJWmh4NmhXY3IzLVpKWUJCUmI4Nng3NThvZ1QwNkdXb2FhOTFrczBPX3liMWZNb21aM0JUR24zSi1QM3NCNk1MT0ZfNVVyR05Ma05IbEhNZ0dGU1hSZWl3ZDNMcGNIVlhZSEtLOFFfQUJyT0RnUmM0RVpoYzJqdUt5RlpTam9BV2RxaHNOV1djbl83RVc0U2xNaUpkcEs1OE42Y2NnMmpWZG5f?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 14:39:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico Heads To Washington As Girlfriend Cashes In On Political Connections - The Daily Wire",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQldOc1p0QzcxemhBeUpfRGN6dG9ZTjA0MlM2cFRyMFhTSE1XUTg1cmRRcjExQVNfVHBzNFVZWEFzVHRWeG03Z3NhMkxqZURZaG1BQ0E2Q3NldzkzZFhPa3Z2N3VqN3JSb3RrRnZMMzI0OWJKRUNFck55a0IwMTdUN3Qzbm9NRU5ZU2pzcGNBdEh5dw?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 11:13:51 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Former KRBC political reporter reflects on changes in Texas politics, importance of journalism - BigCountryHomepage.com",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYWVrX0R3N3NYY1piSmVJenhsVlVnSi14QWFOTUFqWXRlSVRPNDVEaGVYMjNMMXNYV2VnbTV3cnpqMW1BVWY4d2ZlVXJrWUlyRW12enR0R1F4YWNYMGRSQ252Q2UwQVh5S3hsaVNtS3d6Qzc0ZHl6YVp6SEZ5MUVJOEpqMFlXWURhcDBIUlFkV19RT1VIa0t0RUNuMkprV25PZk1CeHVCdmRXbXE4VnJLUm5aMU8xVWxOUDdFWjl4VTBaSXpoeFJGN0dZRXJiTjk1NlJBOVdqTFR0NGNpdzNhSmM0akvSAeoBQVVfeXFMT1VNcWV3WkdwMkxBNjczQUhpMWphUnhuT3ZzXzZ6a3ZncmZUYVN4OVhhcm1VRTlKLXp0YXJSLWMzTUtUVDdxdmNTVE9BQUZDRnFnOV9YYWZlOVowc2xrRWYyVXVnallhNkZiOFBlMHlUR3pWeU5lTzdlclN0NDVxdmdIaEtTUUdNVjY4ZlVfdUdPX204c2FwYkFKMXFRVm5sNEE3RXM3ZDl0azlvd01NcHI5QWlHT21sUlF6SXFZc2dWR1JSTzVPekppMXljWE5GTzhsNkh1bWZ2ZVluQUNoOWxkMF9RY2RPbGh3?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 23:03:53 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Democratic U.S. Senate candidate James Talarico rolled up his sleeves and made tamales during a campaign stop in El Paso. - The Daily News | Texas' Oldest Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOVzVfYUEwenZfOGhvVC1Oa3JOYVptd1BNa0FYa3RaaFhocE1kSHUxZ1VFcHkyTnJTRlVzNXlUcVAzTzJMRVdnZVRGM0M1ZW9yTXVwU1RPRkpFOTZ5VDh1N0pkcldvR0xVR1hkY2ZLNHBja0hINkoyYlQ2Ul9nbThhQldNeTZFT0ktekwzVHNHYjBlR0pfZGJ6TW40NWthWHItbF9Ob3dubV80TnlTcWh6bmlONm1Lc1pPanNCRGc3NXJfSEVic2ZjZ3BINGdyZDNtazRQQWdqTjRJaTVaSjRFUFplekl5YnpTdlBqbHc1R3Q4SkI5ZEVOT1FHQm1BQUp4LTRKQzYyX3JGT2ZOakRlZ09R?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 18:31:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1964,12 +1963,12 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 19
+        "total": 21
       },
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 21
+        "total": 24
       },
       "both": {
         "positive": 0,
@@ -1986,12 +1985,12 @@
       "talarico": {
         "positive": 0,
         "negative": 2,
-        "total": 15
+        "total": 12
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 20
+        "total": 18
       },
       "paxton": {
         "positive": 0,
