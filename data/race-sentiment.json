@@ -1,9 +1,90 @@
 {
-  "analyzedAt": "2026-12-29T02:14:59.161Z",
-  "newsFetchedAt": "2026-12-28T21:01:14.561Z",
+  "analyzedAt": "2026-12-29T09:53:58.642Z",
+  "newsFetchedAt": "2026-12-29T03:55:32.650Z",
   "totalAnalyzed": 100,
-  "newThisRun": 10,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "Texas 2026 live primary election results: Cornyn and Paxton headed to runoff, Talarico advances - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaDdzclZQZjY4dW9wTl93S3JKZ2ZsbUlnTDBnNVlKb0p3SU0zRXI2V2Z3QjJJYmNKc1pzUFhlTjdURnIxelRSYVJEeHJITzRkZUxvdDdTR0F3NW1lNks0M1RaRWduUDEyOF9UbWVlcmhtejRDUU8zYzVraFdZRkJ1WDExSDU5SElJazdsVllLdEFNd9IBlwFBVV95cUxPQlR3VjMwVnBZQW5FVEowci1LbTFoelgxYk1NQTRWaFRrTm5Wd0pKU0x4Y1gzN25TNGpCSDRuX25MZWtfZEJmcnFtN0xDRFRMTXduMXpLV1NHaU5hZzN2ekhDREJXc3FZaEJVOTZMcmVTSG1TV3o3QXJaREtreVBtelVWYzVSSV9HdFFmbXpOMlkyMFJ5TkIw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 01:24:02 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "paxton",
+        "cornyn"
+      ],
+      "candidate": "both",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico opposes Cuba strikes as Texas lawmakers respond - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdlZPNktTaTF4UXIyVUtzOFQzNlh5cnp5eWctekpWOHRQWDZIczRxVTB5R3ZvTVVCRGNhdTV2eXBEd1otUVR4dHpSRmRicHJTc0ZPOEpodXFCMkZ3RnFuSjY0NVJFNUFmZm1EYXozem1sTV84aHY2d0xIeDdQam9paDhHOTdHcllvaDlicUFaV1A5bXBxMGNVc2lKZ3Fway1OVEh0MS1RVzIxeFQwN2pRNXFpa1JvWDVESlQwT0NB?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 20:27:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico attacked over gender-neutral carols at a service he didn’t even go to - PinkNews",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTzh4MWFaTWI0VUg4WnRzRjE0U2lIVXBERWxkdGlkdG9fbXhVdENhYkxkU3BnUEpvUHh6cWJsTWtNemRfZDJkZDFoMml3TXg5NThIdHhCOEtvc2hiaXM3M1hTQmtNWEFBNVZGdUh4dDE0VmVBcms1RzhJWTVuNTBWVkFn?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 21:58:40 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico - Britannica",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9IREhFWWRfcWpQYk8zNnhxeU9jcWRrVzIxWlJfZXpFU2E2aU5qMDI2RE9rTTh0b1RYZEthRWZySHFrdEtXSThJZ1ZROU5aM3k0bVZTTHRXa1owbW83clF0MA?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico opposes Cuba strikes as Texas lawmakers respond - Corpus Christi Caller-Times",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdEJIaXRsYlJ4LTU2bDRqSnVGZVpTSlhHV21XZ2xXUHV3YlNPWlc3RjMza2NodXFDTmRDWWtuRTc4N1gtTU5tTzd1QWM3Xy16UzRFYTFFNDNDRkJDQW5FcE1Xc2wzLWZ6ajNoaXhHZG01clRndjR0VmU0RzdVdkk3OGRDRVMzMUlyaEZveWt2WEsxcGxtWFZPd05BdTFWWVV2ZXV3NVJoVGRub1luTTh5TmxwdVZYdGE2TkRJ?oc=5",
@@ -1880,95 +1961,19 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrat Talarico meets with Pope Leo - KOKI FOX 23",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaUZSbGdYcFVaSFRCNjV2b2ZoRWstQ3RIUmxfdEVMWjdLdktfdUFnRHpYUVlHejdPNmdGbzJucl9wSHNMRHhKbjhJeE43T0YwR0drZVBTaVdhNThFdEFsZENRN2JCUnpfcUFmdnhUVTMzTUM3T3d2WFllaFk2ZUNlSUUzU2hnLTdYZFcwcnlsS2dLblF6QVljNUU2UFJzNnJmVHhUMnVVazkxQ0tHMko5bUoyWlA?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 07:31:50 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "talarico",
-        "texas democrat"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico flips Texas Senate seat, ending Democrats' statewide drought - The National News Desk",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQc3daa3pkWTV2Z2tmdmhwRTdjZlJFNzZ4aEEybXpYZllrM2VjMFBTaUM4ZU9EZTg3T1dzMl96MGhlVGdKd0ZBZjVWODZ6RXpYZUswWXN2MHBCNjhFYjRvRnR3a0kzVlM4ay15WTB0eXkwY1IzWVlzNUlxN1Z5UURFRkNYa3RKUnNsSzU2VzVGTk4tdUk2R21HQVN2S3VQaTZaVFZyWlVzMEw3ODViVnVaQWxacUNsMkwyTlhoVUh5QTYyc19NeHZTeEotOEp3NkVneUswQkc5Q2RpZDl1MGw1OXpwdVk2ZEp6RnFOX0l5WU5NMG4wd2s1UWpoTmgzZXBJQVJaa2YxQzVQZWd2aThFVkZtdzFndUM2SVN4SDVHdGliaWpqUnNiU1QzR2F5c0lINW5JYTNxRExmX2RBSjEyVlZ6X3ZMc2tBcWEzbXE2TUIwVUJtWmc?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 02:27:49 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 17,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico",
-        "texas senate"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton’s 12 years as Texas AG: legal victories, scandals and a Senate loss - Dallas News",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPakZZMVhkSFZmaENodVY2RDI5eG9CT0VtbmZaQ0s1eEpDMTgzUWVLUHBKd3VyalhrQkJaa3BtNVVsVGtUaTlZaU43RFhlRUp3RHZXZ0V1R18yRG9xM2FrQnV3VWgtemhsQ3dfR1ZMcmRsUW5uVHBGeHRPckUzRi1NRkkxOFlMaUNrenl2TmtyWmM5Yl9jcVRSU1hDZW9oUnkwdjdtbEdWeExXdGluaWFDLTFB?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 10:12:35 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 13,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen.-Elect James Talarico Meets Pope Leo XIV At Vatican, Invites Him To Texas: ‘Highest Honor’ - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaVFyZWR2U0VWMXBjNkhhbElEMUgwMTl3NXBTOG50Y0RhMzVwWm9UTVE1TjkzZHQ3RUc3OV80ZGswWjQ5UVN4R2FhdWhZei1KOE9GTVQ4YXExeXJZclNRSXJQUWhNcDM2ZmQ2RlM2MGduQXRtZlEzeHFDcS1ReXdIU1luRWc5MUF2MUxvaG9VWHZSLWtmOElHYjMwQVgxNGxVMUNpU3U3SGhGdW5mbnJmNVdiaE1PbDczTTRlNTF3WVhxbFZ6YXluSm5SSDJiTkVKaHhXZGZwV2VpZERWZlVUcGxDUQ?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 00:15:59 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2026-W52": {
-      "talarico": {
+      "both": {
         "positive": 0,
+        "negative": 0,
+        "total": 3
+      },
+      "talarico": {
+        "positive": 1,
         "negative": 1,
-        "total": 13
+        "total": 16
       },
       "paxton": {
         "positive": 1,
@@ -1979,18 +1984,13 @@
         "positive": 0,
         "negative": 1,
         "total": 20
-      },
-      "both": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     },
     "2026-W51": {
       "talarico": {
         "positive": 0,
         "negative": 2,
-        "total": 20
+        "total": 17
       },
       "general": {
         "positive": 1,
@@ -1999,8 +1999,8 @@
       },
       "paxton": {
         "positive": 0,
-        "negative": 5,
-        "total": 12
+        "negative": 4,
+        "total": 11
       },
       "both": {
         "positive": 1,
