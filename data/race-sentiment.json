@@ -1,9 +1,167 @@
 {
-  "analyzedAt": "2026-12-29T23:17:00.574Z",
-  "newsFetchedAt": "2026-12-29T20:20:10.063Z",
+  "analyzedAt": "2026-12-30T03:40:01.176Z",
+  "newsFetchedAt": "2026-12-30T01:28:59.193Z",
   "totalAnalyzed": 100,
-  "newThisRun": 5,
+  "newThisRun": 8,
   "stories": [
+    {
+      "title": "James Talarico to serve on Senate committees addressing ICE, military and banking policy",
+      "link": "https://feeds.texastribune.org/link/16799/17578511/texas-james-talarico-senate-committee-assignments",
+      "pubDate": "Tue, 29 Dec 2026 22:01:54 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico named to 4 Senate committees. What it means for Texas - Corpus Christi Caller-Times",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb0NiU1dZTHJsZHJtOElsOFZEaDFHTENia3p3UU9wNkYzaFhXT3FsclhLM3dzdUlYaEY1cXVhakRfVHZyZWtEc1huR3NRTmFpaGhSMFpab2U3amhDak42S1JianZnVy1yU0hnN0R4ZDB4MUxHNXV3Vk1OaW9YeXV0bF81Q19nX2h4SnI4Rk5XLTdVQXNJTnlualM0NWh1Rm1rWHRTaC02NlY?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:12:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico named to key Senate committees - Dallas News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHVGX0dlZVVfNXJGSUpfeGU0NW5xdEM3UVZNLUk4Q3Niay1nVVJVOXk2ME54cnd0dnBBSnRhTmZiZlNkR1d0bDViR0pLRnZ4RXpxU1hId2o4OEFJNG5zRXF3VXdadHoxZ1Juc2FkRTRsRXZXQmV2WHBxczNoTndwZEdTdVpmUVRxRGpVeUx3OHl5SWlvQ3BJQ3MzaVlIOWdlUnMtaVZpQQ?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 21:52:18 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico to serve on Senate committees addressing ICE, military and banking policy - Denton Record-Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTVB5VFluWjdYMG9MVzN5TWdobTV6WjJleUZGQjBNVV9kSzBTOFpFbFVjZXFhT2VXaHNRZGhDV1pHSjAtOTQ2UEFnaUMzRjZYbDk0cnJhYnQwRkdjclpvUlhjSDFHSDdYeDZuSW9mVDlydkJuR0JzSUF6YWZqLXhHenRLQ2ctaU5BczRzWGpkd1N4bmpDOHVRTUZ4Y01kM2l0WEc4V05aVkZFSk0zZ3kzdzVQaUVwRjFqakdUTkk4cUlsbDZ5WVhHZjZrZGdNMW5qaTJnS25XenlGUEM2VU1OYko1QVI0bXB5R2JkVGhsSlM1cXRZLWdVSTZ2eFdrZw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 00:49:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico lands key US Senate committees ahead of swearing-in - Yahoo News Canada",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55WHRXNWt6T1pzSlVMa24yWnhYLS0xZFJ5SE1RUTctZTFWNVVLcTlDNU5lckVGWXNrTk9YUjRuWHN5WG9VLUJHXzVBSGFSSGhkUWh4eFUtdVNQZWFNS3kyYTgyXy1yc05mN1pReWdIZHdkNFV0dGUw?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 20:58:43 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico pledges to target costs, ‘endless wars,’ DHS oversight in new Senate committee roles - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOXI4Z1Q1UUFDbmhYMXZYQWN1OHhzUWNfNUNlbGVDQUs2TkRwNjNOWnBBX1hMTk5maG9wc2ViX1l5U0hSZlFOa2xvUHIzLUVOTGtGT0QxNVFYX2VSbUVXaFZIQWNIbUNGVWo1cG1vMmt6M2dYWVVZYTd5NjBINWFtNlV4bGxvbVI5WUJKNllBZkhGQ0I4ZV9PTjJzQUs5OThpVWg0TlFPRzBhYi1XZGJLZTRiSmZ1TjN1dlN3ZVgxVVNTd9IBxwFBVV95cUxNaEFuejY3QWpZb0JqeVFCM1dZRF9mU0dfN2FLVHp4REpIanJtNGRjWW5Ca2JFeUdzQlVldnFVMjc5S3c2QmJVLTd5eEVqYnl4aGtzb3V1MTZLMGZaSzJxR211NEdhaDZQbndPeXNHelE1M3ZkdjdGTWtrTjhfcGpJUnhRbDRnLW1PYWVYNGo0ZFBTUGQ3UHVFSW9qS1NhalV0WnM0LW56UEc5cktYdXdMVVpHSmNiVDFRSHBIMktSY0dyYktQRFE4?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 23:00:12 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico lands 4 Senate committees. What it means for West Texas - Lubbock Avalanche-Journal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdkVwSXlHbUtuTEdvTUdwb2FFU2ZSSXhVaXNwS3FaZW9kNXEyVUt2ZWsyZ3BUMEpLMWlldmdzVjNma2xQUlF1QUhlT2psYXJwWkNRNy1ESmVSdXplRE9rX2RDM2hhMXNfVlA3bGtPakI0Nm8zWHFteks5amh3ckVJN3JpNXhDQzMwbFlIZ3dKamZjd0FrTVE3b3EyLS1hU29Oa2kyMEVTNlJyU0hjR2NGUnhFbVVXOVpN?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:55:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "National security, banking among Talarico’s Senate assignments - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcjlRYzRsT05MQW0yT0FQYW1xQXEweGhfWTg1UFRpY0JXRjB2QXN6YllUOHpqMXpSbHhSOVJ3R0lqTDhwOVNQVzJlT01ISnA2M20xVUs2UDQ2NDNDeHB2UHM3dUc2UjdsQ3JMWXlSYXhMMlZJb202Y3RheHZMazFCMldsUU5ySDBOZko0TDFZclRrY1ZG?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:01:54 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Here's when James Talarico will be sworn in as a U.S. Senator - CBS News",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONFhHM2FBNlZhNUVSLUV6RGNQUXdERTJyVkhMX2d5WHRob3JzYnNVV2ZOQmtJbEZtSEdROHE3Q3c0Skd1MkhzM0xxbWNWdlI2OGJQNmhicnliRXJFdDNVNThXd1daRURRbDFRckZUZGdVdW83UkdCWjdfWlFkbFczQnJLODczZ18x?oc=5",
@@ -1799,163 +1957,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Senate Election Results: Live Map of the 2026 Election - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UMFFBbzdKOXBseEd0TGY3RER5Q3d0N2NTNlN1bm5YZFN0dzVkOFpORE1sb3c2a0s3ajVDclNyaHJzME5jdExBX3hwenViU3FiTGtlTg?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 23:45:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "senate election"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Pope Leo’s Hometown Cardinal Echoes Talarico: Holy Family Were Refugees - Letters from Leo",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTC1MRU16WnVWQVZLeDNOQzFkS0JkTnJtdG03Z2E3QkFXSFd1Mmttb2kwd3l2eXF6eURwZjhIV2dsTlVyQk4waU1NYWZjUmdJaHE3QnRHZ1lPejFRd0xsTkxFZUNjclh2XzlILXdXMlA0T3hkdkNlWkR3M0E4Ml9tTzJ0cEw4ajE4NnV4cU9EQlBMd3BNWTcxdlBoLXVENVdXUkNkaExvSmY?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 01:19:31 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Republican files bizarre bill to stop AI from getting married or owning a home - Daily Mail",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcEhhS0ZEcjFuVWZjZEdkZG43QXNaU0tqU2FnbGVVTEdXMnJpc1VvN2NFbTFnUzZEcml4b2xUdDg2c1BaSGRBT1NyWktmV3dUT3NxUFdKN1pLSDhiWXhHTTN3SF9yRkJkcTdxb3hhNVk2TkZNUDBtSnlOZXV2dGZ5UVVWYklwTEU4OW5lRDVqTWh5ZmxKMFZqZ24tVjM?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 01:10:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Ken Paxton dismisses lawsuit targeting Harris County’s immigrant legal aid program - Houston Public Media",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYjh6aXRUQVIyeTVMMjVqNnN3WDlmOWpBbUJoRzZGeWYtSC01SGpRekF2dXlySnhXNDZkRjdTeU5XTVZZRERuZXU2TkotQzIxSWJLWldDNGNQUWhqY2FaeUdrdUVqMkR2QUx0M1dQQnpwQjVIWFVWVTF6LWF2Y3BJQk0zMldfc0FlY2tGYzEzdTJBemN6TDZwNWlUQ0Y3dHFfenpXbVhHTWQtNkdlT2dNc0JLOG01T3VMVEJCamdGeXBkZ2UyR1M0WjNXY2pBRHJOVmJlVjBQRnVRLWIzVmpjSk5vRS1vWXpfa1ZtNmRCb1hCTXRfSTFWY3hld2xPMUZOd0HSAYoCQVVfeXFMTWJaYXFyX2NNNi1CUEFtRHlJNHlITUF5YmhCTl84d2hYb01xQ1M5Vmp1MGtzaDRpMkswZ2JpQXRrTDJITDU3TThXZzRZR0piZmllUE14emt4dU5vVGxDeTNJamVwSEdGSFg3YV81RDI5OFRfbC1TOFV1aTVnZFZUWUpLUUE3eTZCZFR4QmZBRzN6eTNLaVR5UlVTc1UycWJMZHJ6RExEcElYbDBZNjlXekhmWG9hQlRoNUFRS0dVOVVqelNEeTM3Ry1PZlpvX1dudXhDN3hrMzBTR0JPS1l2TGhfV01XN3k3MV9qbkswTkotWnIwQlZmZGZyOEhSU2tpOVNZWjNuanc5cXc?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 19:28:12 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 16,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "harris county"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Who’s leading Texas’ U.S. Senate race? Tracking Paxton vs. Talarico polls - WOAI",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQemJkNXJzVXJRUmhrN0RyR1E3ZHhXemZqYTRoSDdydDM0VjRWOGFqZ3BpM3M4WHdlaVpyUGtPR1YyR3k3NHg5aWJHSUtJaDZvYTBoUzhOa0gyV05TSXd1XzBuV183RDF0Rm1SY0k4MHRNbXhhMkw0T0Z1ZWtweDQ5eVNlbklrZFMwazdQSUdPdm5Bc3ZlRDVOSVY3bUxSZkFEdjlpcHFsM0dmMUsyQTJ2TWYzWkVjcGsxaURHdTFVRVN2NmUtYzVTN0UzRTI5SUgwSkJxWWhGMUNhcEo0dk1KcThWc2p5OTBqSmlpYWloTU9pX3oxWGpVS29PdGRyRlE?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 07:34:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "talarico",
-        "paxton",
-        "senate race"
-      ],
-      "candidate": "both",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Harris County immigrant legal aid program can resume after Paxton drops lawsuit - Houston Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdjE1MlhLTi1iMGdXdVFiN29zc3pXdUZ6dlRZWXE0Rmt6RDdRTkVkTGtFbGFCbmp3dEVUNHd4SjQ0ODlKUV9lR2llTXNUY2J3X01Jd01NbnlZbG16dmpOSmRZZXdkRjBkTXRHaVhQQVJyNUQ5YnFTQWczRjl0NkktN0lvdFdOT1U2MkV1YzBvYzB0dEM5d09jaUh1VUxIdkZGeWZMcjBRdWR4bDRqbnFHNTRRUWpMb2p4TnBvWA?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 21:13:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "paxton",
-        "harris county"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants - Religion News Service",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm9JZW1Semg1Mjk0dGF4MzZqX1hrbmxOeWRmMFVoVVpsQTVoeUxBMWo3Q3I5RzZLdzFzTjFfRV85M082OV9HN2hma1B3dmNfdW9MeExfbl9iNm1QVWYyTVpTUnlxbUtFcWhGc09PLTZibWhKUTBrMXBlbGhXOGY5NlpTNHBfZzhzZk9hbXZNUkduVUJJNmZVZWVqWXprak1lVzdqNDFzenlOWUhkWkd2ZlUwVGd3Nl9yZEd3?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:53:29 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Angela Paxton wants to stop AI from getting married, owning homes or suing Texans - Chron",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmNrM25tb01rejQ4OVhhNEVya1JsczlYQ19ienB3cUU0MnpVSzdCQ1lBbDFDVlRUX0VOYWEzSkNoQ1VlZ19jUVJ4MVYyYUxLNDhmdXhhNWxDMng4VXRudHBFT08wWjJ5UU8wYjl6b0dZSlAtSHFtX3N0aDRZWGtLQjl3enU0UQ?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 17:13:08 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1963,7 +1964,7 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 21
+        "total": 29
       },
       "general": {
         "positive": 0,
@@ -1985,22 +1986,17 @@
       "talarico": {
         "positive": 0,
         "negative": 2,
-        "total": 12
+        "total": 10
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 18
+        "total": 16
       },
       "paxton": {
         "positive": 0,
-        "negative": 3,
-        "total": 9
-      },
-      "both": {
-        "positive": 1,
-        "negative": 0,
-        "total": 1
+        "negative": 1,
+        "total": 6
       }
     }
   }
