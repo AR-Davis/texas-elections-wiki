@@ -1,9 +1,147 @@
 {
-  "analyzedAt": "2026-12-30T11:39:29.477Z",
-  "newsFetchedAt": "2026-12-30T08:30:55.614Z",
+  "analyzedAt": "2026-12-30T19:15:28.848Z",
+  "newsFetchedAt": "2026-12-30T16:53:53.337Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 7,
   "stories": [
+    {
+      "title": "James Talarico Joins Senate Panel Set to Question Pete Hegseth - Law Commentary",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHVfX1RqaUhFZmQ2Y0tNMlZNaUVKZHctbnpyOEh4M2FKVkVCclFWeGNZUU0ycFlVSmpabm90Qk1lbGRLMEp0eUNiTnc1NTBPV2dSbGI3R2xEX0FteEd3QjQ2akhIbHowWmFhMEJvcWlmaksxYUlRU3VobzNHYzlUNE9vUnE3eUw1OEhUbG11SFNCRloyQkh2Sg?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 01:30:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico lands key US Senate committees ahead of swearing-in - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQllrRlB5QVJSbjQyUy1nQ1JRdm9lZm5UaUZPakdORFFXakktRDBXX3VFcjQ1QnVQUV9vUXpFTmFzRjRUb0xvTnJDYXprQlkyMVc0NU11X0Z2SndOTGZNZHZIX1JSNUwyMmU0N0VTNF9fSnllVTZDR1ZBaTZGUFFjRlVqbktMT21Majl0bjZKaWFGV2xudkp1UEJoNmYwaU5Bai1iVUFfT3I4bDNtcVJfbnpIZGNHN1RHVGRTVmlHSHoyODhDSjBWYkpGNHg?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 21:00:31 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico Gets 4 Senate Committees, Texas Democrat - Hoodline",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUd1RXBlNnctSzJVWmtoZE1pbEZNdFFuX1pNbktLOVFOX2FMNlpyakEtS3lPZTBwT0V2Zm5EMy05Q0RKcWozeHNmNW5uUERIdTA0dE5ILVpKbzBTcEhPM2RkNEJkZ3E1WDl0WnJKT0g5M3A5d2h6VGFUTGVjaTdOWnFiOVIwMjVrUW1BRllWT09fNFRPY3ZhZXd2aWhRVld6OEFmemdJTnpNT19sUXc?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 13:53:51 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 9,
+      "matchedKeywords": [
+        "talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "From Gina Hinojosa to Letitia Plummer, 6 Texas Democrats to watch in 2027 - Houston Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDdqS09xNDNNOGpZdTlVYkRMMFZXemtlR3AwT0p5Nko0V1ByMVpCZW1vaHU5M2dsR3I2akhsa3RmT0EtMHNNWmwwSmhNekJwWDN0VU5sSFRlYlF5RDFNSXJ0cFhEZUFGSl9qcUNUdnh3RDRmTUxZZkdMUkRxVHM5b3dQN1lmdHYwVDFpdU1LRjVWSmEtRWwxaGx1N2hHN1E?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 12:05:04 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats Propose Redistricting Changes for 2027 - The Daily Signal",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUF9KcmtkTUY0cm9oLWFNbDhyR3ZRZG91Wno2STdVbXA0WHBCcXpTM3UzRmpCenpzdlpFSGxfczY1Zm52R25HbE1KeTVxU0dLNmVtRWFOOGdCWnQzSDJKZVVha1k4M0ljVTlkUGQ3a2FDVXhqVndpTjlSZm9sOE9GV3UzRkh2VERQMTNOcmR0dklQR281Z3c?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:31:27 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Former Classroom Teacher Vs. Bronze Star Veteran: Talarico Joins Senate Panel Overseeing Hegseth - Dallas Express",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDZfLUhlZWhyam15aEltME5tVzBFdXpxaGd2X1FWSE1kZFN5N0wtek9tVkdUVVA4aWUxR25aOHFwRXRSSEI3enZIaVA0aUs1SWxERzQ0SGJGMEs0NmdDeHFON2Q2enBaS3BtRlBaTEx2MXhxLXlPQ0N0ZWt5QnpRSC04RlBlSU9ma2xLZUhVU0dFeGNlUTh0QWx5c24yZlphc29uWnFKNUhpdkFQTXFEaFpRczNZNkZRa0RUclBubjYtT2ZJRW05cTRR?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 16:23:38 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico pledges to target costs, ‘endless wars,’ DHS oversight in new Senate committee roles - AOL.ca",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXNtWkxfSFVCX0lVSmcyUDktYkNsVjYxS2RObWRMTWtfbEc0RkIzc2djM2ZWTmhGb2FDXzdWYVRWV25NT0NUSlZJNWJmcUJtaG1kSzFrQU9xYmZXd2Y2T19QaERGWDJzZGU4M25FUzlaa1dxMmVVZ2E2MnJ2YXI3Wnk2UXVIbHM?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 23:02:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico to serve on Senate committees addressing ICE, military and banking policy - KERA News Breakthroughs",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT25FMkJRRGVVMnpPelF1TElRb1ZJU3hMOW15c2xLNjZRc3Q3ZVZ6MWJkSmg5U3c1NWkzVzRxdWdhcnFMMW5uZHNjTUlyRU40aVFiU2huamY1UTJPVFJubDM1cS1Sd3hPbnQzVkNScTVwQ3NNNy1KNkY0Uzh5dEdySWRvY1Nqdno5TDVpYkZ5ZktTaEhwdE9vekVfb3JhTHdrcWY4X2Q1aFNBWF85MGlzN1BIWEl2cjZuV1VCSg?oc=5",
@@ -1820,144 +1958,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "From school librarian to lawmaker: Austin Democrat readies to succeed Talarico - KXAN Austin",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjZSbDZfOUtyTnl4TXdlVEEyVWVoeDkxQVNKTGhKNDI5aGFyZXpCeXloaVdHVHJha1VzTlZ5Zi1rbFlTdTRnaWJyOExKcm9wQUExdUxEOXVIek5JWGJGQUpDZnJEaWNsVlA1OFBUTnBmLVM0WjBqV0pBNnFscnR3VDk5b2trUmpWaXRfUzdDdjd3aG1OLUJfaE5iaDVudTNyMElJNnNCX0J6NTdZOThCOVRLcWZ2dU9aVXZv0gHAAUFVX3lxTE1RQnBOdjljeFdVYy1qQW5PRTdKS2FUZU16WEl2Z3NCZFc1TDVmTXBIMHpxMk1ONGQtM3hkQ0NibkpDb19HeDNUakgyWXlUemZhZUFGcnR6cDhWS0NKaDk1NDJkTWlkY3ZtU1EwN2lfV0E2S2ZmWFNDbDM0eEFPSE9JRnlZM1o2UV9OZkhLU1lOb2dkQ1hhZHZFdThpVlVYcXFXTDZNeVduOUZNR3REbVFFM1hCU21xMnRaUDhfenJUYw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:34:46 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn Faults MAGA Rift for GOP's Midterm Losses - Newsmax",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFJ4SUpaWUhlLXFGWXpoZzhxbmZ4M0VUZkhxZDVZZ0l0b3QtUVdsd2xadEw5YmIwaXl6UjgxVFBRdjlzWHZyV0xYQ3Q5S3AwNFJTNkRYc2UwVmpqUFFxeDBBNEEzcTdMU1huNENvZEpDcEQ2dXJMSmNHbXJ2bDluLTEwcVcxb3Q1Zk1fdGxvVVVXQQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 21:22:55 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "After Winning Texas Senate Race, Talarico Responds to Musk’s Attacks - International Business Times",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0U2p2d2lBN0hueE5HM2NLbUE0QmhWTFVHQ3NIUXhycFBfdmp6NVk4NWlsUkUyeEcwandvanpqUDF3WVU2Q3ZJM0tSSEg2QmZWMUhzdVZBd0tlbUJrZ1VfRGJLNG9sVGRTRS1VQnZOSQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 13:29:58 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 21,
-      "matchedKeywords": [
-        "talarico",
-        "texas senate",
-        "senate race",
-        "texas senate race"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘I Am So Glad My Pastor Doesn’t Talk Politics’: Texans Clash After Georgia Sen. Raphael Warnock Defends James Talarico’s Claim That Jesus Was an Immigrant - The Nerd Stash",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd3h3TmZRd3B5X24xdXBoQndPUEM2RHFjQzVuanV1VUN1NjVVbnJ5dTdWVU91Ymljbmw5RW1PLWd5RVNOZzRXbnlyY19KSm0zTWNmME9wdEE5TEx5TmVCNjh3eXc5U19lMHFMQlVFRGpCR2Z6a25GTloyOWtNSWY5dWVOMHFUU3ZtQlJSaVNWNTgxenI1dWxXd0V4bDVrdmM3bVRxRlBXbHVXQ05BQ1NkdkJ1U0lTS3N2ZGFjOXh6bUtpS1puenhPd25KNjlzdThtakNEWHk3UmUtNzZGSEJnUE9hLXVNWHh1UG1HalVNOFpuZEdIc2NwNFFBNzBzWXp1VEV0VA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:30:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn Coyly Suggests He May Have Voted for Talarico – Discern Report - Howl.link",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yendod2h1U0Z6eVBLRGNRZXBhVEZaUFFFam5vVURiUkFUaDBncHFoYnRjNTJYTXk2azZj?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 09:08:10 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "talarico",
-        "cornyn"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘How Was Work?’ Turns Tricky for Talarico and His Girlfriend - The Daily Wire",
-      "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNZ1FtYnlLeHB2d25UQWVVMTlkNm9JZ2pvSEpjbUlSTE90dl9GNFBncFFHai1SQmVNWTY5cENFd0xMWTRIby10a2VtMlNQNXc1REdKaXZNZ3hBSVNMUVhMYkZ4dEV4a2hKNmt2aXpUenQtOGNvcHE3VllDWG1DcnNoZGNuUDFuNGUwY3VETE83R1RfWnJEaWhZaVZienRnbWhlZXRkNlRNMk4xNEVIak9qX2RpT0VDNHZjVW5TWHc1T2U3OUd2WGJwaHlBSWtYZldjTDlSNEp0S1h4S2RKbVRfQU5TUUllWUNWNGRfNVdyOUdPV0VCdHFjV2s3emlrVDNBNzVXLWNXbkY0c0ttQzhsREduSVc4SHRjQVA0TzFYUmV3OVVKVzhLc3RfZTJUQlRPRDJ5MFNUSm1xVjl3SDg5RDZBZ1ltZWl2Zk16UzhUdVF3WWVTQTZHSnllTVl6T1hwb3ZoanlQM3Fhc0lQOWtiS1E1bHA2eTg1MVE?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 11:05:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Republican moves to bar AI from marrying: What we know - Geo News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2lLamM4a2xrVmVZeGNuVExXd1dJdUhJWDM3cFRMeVk5RTVPeTN1QW9sbFU5SlRMX2lqaHJMZUpwbTRJX2Z6QVRmWDZteTMyVzh6YzJZNjkwQnkzX3RqUkYzcVN3OERvSXdESGMxUlpIdElxdzROYzVrVHBoQ2pMeU9lOVQtMVZlXzlpR09XVmF6LVVTNUpv?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 14:08:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas republican"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1965,12 +1965,12 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 30
+        "total": 35
       },
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 24
+        "total": 26
       },
       "both": {
         "positive": 0,
@@ -1986,13 +1986,13 @@
     "2026-W51": {
       "talarico": {
         "positive": 0,
-        "negative": 2,
-        "total": 10
+        "negative": 1,
+        "total": 5
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 15
+        "total": 13
       },
       "paxton": {
         "positive": 0,
