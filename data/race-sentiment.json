@@ -1,9 +1,29 @@
 {
-  "analyzedAt": "2026-12-31T00:35:45.166Z",
-  "newsFetchedAt": "2026-12-30T22:42:25.788Z",
+  "analyzedAt": "2026-12-31T07:47:14.677Z",
+  "newsFetchedAt": "2026-12-31T03:30:39.314Z",
   "totalAnalyzed": 100,
-  "newThisRun": 4,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Texas Bitcoin Reserve Backer James Talarico to Join Senate Banking Committee - bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JeGg5NERJTlgxRmptN1FwbmhwYjJWZ2I1aWN5cXdBb3o5Uy03MXFVVVJOeFdMN3ZoV0tuaXZ2SldVRk0wVlM1SVRsYXFvR3BKdldrRw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:22:33 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Sen.-elect Talarico lands key committee posts, including role overseeing immigration and border security - Click2Houston",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOG0zLUM3cUFELW12bUNWSno1ckJoWnNCNTExN0kwRF9NcENWOXpYLVVsYUdOdl9GYkpoSnRtTU9RUkNQdFBWem1TSEdhRkd3Wm9JYm56VVNjbktMd1Voajl3Y1oyZVM4NzlmQmhCNWE4OFcxUGpocUEzNkdPOGpSY3JQc0RidlJxS29WeXJFRThZTnl0dG9WRXV3bEF5RTVqTmswSmZsNXBZYWhZR3VzcHZMXzJHanZ6Y1FtQ0RPdXI4UkFaZUE?oc=5",
@@ -1935,25 +1955,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Cornyn: GOP can’t win without building up ‘traditional conservative’ coalition - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS2tjcmxvT0VaS2J2elA3bVZzTVZYQnpnbm0zOGdvU2txeW1mWS1WVEp0R3NWMVNFcEhkYU4zV3VQS3M4NDVSNHBZMS12X0Q5c25IajUxRHlHcjRCME1LMDREejNrWTBnOEZwbEk0cF94SGc5c2F3V1FEc3RwcGpJUnVhYjV1LV95ZUgwN3RR0gGTAUFVX3lxTFBpTW9pRXVhN1ItcWxNeVlEQzJSTDRrUS1vZGVybVU3SHhzMTZ3ZDdMcUJiV1Q2QnNyU08xemd2NU4zVkFlRXROQzlnQW9SMWpQVUlVQ0ZoSlVaSFVCTF83Q1diakVSN1A2Mm1vNjVqRk1nVlhTMmJPem5EUmlOeUZDanJCSk5XSmhvMEhxYWt4UU5yZw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1961,7 +1962,7 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 38
+        "total": 39
       },
       "general": {
         "positive": 0,
@@ -1986,9 +1987,9 @@
         "total": 3
       },
       "general": {
-        "positive": 1,
+        "positive": 0,
         "negative": 1,
-        "total": 12
+        "total": 11
       },
       "paxton": {
         "positive": 0,
