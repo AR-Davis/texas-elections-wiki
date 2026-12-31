@@ -1,9 +1,85 @@
 {
-  "analyzedAt": "2026-12-30T19:15:28.848Z",
-  "newsFetchedAt": "2026-12-30T16:53:53.337Z",
+  "analyzedAt": "2026-12-31T00:35:45.166Z",
+  "newsFetchedAt": "2026-12-30T22:42:25.788Z",
   "totalAnalyzed": 100,
-  "newThisRun": 7,
+  "newThisRun": 4,
   "stories": [
+    {
+      "title": "Texas Sen.-elect Talarico lands key committee posts, including role overseeing immigration and border security - Click2Houston",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOG0zLUM3cUFELW12bUNWSno1ckJoWnNCNTExN0kwRF9NcENWOXpYLVVsYUdOdl9GYkpoSnRtTU9RUkNQdFBWem1TSEdhRkd3Wm9JYm56VVNjbktMd1Voajl3Y1oyZVM4NzlmQmhCNWE4OFcxUGpocUEzNkdPOGpSY3JQc0RidlJxS29WeXJFRThZTnl0dG9WRXV3bEF5RTVqTmswSmZsNXBZYWhZR3VzcHZMXzJHanZ6Y1FtQ0RPdXI4UkFaZUE?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 16:52:44 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Talarico to serve on Senate committees addressing ICE, military and banking policy - Temple Daily Telegram",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOampCeThYM3BwaHoyWUJzTVdtdjl4MDNWSE9CZHV0UHYxSjVQQWtXR2xobm56WmNka0Z3VTlGMmY0SkJyaFBaWmQzUDV5b0VYMG5GVnh3T2M0cTFPU2dMNXVpS2Z3bTRubG9kVnFieHRWM1kxZmx4U1ZxWkFHVzI5emE4TFQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:45:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Senator-elect Talarico sets priorities for Senate committees - KVIA",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb1BuUEFsZm9HSGlZLUo4TDRjLXVSUDNQYUlqQ3VqT3E3S0FqQzltejRRU0xoSXJqTTFtRHdLUDNvUEktQUp6aGg3VFVBbXc2SVpPRXc0Q3J3U2RGYnppckFKX3RvWG45THhyQmVVSTVGWnBuVFpjYzJIM1dzTVVVNnZROFp5VF9jbFNEVlhkeUVPVGM5RU9MUVI3Wjd5cFk?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 19:06:34 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "The Blue Wave That Upended Texas Politics - Texas Scorecard",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSm01OF9VQkp3OFpxSmtWRko2RFNMTUNHYUxrY1R6WHdtWm5Pb0ROd0tMZDFWRllfVmtjVU9id3dnS1hsV2tXWHl6T0kwUU5PQkdYem9SRW95aVhUY3RXSnBsZ29YSjNjV0NZcXlHOXF3N2hjbksyM3JON3ZJZUFyTzcxTkNlbC0xUXd0Qw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 19:03:50 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico Joins Senate Panel Set to Question Pete Hegseth - Law Commentary",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVHVfX1RqaUhFZmQ2Y0tNMlZNaUVKZHctbnpyOEh4M2FKVkVCclFWeGNZUU0ycFlVSmpabm90Qk1lbGRLMEp0eUNiTnc1NTBPV2dSbGI3R2xEX0FteEd3QjQ2akhIbHowWmFhMEJvcWlmaksxYUlRU3VobzNHYzlUNE9vUnE3eUw1OEhUbG11SFNCRloyQkh2Sg?oc=5",
@@ -1878,86 +1954,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton's ex-wife wants to ban AI bot marriages after a gay-run company's AI agents went \"rogue\" - LGBTQ Nation",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWTBnTXZBQ1JKUWd0OTFodnVGMjZ6ajVTbnltRlh0cVlVSW9KeHdoajV6WUdaV1VhVkh2bXl1N1RBdjhpbHdyVXpTckhRUUNRdEtROUd4MU1IckNkS0JsN2VPT18tdDE3cXlOeGI5T1hHc25vZmJwbVc3Xzh4aUhqWU1KTXpNdUd4a1BPOHhoMWFxa3NRTDB1d0I0NFJaUllNWGhFTjZCQnZBMTBLdFUzVm1PVEZVOTROM0JpWk44QVBwNE1KSS1mcmJQMlQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 22:38:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "‘I Am So Glad My Pastor Doesn’t Talk Politics’: Texans Clash After Georgia Sen. Raphael Warnock Defends James Talarico’s Claim That Jesus Was an Immigrant - NewsBreak: Local News &amp; Alerts",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNWXZKYmpFNkU3aWNJbW1mOWVxNFZ2d2FsX3ByTElUcjhtbHBnX0JJSHFPdzUtcTNJd19qU3N0UHpZb05sYVFWR1ItdDQyejhvN0RYMmc1RlVlQ0JnN01pV0RBMDNBZUhJQjVIb3hNWTh0MWVOTXluY3hsX3ZaMC1UNVk5VXVkU29iRWd6NGsxeDR4clkzYkVWVjBBNEVFMkprWTdPamZLRkRVSGRwSzdwdHBvOHl2MnF1c3hDUnJiNUZfckozRHpaSmlYczZUU1JscHZreUJKY25uTU00Zy1Pb3l2VjV3V0E5MUpFV1hKdXlPZVdaaVF1TndMdUN2aXc3b1hjQy1aZUI2c3hUT19KOEI5cTRLMUVPLWVnN1N4eF8?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:50:50 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "WATCH: Cruz and Cornyn welcome Talarico to Senate, question his progressivism and border policies - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nSk9IVXFuVFdsN21Ra2I4Z0pDYlhfUkJUWGlKVG9TamxwTWl5TG4zVEJVSVVsMU5uRWtTZi1KeEcwQ1VrVm1ObktKczNVNVdiN1ZPdnRB?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 21:03:44 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "talarico",
-        "cornyn"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Outgoing US Sen. John Cornyn to donate official archives to Trinity University - kens5.com",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcGJnejF1ckhrZzdrTEFadHJIeUlpNzBfY19qVkpfVDdjUm5ycEg2M0c3cHhEQUJoT0JFWkdnQUtUMlg4bDBaSWxCYk4yRFBOeUJ4eDhFZVFTZm13TV9yNXZ4ZlpESnZGR3hpS1MzcjkxQzM0Uy11T1l1SWppRGpIVFRkSEF5TWxQMGhCZFd1dnN6c1M1N0tvbFU4Mk5Pc2Q2TkdET04wQktxaFUwRkJza09mMHJhRWw2cW9MdzJBTzF3LUstc1NWZ0NRd1gtWVo4WmVGS1FZTEV2ejhBalZkM21iYkNSb0pybHh3TXhDRWE?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 20:49:54 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1965,12 +1961,12 @@
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 35
+        "total": 38
       },
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 26
+        "total": 27
       },
       "both": {
         "positive": 0,
@@ -1987,17 +1983,17 @@
       "talarico": {
         "positive": 0,
         "negative": 1,
-        "total": 5
+        "total": 3
       },
       "general": {
         "positive": 1,
         "negative": 1,
-        "total": 13
+        "total": 12
       },
       "paxton": {
         "positive": 0,
         "negative": 1,
-        "total": 6
+        "total": 5
       }
     }
   }
