@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2026-12-31T22:03:59.246Z",
-  "newsFetchedAt": "2026-12-31T20:05:53.845Z",
+  "analyzedAt": "2027-01-01T02:38:02.576Z",
+  "newsFetchedAt": "2027-01-01T01:32:34.282Z",
   "totalAnalyzed": 100,
-  "newThisRun": 3,
+  "newThisRun": 1,
   "stories": [
+    {
+      "title": "Texas politics: A new era of leadership in 2027 - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zUUg2Q1lBMkc0RWFCMGRVcEllTEYyX0huZFd2cnExalp0NG1udThJbFJFMEoxNjQyRm1NZXVrMkZyaUVMcDdnZWJjZTNJOGN0c3ZMcThGWGN3NVA1TDVDcnMzcVTSAWpBVV95cUxOTHgzSWdNTHFBQko4blE4STU5MXdQdHNvY19WMlhtS3pzTXFKOVY5SmdockhJLTd0eERQNDVQQmVzZ3NkT1ZIWmt3TmV3YmNuRzdJOV9CMC1oUW1kYm5PaVBSa01VY1RjQk5n?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 01:00:07 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "James Talarico joins Senate Banking Committee after backing Texas Bitcoin reserve - Crypto News",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zUmpZdG1MTFYxdTZlMXpNbVlJeG5YRDNpamNMOEs0S0Y5bVF1WFI3VXdIQVB3QzNzSG1pT2FWRUlKTmkyMWE4TEpLdGtDMUNoc1EzX1RMNVhuMlR3M1FTXzlMc1R0S1NSaGRNT2VKZUFyUlhv?oc=5",
@@ -1937,28 +1956,16 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Feds release Austin man shot by ICE officer to Travis County prosecutors",
-      "link": "https://feeds.texastribune.org/link/16799/17576149/wilber-garces-perez-austin-ice-shooting-release",
-      "pubDate": "Wed, 23 Dec 2026 19:43:32 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "travis county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
+    "2027-W01": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 1
+      }
+    },
     "2026-W52": {
       "talarico": {
         "positive": 1,
@@ -2002,7 +2009,7 @@
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 8
+        "total": 7
       },
       "paxton": {
         "positive": 0,
