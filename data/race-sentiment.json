@@ -1,9 +1,28 @@
 {
-  "analyzedAt": "2027-01-01T02:38:02.576Z",
-  "newsFetchedAt": "2027-01-01T01:32:34.282Z",
+  "analyzedAt": "2027-01-01T10:49:59.135Z",
+  "newsFetchedAt": "2027-01-01T09:31:34.799Z",
   "totalAnalyzed": 100,
   "newThisRun": 1,
   "stories": [
+    {
+      "title": "Texas politics: A new era of leadership in 2027 - AOL.co.uk",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTkEwYWZXSV9vVVhwODQyS0pNNVZkNUh3eEl6RXpZOGNudXVxZkxZVmtDcXR4VnVkV0U1QjVTRGNVcjBGSTFyc09mM2R3Z0x0WDFtUzBiNi1MX2wzSmZaaWtXSllYTU1WMHFlb1JTOTQtSjZWSkdfcDNDenVoWU1HWUxDb19yREU?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 01:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas politics: A new era of leadership in 2027 - FOX 7 Austin",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zUUg2Q1lBMkc0RWFCMGRVcEllTEYyX0huZFd2cnExalp0NG1udThJbFJFMEoxNjQyRm1NZXVrMkZyaUVMcDdnZWJjZTNJOGN0c3ZMcThGWGN3NVA1TDVDcnMzcVTSAWpBVV95cUxOTHgzSWdNTHFBQko4blE4STU5MXdQdHNvY19WMlhtS3pzTXFKOVY5SmdockhJLTd0eERQNDVQQmVzZ3NkT1ZIWmt3TmV3YmNuRzdJOV9CMC1oUW1kYm5PaVBSa01VY1RjQk5n?oc=5",
@@ -1937,25 +1956,6 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQM2NWOHlteEhzVlNPMVdtZWVYX3g4SG5rMnFUd040Vi1mRHBVN0tYY0k4UEUtLTdLZ2k3VGFTMEtYZnZIQ2h1Sk1jWkFHeF8tX2ZseXg5NFNiR1FOdnFfbU5naWg2aldpZ3BOd1FaOGpTZ25adFpMcUFvX2JqbEI5YklYSlFjOFhNcHlKT21DUFJPNHZPYkpYYTJPU2lFaW9Hc1hlcjExZFhFZV85LUYxOUJqTzhKWF9BbXluYmltLVJjTjQwN2Z0bHIyNFNYWTJLLTFqdzNMV05zaUF5TGZwT2VjSnQ3YzUxcmxEdEFsUHJBazlOZl9HZW1jRFY1b2d4NnhubjFLUGxNZzRsbE5tTFFNYmFyVnJIM2UxTEJIYzd3c3o1VjZKOE1R?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:19:15 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
@@ -1963,7 +1963,7 @@
       "general": {
         "positive": 0,
         "negative": 0,
-        "total": 1
+        "total": 2
       }
     },
     "2026-W52": {
@@ -2009,7 +2009,7 @@
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 7
+        "total": 6
       },
       "paxton": {
         "positive": 0,
