@@ -1,9 +1,128 @@
 {
-  "analyzedAt": "2027-01-01T10:49:59.135Z",
-  "newsFetchedAt": "2027-01-01T09:31:34.799Z",
+  "analyzedAt": "2027-01-01T18:46:27.217Z",
+  "newsFetchedAt": "2027-01-01T18:00:14.840Z",
   "totalAnalyzed": 100,
-  "newThisRun": 1,
+  "newThisRun": 6,
   "stories": [
+    {
+      "title": "Texas Democrat James Talarico joins the Senate Banking Committee after backing Texas' Bitcoin reserve legislation. - Pluang",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTYzMHVYdGFEZXk0RWw4QU9WLUZscWpDNUwtUHR1N0Z1Wkc4V0dvUUFIMlBTdkEzMkUySEM0MU9NUGIzLUlxN2htVEpNdXEweHU1Y3R3bmxhX1llcE1Rblo0dmhCbi04clRRVEV0RzBmeVFSeGJiRVlvZVNxRGtMYXlmVkRLbngxNDJYSGEwYXRDbWY5VFRKZUdDODRRVlU?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 20:44:05 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 15,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico",
+        "texas democrat"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico wants to eliminate the filibuster. What could that mean for you? - KSAT",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2lXby1Pc2E0NVJRNk9QcF9DZXU5UGNmcDVheVFKV293dlB2MEdZal9CeHZDUldrN05PRHA5UjhsZ0ZFdEdTdGpWMG90WDdFcC10UzZ3eTQ5cVNKcGV5b1FEOHQxUVBBZ0t2b2k4U3BLMkJXYXNGOFRMcXZiamp6eXZGd3poZlhXcC1qeENaYkdJNnBoOTlaLTliNHlNU0NxeEw4d1FGbUd1cjlaVEpjUENiVzNuRmV2dGs5QURR?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 22:39:49 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W53",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico Net Worth - Celebrity Net Worth",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDlVYWd6VThjN3M5Q3MwVTdrM210VHROc3hvMnlaa05pSUtuY1JxNDZKSDhGMDF6c3pmZkV4eTNLajdCOTNsampRTExlZmxCSnlVVVplOXpIN1FZNlZ3TnRIMk8zeVNITlpKNllpdkEzWGFlcmhpNU03dXk5QUNVRkJCcnhzRWx0VDVKX1NUaVhGMjg?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 08:00:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Vasectomies, $17 minimum wage? Texas Democrats push big changes - MySA",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN0IzXzhxSVFEY3JGT2FUZWluZExQVndzV1FfZndXdlYxc1QxVnE0QlRvUTFUaU9pOEh1azlLWGQ1UGM2NUk4NmZjRTczQ2doOWNwT3dSQW9MdXNRN2E1Wk1nSFBzN1R2dHcwakF4aWJCMm9ZUGU2YWZEZzBwdW1XWFJJUVNnVWNTVE5vU1dNR3EwNWZScVlnRHd6WlZNV29lQWRRY2NybHJFNFE?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 11:11:55 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Key dates to watch in Texas politics for 2027 - San Antonio Report",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOW0wN3lkMHhhTnhGNHVBYVI3Vkh3ZnVINDZGVnF1eS1RZzlmWGgwRkpDRjI5NTdoN0pSMTh6X042VnhmeXhhY182WVdPbDlZTEFBSXFsazlQYWNWYXlQNm5MRjYxUHdhUDRvZDZoZ21Nc1ozWUltdUtYeEpMMU1mZw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 11:00:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "These 5 Democrats could shape Texas politics in 2027 - Marshall News Messenger",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT3ZpRmJ6Y212d1h2a0NfZU4yMDhfWWI0TXVhT0I1RkR3czViTGQzS2gxczFJTWtlSjhsS0RHckhYWnktY0cwRGRQckNjdFgzWUpNZmg3a0ItUExGeGFINzNtOWNyRzg0NzBMbnRiUmN6dkU2OTJiNDBvempSOUZqQmpNX0pnREhtcmRMaG81UmNNUWdJNC0tWnp0NU9xajA?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 11:47:35 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 5,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas politics: A new era of leadership in 2027 - AOL.co.uk",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTkEwYWZXSV9vVVhwODQyS0pNNVZkNUh3eEl6RXpZOGNudXVxZkxZVmtDcXR4VnVkV0U1QjVTRGNVcjBGSTFyc09mM2R3Z0x0WDFtUzBiNi1MX2wzSmZaaWtXSllYTU1WMHFlb1JTOTQtSjZWSkdfcDNDenVoWU1HWUxDb19yREU?oc=5",
@@ -1839,138 +1958,14 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGxrMFd0RXItMGxTSFlEd3BnY3FDb1ZPQTZISWlaSXFhME5rT1Z0N1RqQTFxb09oSDRkRVhwQWNKYmotdU1IdGdJYjBfOVptLThsM1lFcjJDZGZJY3F5MTVLZXV1ckZWbEtTZTN1eW9NWGMzSTFDNnpTWVN3OEp6Y3lpSzl3a00?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:34:27 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "These key Senate races will determine which party controls the body next year - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnowYnd1VExrSHZZNUxYVW12bkRvMlQwRWdGZVpIT0xjVnR2OFJEc0g2VmJsUFBOcGJoOU80NmJXSzU4U1kxX0l5aEozQXZfVlJLNVVMSUZSSTN6QTF5TXl5UDZ6TDJGcW9RT0lNUUU0eXI5TUFyNEkyblJZaXJqT0NpSV91NU9tSzF5bjdFYk1ZU3JJR0UzZ0pXQU5XTVpY0gGmAUFVX3lxTE8xdzcwZ1luTmFTSDFabEoxYkFxbG40UDBZbjVoaUdtZk1ubHJZVnFpYTJkblRCVGlLQndrTndiMjlRSmxZbGhSc3ZFV2VrOEZZN1NMRmloNnJTOUNXS0xJNEF3eWVmczZLTHFUWmZCbWgtR3UxbEQ1anZxNk00bk5uOE81MEJjbFZfYUEza1BWSWVnbG9OYUdZZjlwOVp4RFVmcUpNWUE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 00:11:59 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 3,
-      "matchedKeywords": [
-        "senate race"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits",
-      "link": "https://feeds.texastribune.org/link/16799/17576231/texas-attorney-general-ken-paxton-settlements-roblox-gm",
-      "pubDate": "Wed, 23 Dec 2026 23:37:44 +0000",
-      "feedSource": "texastribune",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "attorney general"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton heard saying Trump's GOP midterm convention hurt him: Report - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUXVpUG0zRXVVVUI0bm5WbEQ0VkVuclE0akVXUEdZdUk0bndvYmx0SzRNRTl1aE92di02R0didldwLS1NRmxTNkJybGVTNjhfTmkxQ3BRVmR4U2JhcUh5aThCRm9MSHhjcmxXTktQYmZILUU5NHgxMlhKbm5zUGt5V19mZmljeDAxUjBLLVBHeXNDaVUyY0JTYk1jODlYQ2Fm0gGmAUFVX3lxTFBERU5TcjVYUjdiTXQ3RmhNWF9NZlYzRWZId0tPRmZtdWlJSFdhWUJiMVE4TlVxVWVFNjJlbWprdkN3RDNkUlN6Ul9rbmRfM2FTTGdFXzBKZWNjRVJzcndCTWQ2cEZzNkx3RVVqT1BRSFdpNXJtYmxBNkxPY1ktTDMwMGU2UGFxX1FDR2lhUHEyYTJRNG9FN0VyS2l2RGM3SGtDN3Myc3c?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 01:23:53 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "What's the latest on the Dallas Stars-Plano negotiations? | Inside Texas Politics: Dec. 27, 2026 - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd05ZTFFyaU9lS2c2RGczLTBHYjZ3S1VTMDB3a0Nyaml6STdGU3NvRzU4cHVqWDd5b243ZWtEUEp1S2VMNkdNM1JISThHRWZpT0J4UHJ2VnhQT0xha1ZNZHl6dzdENG9HSmdSVFRQdjR0YXNRaVJuQWFfLTA1QWpsZEIzMjlNWGM?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:34:27 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas' Angela Paxton seeks to bar AI from marriage, leadership - Dallas News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLW1XMFhFckdwV2Rmc3U2ZW1hNXhYNGZ5ZWw2ZVVxbnE0VkxKVDVTU1Y4QUQ0VV85Vk1HRGk3ZnJ0VzF5alpLdnJzSmRRaXF6NWs4UlNyclJTR2RJcWhwSkxYa0ZVdlJPNUJXeXlKUHBRVTU5ZzY5dU80b1ZCa2NhS29zOGI4QVVmeVBtQjNtX2tiZXFVbmMyejBwejBpTFE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 20:08:05 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 7,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
-    "2027-W01": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
-      }
-    },
     "2026-W52": {
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 40
+        "total": 42
       },
       "both": {
         "positive": 0,
@@ -1989,15 +1984,22 @@
       }
     },
     "2026-W53": {
+      "talarico": {
+        "positive": 1,
+        "negative": 0,
+        "total": 4
+      },
       "general": {
         "positive": 0,
         "negative": 0,
         "total": 1
-      },
-      "talarico": {
-        "positive": 1,
+      }
+    },
+    "2027-W01": {
+      "general": {
+        "positive": 0,
         "negative": 0,
-        "total": 3
+        "total": 5
       }
     },
     "2026-W51": {
@@ -2008,13 +2010,13 @@
       },
       "general": {
         "positive": 0,
-        "negative": 1,
-        "total": 6
+        "negative": 0,
+        "total": 2
       },
       "paxton": {
         "positive": 0,
-        "negative": 1,
-        "total": 4
+        "negative": 0,
+        "total": 2
       }
     }
   }
