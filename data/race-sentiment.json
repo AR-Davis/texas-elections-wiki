@@ -1,9 +1,248 @@
 {
-  "analyzedAt": "2027-01-01T18:46:27.217Z",
-  "newsFetchedAt": "2027-01-01T18:00:14.840Z",
+  "analyzedAt": "2027-01-02T00:31:08.839Z",
+  "newsFetchedAt": "2027-01-01T23:58:58.514Z",
   "totalAnalyzed": 100,
-  "newThisRun": 6,
+  "newThisRun": 12,
   "stories": [
+    {
+      "title": "U.S. Sen.-elect James Talarico and 14 new Texas representatives set to be sworn in Sunday - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWptTUtEUDZxVjJWRWhVRzJDa0dSSDByLVI1MzBDNUI4OHhjNWc2eFFzQm83c3JNSE15QWZmYndzVHdJZGg4emN2Qy1kOWRnRlZPM24xVHVwNnVvSHdSWUdUTk5OMjN6UDB6UzlUYjJYQi1OaHpXNVRseVFyeGY3NFctc3l6U1B1Y1lRd3Rmek1EOGg0VUNwWEJmY3MwTi05bVgzS21nN3F4Z2ZsbkHSAbMBQVVfeXFMTnktYzViUlV6cG5QcnRGNG9xSXNHQWFmWnd4ZDRiSmpKN01rNFZlakxOZXFWOXFqbzZtR1RDS2RJTHN0TnM2OHRJbjNJd3Zia3RTR0ZOS2Zhc2VUaUllT1VHeklROXBqcEJhMzZ1UjVMYkJYY0xmN1IyNmJLblFHR1FsNHRCV08tTXo3M3VtZ3VKTFdrM0pRUHdXY3V1QmhUbGFZNUR6YWFralJDSEhfRnZ2MzQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 20:18:59 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Sen.-elect James Talarico lands key Senate committee seats - Longview News-Journal",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRyWVU0cmtfQkdoenBaSXdiakxKTF9SZlBpR3VOS21GZko4OGlOc0FPUFZTVjNhTVBXdmY0VmNEYjJIUXFhMXBuWXhoY2VieGVlWFBLZUxrc09QWW15RS1sbjBpbkhQdG5XUWxiREc4dl8xV3dJYjg0NVNueE5pYzBjQW5zWldjZ25JRmRveVh3SWVDbGktVlBXT3F4c0I5WVE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 11:56:16 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W53",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico to serve on Senate committees addressing ICE, military and banking policy - Houston Public Media",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOY1VSMGRFdThSUFhtV2pURFVTNVhJUXBXUTB1WUh4OXBGQzRVR0UzVC1Qb1dob0FLSTVoN1MyQXl0YnVsSHNtbzJUZF9kN2hDNnhIanZ4bFh6OC1meTVyMEwtNTZCUFJGcENTNmdydXhsd3RsWlJXR1ZHTnQ2S0VMb19Na05DREJ2WVRfXzFKRkRFYUxwOXlNR1VFRXBlaTM3bXNYSjQxMGVlVXgzSmZqN0xjRWtPWF96ay1FYWtxZjE5cjIzYzU5YTFoejZpNjl5SHNiamN5RHlYU1ZlYTZ0ek1XODlyN0pCcTVDajhCZTlQWjhwR29F0gH_AUFVX3lxTFBNdG0zZlh1ejFOd1ptVHJ5NzdoSnhUZnBOczZzM0hzeTVwNTZwdHMtRWVFdmlSaU0xUG5YXzNDVVpPSDJfWFV2eXFLd2VwUjV3NnJHRWdQV1FZWlB1RzBVNHY4LW5nOTRnU3FhZWpMSHdnUmdqVHB1dzFHc3psek1lWnRIVDR2cHdQUk5NRjQ5UXN4Q3ZLWlI5dlA2UTZPWU12cmdRY3lkVEt0UU9RQXNsNl9YYzNkWEFMOXNWNEhRSENEdlBzM0VpNV9MdmlqSkFFb2hlZmpNWklJMUJQbGluU2xsWTBIanBkSlpjR0lWWnlEOHA4SEdMTzk1X2lSUQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:09:11 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "James Talarico lands key Senate committees ahead of swearing-in - Detroit Free Press",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUVpY3p5MUxra0NOWWZJcEhFcFQ0YkY1ZU9mdkZ5V1RkSlFDTHBIcUQyZ05Zd0xVT3RBSmJIc2g5SUp4OEV5V2FiaVVOU2RIRG0wTVozNHhuYi1PTzl1ek9xZnVSQmxOanNBc0FMYU1jTlgwcjVvV0FWdTRqWFoybldEOFdWS0xhLS1ueGZCWHVvcjlkMmZkQjhKY3pQcHZJa2VyYUlUYU9FazdW?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 13:04:21 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "talarico",
+        "james talarico"
+      ],
+      "candidate": "talarico",
+      "weekKey": "2026-W52",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: Travis County Judge argues new plans, funding sources make passenger rail - KHOU",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQNV9kM05jZEppaGN5UndBRWU4M2Y5N28xYmRWV2pIeV9oQmxJdXNKWF9vRFYtTFM3Q2gwRnNZcmVCT1NTMUdMT3NDMmRSQ19semVlY1lucGd1cmdPQ1lReEVfdVo2RFRiT1VQNGI3SWJiNUh5WWJ5dVc1ODR1Z1lPZjVpYVJpUDJMU2xUaF9XTURmTGhmVTRwc0JLeTBFWlJveHYzTGR6X0ktejNFeGFOcWF1cHkxclJfUjJ5Q2FnVW5QbFU2MWU4U0NyRnpCNFlRaHd1dnlveUxueU1zWkxJZXJuWWFyYkpZSzZENFcwek1fbzAyVkVKX1prNy1nRW1oV1EyVVM2Y0FzM0k1dEdXRFJ4SGxEdklwbUJzYXdSUmFUaVJEN1kyYU1CeWZJYWw2?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 18:09:32 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "travis county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: Bexar County Judge says one of his priorities: improving county’s finances - 12newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQREVKb2NsWWkteWljTk1hbmVZUjFUbUdXdHJhbl9tdG5ZNkhtX29SR2pNRWpHVWF5aHJKeXViQ3dkMWVVYWRYSHR6TEV0cS01eEJ4YVdsRUpKQUFCVEJ1djBYaEdzTmpyTF9uczdqNGJydDNzUTZVbGxEMm9fd3NocVRuQWhFdW9ZVGFHNkZHVlYyR3loTk1xaEo5WkJMV2FlYmdDSWphTnp4dkpDRmVQdkx0cWxUTHg2X1lGNjNxUUpoY0NOMTFnX0FKejhhV2lWbXN1NTJ3cmlYV25ELTJ4MXFYUk1fa29kWDYyaE8xenJVUzlXSUpneWs4RGkyYy1nd1QyV0tmYnJULThwdjNnaXVscWlwNWRtRW01V2cxRG1INkh1ZXFHNDhKcjd5Q3VSUkhERzV5UQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 18:08:50 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "bexar county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: Travis County Judge argues new plans, funding sources make passenger rail - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTQ2S212MTdBWkl0OFh4T2dlUmt4SWwyWVI1R294c1VjZktoeXJJcVUxdDlqU3UtdUJyNm9yVk9Sd0ZKek8yTTdtcXBWR1lkRU85QVNrZjd5cTZhV0xSVGdrNGZsc3hjQWVGWnp4TWJNSEZCMlA4a3VXWng2NGxDVHoyY3RpT04yeXVaeQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 18:08:33 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "travis county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Inside Texas Politics: Bexar County Judge says one of his priorities: improving county’s finances - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZEsxbEZoX3BUSjBjb21KUXdlQV8xelVUcE1xdEFhaUFJSVRmelExc0dvSXdVSnVPb2tpc0Rsd0RRa2F2V2hjTFgzd0xtODc2Q0hqVjNGVnpVV1JlTmNmTWFDZldMXzM0T0d4Nmc5NVlCRi1vNjBNTGRsV1g5dDBXWmx5TkY5eldtc2pr?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 18:08:15 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "bexar county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Tarrant County judge raises alarms over budget situation | Inside Texas Politics: Dec. 27, 2026 - WFAA",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNUkdfLXRCV1I0QVBQeVVOR2JsRGU0Y3YzSjIzaXpQc0JlT0Q5ZHpXY3BWLURNUFBxRHZWS0o4dUlKdC0wSXlyQWN3N2JRZC1NZmVKZTlBMGZwWkF2RkxHdkFvcmpiSFAybGNvTmdQM19QZ1daY3ZLdUxjd2xrNFlXMUJ0bUpMN2ZTV0pucE1PZWFaUHczUUFaR3c4bEc3YmItNGRHbHBoYnBhSlY2SUkwX1lHQ29uRHVjQ01nRXJQcDV5MHpDVW1acXFnOTJOVm5vdGZidFc5OXNzdEhQeEJZYjRnQ1YwcUJMVVZaQ2hBZDhzelEzUl9uamdhUVNFV3FxOXJMM0Npa3hKSkFtdU9aQkJodXVUNGJySlFDSE1ISlBreDBvdmFPNE1kTQ?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 18:02:01 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "tarrant county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "14 Texas Democrats begin taking office after historic election wins - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd29iNlRKYW9taWNZczRISzR4Z2xzVzhTZDd0RDFYN0VjS1F6SHBaOG42Sy1IWFZ6b2p0bF9lNmN5QmdwdVpmRVdCdS03OFJQcW02akRaSWFzLXZyYUxkOGpya0NScVhmU2NGRUtnc05IS2YzVms3ZDVPdW9YUWVmaWlzT1ZpUFh0Q2JGNmw3Z0JybFdjU3FrcElFaw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 21:38:35 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 1,
+        "negative": 0,
+        "label": "positive",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas Democrats usher in 2027 with New Year’s Day swearing-in ceremonies — and a plunge at Barton Springs",
+      "link": "https://feeds.texastribune.org/link/16799/17581115/texas-eckhardt-democrats-blue-wave-oath-barton-springs",
+      "pubDate": "Fri, 01 Jan 2027 18:14:36 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 7,
+      "matchedKeywords": [
+        "texas democrat",
+        "texas democrats"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Texas politics: 2026 'Blue Wave' comes with risk for 2028 wash out - FOX 7 Austin",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXBha2tsbFdYRHUyOUlQMkZIUDFhV3hwX3BSZFZRRGJoVHlwamJxMGtCWlVTVURUY2IyUzM0aDJvU0tscWZsNHJyZ2I5aE00SzYwX3hfbi1QZ2NxRURQeEFHR2x1SWxSY2FIejNTczRwdnVvMVYyRkozdTFLYUhDREx2MXlBSWFuM08zQWVvMNIBlAFBVV95cUxPSWd0Q2d0M1REeEJuWlIxaVpadGEzUnA1YU5feGR3TTcxdnRybjNzNUVQcHYxUDY1MW84bzNNc2o4dnpDVmJ3VmdtME1fMGFtNWpiTFRWc2cyeHpGMlZxVjBNdExpcG5zVU5STGNpUTN1ZXVBOUhWRWpVMm9yeTNOM1BfX09raDVFRXJzNzluWExtOVhG?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 22:42:48 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 6,
+      "matchedKeywords": [
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0,
+        "negative": 1,
+        "label": "negative",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "Texas Democrat James Talarico joins the Senate Banking Committee after backing Texas' Bitcoin reserve legislation. - Pluang",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVTYzMHVYdGFEZXk0RWw4QU9WLUZscWpDNUwtUHR1N0Z1Wkc4V0dvUUFIMlBTdkEzMkUySEM0MU9NUGIzLUlxN2htVEpNdXEweHU1Y3R3bmxhX1llcE1Rblo0dmhCbi04clRRVEV0RzBmeVFSeGJiRVlvZVNxRGtMYXlmVkRLbngxNDJYSGEwYXRDbWY5VFRKZUdDODRRVlU?oc=5",
@@ -1722,250 +1961,38 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Politics lost 113 years of experience - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWpzWE80bzFfOGltb0t5aC1kSHI4RG4yNzNVXzJvM2xtNFFvSG1WZFlCUnpaelFxMERrdU9xb0h6cVVUZ042dHNUbklPVFk3NFJsRFo3NkJpdUhRVUNhWG1IZWpGdWV5THdpeF9QSUVKUFRjV3FjYkU5M1ZaOTBqOXZKQ1Y?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 19:50:43 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - WFAA",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQX1A5M0taZU1yOEh0b1AwVFRraHN1aHJzMmx6a01hd1hqNUE3emhqTHBHN1ZlSHhHNEk3ZEpPSk4ycEplQWdUM1NkWVU4U0tfZWhYYkdha0ZTQWpaTS1ERlVqckt6YmhFLVU3cGpmNnZvMlFELUtNcEpnSmh1Zmp6WUQ1Q2ZIZ0ZoYmhBTDVFaEFuNmwwaWpGbDJjSHdOZG1WUE9KX2cxZnBIdlUwY1ZMT1hUUGZqRFhZYjRsUFk1LU10UFFWa0JSeG14aHMzU2tYdHphbmg0dTlwa1l2eXR1Ykw5TkNkSi1jUG1RTlUyUUh2THdUdDdIQ2VEN1dPUy1hc0xjcDJDMjlwYVRGMnhYdkp6ZEg5ZmRmOEc1dDVWcw?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 19:45:39 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - 12newsnow.com",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZ19EQTVWQkVISlg4RVFrQ3ppZWt1QU1mamdjNWljUUNmWXhwZEJTZHM5bWp1TWVJZG0zazc3NUFUZWFoZEUwRnR2ZEZxRE00UVJuRGJNbEtKTVBNM3JHMTlRaTE4WDdCWkp2b29LYzBPTDMxM1VnYWVNeHB6cWh1Zll6MkQta2RqWm5QcFJQU2Vvakh3MjlYeEd5ZDllYU9zSUNnSEw1QUROcUN6b3o4RmtfWUF2SlJya25HUV81WkdjV0R6dG85ZDNPWWpsMzQzRlA3TjR4WGlPZjJFUE9vODdrQjBiTm1jcUhnck9neHRnNTVF?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 13:22:09 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Ken Paxton drops lawsuit over Harris County’s $1.3M immigration defense fund - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOODFSc0ItNjRrbGRMNG84V01FRmM3UUlTUW5QRFdBSDR1NUhGcDZyOGdQMU5ON0JtdHlCS05PU0FyeHY1RzVaVWp3YmI3OTk3dlJHZWJoNHJvWHNkb09TeG1XaFNCUFhmN3lybllzV3E5TTR6aUQ4M1Z0V1dVajdJTnRtZmhuQQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:55:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 15,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "harris county"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton Drops Lawsuit Blocking $1.3M in Legal Aid for Immigrants After Losing Senate Race - International Business Times UK",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVpDU194VjdGWVNxb25zRzVkbENldEZRbm9HcUU3U2FCa19BTnhlZGR4V2FCYjFCU2VaLWF5ckM1LUlSbkdoUG9ZNVhPZFcxd1g3UVZodmpQeUdONWFndFd0NEkwNEFRemZmMkJJOFdZYkNhTHh3dXpvVUJuZTI2ZjJaRzNHSmM?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:37:14 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 14,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "senate race"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End. - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVd2ZFhZTjZQb0xkZTdxV3NsTWs1ajJzV3BoU3BPekduRHNxTDNDQXpFOE9WSnB3YVlGYk50WlhYSzViMnhFQkkzZy1DN0RwNXFzY2RaWVJpN2FfaXl2UVRzNVFiSldaQnF0dUVGTnBwcHFnZTktSGNKM2VOTjRHdEdQbF9MTjIzYUhDZ3VjNWdpNjVUOWZsbDFMT3ZDRU00MjBFemJJc3d5YkpiOGZfbFY5QUpZNW8?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:05:00 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 12,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 1,
-        "negative": 0,
-        "label": "positive",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Ken Paxton celebrates 64th birthday with an engraved 'Big Boy' rifle as exit nears - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGtxZF9QcGo4ZUMyRmdDQ3hyQmR4aWtYX19BLWdFZlJZREpPcDNoRnFWR18yTFpUMzR3UTdfN1NOWXRoc3F0RG9wWFBEMm9BZ0liZDVlc0dsQ21KNExOMkxqdUtTeFBRRkhQMGxQTHVQVjBJSHJsQmNJRWs3Z09ya1lWb21XWi1nNVJwWkRlWl9MNGJiX0FMank0VQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 17:36:07 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Sen. John Cornyn to donate decades of official records to Trinity University - AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKM0tqUUktWG1SbWZ4SUdneHdmM3NWeGZGZzR1SnV2dy1jOW9DUGNFbkM5ZnRHbEwzLVUwVkRpVkdIV0g3NkFCT2xHRlFkRS0zSTZ3Mm84U1M4R2JucXRFSEJRM182cTYzRjV5UkpqcTBXbHh3S01qVmF5TzNSeU0?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 00:26:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "cornyn",
-        "john cornyn"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Paxton receives engraved Henry Big Boy rifle for 64th birthday - Chron",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmdOeHdUbnE4Q2ZOUE02cnExeHV3THlVcnl2SDhtVFZjWG9hODFTZ3A3aUQ4UnpPVE5zRnBpU0hkVEt4bHNYZmtNQUJTcTN5Zk9EOUNOQk4yc3pqaklaOTJiOTdHLWpTNkttV2h2VEx5QjJidW9mZDBUTDNMcjhSek01bkJ0UQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 16:45:04 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas state Sen. Angela Paxton seeks to bar AI from marriage, leadership - Marshall News Messenger",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFhlRFhBeGJsVmhyY09mMEdzZzBRVU5Ka3dnSjRic19hc1EtSDB1VUthUU5aMWtrMjlRS3h2ZXpVVHozbE9RNHZrZFRnY05xR2JJMnRhYUhvOVNWQ1k1cnAzOTJtellPMWMyT214SUVlTGt4MGxZMVlPU3oxdWpGbG13RnNubVBjblhkWlNfM0hUN3F3MXRqbHg0SExBQlhrcUY3NTloZmZzalRKdDl0d1lUendaeHM?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 11:40:11 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 6,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Angela Paxton wants to stop AI from getting married, owning homes or suing Texans - Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOS1hXzJsMkhFT2IydW9yck83QXNXN3dLREpiRy1MR01PbWViRWFMcG5DR1FHUzB0aWxxdmlVX0didXRJSXpyN1NXWTZobDVXQnFsUzB1X05oTkN0SHFnRkZwOW9zODNCc2xvN3ptRWJsdHBDazN2M3F6YzVVa3VlVHRQamVGWU9vbHkyalRMd28?oc=5",
-      "pubDate": "Mon, 21 Dec 2026 18:09:22 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "paxton"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Former President Bush and Sen. Cornyn take part in fundraiser for battleground Senate candidates -- without Paxton - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVNWemtQR2wteXBzeWZHald6YmRYSEVMcDc4X2QwQXh2OXVEMUNHRUJvNWRSOFlTME12WC05eHVqVUdwOVdGSGdzUDR5QUxzZlZfcFlqTjdxOVZIR0d3dDUxQU8zRFgxNFZ3Rnk4eE1leTMzQkxKdkhsVWxVSEtGbUNaOTJSWmxZRmhkbWtCenZoekNZcGlCQXFUbnExU2VNZ2ZzVzhTaW5XVG4tWkHSAbMBQVVfeXFMTjZYbXdrN1dxS2R1WkZydUFPSEV1LVExZElFLWdMeEkxOTFsNkNqcE5BOExCYzRINzlBaFR4VFZ4NEFKY3VLcFlsclBtelQwZllXQnFncmFaZmg2UTNTYmxLQkV5Y0JENnAxNzJud3dyeThTZFM3aGJMLTBsQ3pOQnFYMFpxWHV3WWk0RTMzQVVseVhwYzhPelF0TV83bFRfTEdfcHRCZi0yYnlHb2xwNUxHVTQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 01:56:21 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 9,
-      "matchedKeywords": [
-        "paxton",
-        "cornyn"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
+    "2027-W01": {
+      "talarico": {
+        "positive": 0,
+        "negative": 0,
+        "total": 1
+      },
+      "general": {
+        "positive": 1,
+        "negative": 2,
+        "total": 13
+      }
+    },
+    "2026-W53": {
+      "talarico": {
+        "positive": 1,
+        "negative": 0,
+        "total": 5
+      },
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 1
+      }
+    },
     "2026-W52": {
       "talarico": {
         "positive": 1,
         "negative": 1,
-        "total": 42
+        "total": 44
       },
       "both": {
         "positive": 0,
@@ -1975,31 +2002,12 @@
       "general": {
         "positive": 0,
         "negative": 1,
-        "total": 27
+        "total": 25
       },
       "paxton": {
-        "positive": 1,
-        "negative": 3,
-        "total": 12
-      }
-    },
-    "2026-W53": {
-      "talarico": {
-        "positive": 1,
-        "negative": 0,
-        "total": 4
-      },
-      "general": {
         "positive": 0,
-        "negative": 0,
-        "total": 1
-      }
-    },
-    "2027-W01": {
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 5
+        "negative": 1,
+        "total": 6
       }
     },
     "2026-W51": {
@@ -2007,16 +2015,6 @@
         "positive": 0,
         "negative": 1,
         "total": 1
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
-      },
-      "paxton": {
-        "positive": 0,
-        "negative": 0,
-        "total": 2
       }
     }
   }
