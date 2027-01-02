@@ -1,9 +1,110 @@
 {
-  "analyzedAt": "2027-01-02T00:31:08.839Z",
-  "newsFetchedAt": "2027-01-01T23:58:58.514Z",
+  "analyzedAt": "2027-01-02T06:58:01.016Z",
+  "newsFetchedAt": "2027-01-02T05:52:47.466Z",
   "totalAnalyzed": 100,
-  "newThisRun": 12,
+  "newThisRun": 5,
   "stories": [
+    {
+      "title": "Ken Paxton reaches 30-year deal with Trump officials to expand use of floating barriers on border",
+      "link": "https://feeds.texastribune.org/link/16799/17583192/texas-immigration-trump-river-buoys-border-rio-grande-paxton",
+      "pubDate": "Sat, 02 Jan 2027 01:01:30 +0000",
+      "feedSource": "texastribune",
+      "raceScore": 13,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton",
+        "attorney general"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton reaches 30-year deal with Trump officials to expand use of floating barriers on border - The Texas Tribune",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQci1TMjVmTVk5MUlLUVNrdC1kekVQbFNvelBtYWQ1aFltbHA5czloVjl4X20zekJ0NW54SFktelBBbFdtQ095YnR0Xy1qSlQ4TWZ3eHhYOW9xSFVnRGxUVTNYQ1I1eDZMRFlLSlNSb3ZndW80NGRLTml4NUlnZUZHZGdueWo1V0xfWnZ0Tkc1NThUR2NJQ1R4OENuMFJmX1hYOHl3?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 01:01:30 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 12,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Ken Paxton Secures Settlement to Protect Border as Democrat Takes Office - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc1FnUDVBU1VfWEdjS1JpbF8tTFlwRmdnaFd3T3RrQ0VuWS1JSTFHYkZ1UWdMQVNzOEgyajcyaTFGc1RvRXlwYVVUY1VmcWtIRW9lV0szRk81MHFweWZfQVFxZ2FPSnZyOHBuQUc3NjBxMnkzS05UN1Y2c3VicEVBRkUxTHZpUGxKc1EweFhNcGdJSlRVWUlnQno1U2hFem1lUUR0Nzd4T3FSdw?oc=5",
+      "pubDate": "Fri, 01 Jan 2027 17:01:00 GMT",
+      "feedSource": "google-news-race",
+      "raceScore": 11,
+      "matchedKeywords": [
+        "paxton",
+        "ken paxton"
+      ],
+      "candidate": "paxton",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "The end of an era for John Cornyn after more than four decades in elected office in Texas - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV1Z5cXQ4TzhMRWxUcEFyWmd5MnY1SGNMYnRBbjV6bVlGUWRiOHFKWWlFUFBiaGlyOG8tYndvd1RVZlNDWFFQZlJlUkJ5TWR2aEQ5dGZtSzY5WkprNFpEZDhUR3VqZUxsWE5KYUlIbHpPUGZ4QWJuNkFEbzRUc3RhWWN5WUgwQXhQY0tzNzc0azdiWmVUNnhtQm13d0paY1RBREQ0LVkwWm5DZTUwUXNwMTFyOUdjVVRCdUdKaTZGdUlwcG1C?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 23:21:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 10,
+      "matchedKeywords": [
+        "cornyn",
+        "john cornyn"
+      ],
+      "candidate": "general",
+      "weekKey": "2026-W53",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
+    {
+      "title": "Democrats usher in new era in Tarrant County and Texas politics - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcW0wcWp1VE9Sd2dFazktdzVfMFlIU0Q4V2V1dzJ2V0xVWXlVVGtzVkxDcG5weGpDZExsbzMyNDlKSzV1ZHlKd3I4bHUwRkFPak1xS0h0emEzRFprRkpLU2dOOE1wa0R0Ym1ueFNnd0tGZ0lZZi12Q2VkUW51STlJQ1MxbzlfUmlfaHRZQ2JkbTROZ2lfWXpzbXRycFN0VkxUZnc?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 01:42:00 GMT",
+      "feedSource": "google-news-texas",
+      "raceScore": 8,
+      "matchedKeywords": [
+        "tarrant county",
+        "texas politics"
+      ],
+      "candidate": "general",
+      "weekKey": "2027-W01",
+      "sentiment": {
+        "positive": 0.5,
+        "negative": 0.5,
+        "label": "neutral",
+        "source": "local-fallback"
+      },
+      "error": "HTTP 403"
+    },
     {
       "title": "U.S. Sen.-elect James Talarico and 14 new Texas representatives set to be sworn in Sunday - FOX 7 Austin",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWptTUtEUDZxVjJWRWhVRzJDa0dSSDByLVI1MzBDNUI4OHhjNWc2eFFzQm83c3JNSE15QWZmYndzVHdJZGg4emN2Qy1kOWRnRlZPM24xVHVwNnVvSHdSWUdUTk5OMjN6UDB6UzlUYjJYQi1OaHpXNVRseVFyeGY3NFctc3l6U1B1Y1lRd3Rmek1EOGg0VUNwWEJmY3MwTi05bVgzS21nN3F4Z2ZsbkHSAbMBQVVfeXFMTnktYzViUlV6cG5QcnRGNG9xSXNHQWFmWnd4ZDRiSmpKN01rNFZlakxOZXFWOXFqbzZtR1RDS2RJTHN0TnM2OHRJbjNJd3Zia3RTR0ZOS2Zhc2VUaUllT1VHeklROXBqcEJhMzZ1UjVMYkJYY0xmN1IyNmJLblFHR1FsNHRCV08tTXo3M3VtZ3VKTFdrM0pRUHdXY3V1QmhUbGFZNUR6YWFralJDSEhfRnZ2MzQ?oc=5",
@@ -1863,129 +1964,36 @@
         "source": "local-fallback"
       },
       "error": "HTTP 403"
-    },
-    {
-      "title": "Amarillo Mayor will not run for reelection, discusses why on Inside Texas Politics - kcentv.com",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMkV3ZTNlMWx1S2x5ZUJSNGxOWFVpVEhCZm9lRkhfSW51Zy15VExjdzZQVDgzQjB6UFZpbWlNLTJjMDVvZUFqNW8tbWJYaFozdk5ySXd0TEdUcFhKd1dvOWZCdkVUYnZ5ZXVBNVdGYk1NSHdxdGJlWTRobnVnQjdKRnlXcTBfUE1Ud3M1OHNUa2MxVzhlRTZpZHJjLXpPRTV4RVRSSXp1aWFxNjROYWpxc3VfQUFBMmFSakpWRzRTWVVmRlROSm83TTFIN1ItQm9jUVRiWDU2Ukh2ZlFjSW1VR0xjczBoeEJYeTd2ekY0YXo?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 09:45:00 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 5,
-      "matchedKeywords": [
-        "texas politics"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas Democrat refuses to concede after hand recount confirms 5-vote loss - Chron",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHZDbzdUdkVwYmxCbG5ScDZ3eTQwSkMwdlZmTVZGUHhOWW44UkhVcUFYYXlzQ09PVTVCaXNTdnRDZS1EN0F2UHRiNjdTajctUXpHZTEwUWRrNVdPTS1LX2tMbTB2cUw2aVBJS3VQNDFXdS1hQ3NzS2p3RU0zWGE5MHdHdFdybXM2Rm9LeE5iSUU5QQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 17:20:20 GMT",
-      "feedSource": "google-news-texas",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "texas democrat"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "James Talarico Rewrites The Christmas Story To Attack ICE — And Gets The Bible All Wrong - The Daily Wire",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFZja3llWVhoVWVSQUg2OG40cHZJdWEzSGdxMkZCSU9pNTgtaFp0OU1YMlFuX1pEZ2U4N3FHLW8tQWFwQUFvZTdOZEo4NDgxN09oR0lGMUhaYVBndzMwNG9kVzdlWHJlNjRUbk9rdnhpT0RfS1FGOVFNR2FFMjJKWFJ0ZFJVUzdMX1ItckZTMkRUUjVfUWQ3YW1pU2cwRjJlYldqOC1MQ3A3aFNtanpjTllib3dmLWJU?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 14:41:11 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 11,
-      "matchedKeywords": [
-        "talarico",
-        "james talarico"
-      ],
-      "candidate": "talarico",
-      "weekKey": "2026-W51",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Texas AG Ken Paxton drops lawsuit over Harris County’s $1.3M immigration defense fund - FOX 26 Houston",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWEc3RHZCcXN0R05EdTRzbWxJeVk0ZmhtUHU2a1czRUtrZnNzV2NWdDAzOTg3bzl2bk4yRDNHYThIVDlqNUl1SV9ENVlZWG9FaXhteEItVVdCMHcxWWZpY25UX3FSWUV0VG5zbndOWWhhSGUwOGwtQzRwNjN1TmNPWk14WmZQUlRMV2tRdlNMQ2x5Q1BEdjR5bWxxOGVsbXhhMlRBMmhCOUxxVGdjdnZyTXE2ckdzTTdj0gG-AUFVX3lxTFA2RUxQZXJjUzRCNEJEN29aQllVLWVsY2ZjTklOUUFXNmRvYlBCTzlsLWdtQ192RmM0a3ZXVkhmUUxENW5uY3Eydk93dktuRXl6V3RiNFRqY3dCbUpJVENhQXZjQUhNRmlTSGpZa2ZyTzZENHl3QU4td3F3Z09wWTdjUXdrZWFkTTU3ZU43NVRzbllQZUZPbUlKT2NTczY5cW1YbG1icy1EVDJ3OTcxWVdwUl95MU9HMXptUFQtNlE?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 02:55:58 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 16,
-      "matchedKeywords": [
-        "paxton",
-        "ken paxton",
-        "harris county"
-      ],
-      "candidate": "paxton",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0,
-        "negative": 1,
-        "label": "negative",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
-    },
-    {
-      "title": "Amid public outcry, Tarrant County, Texas cuts polling locations ahead of 2026 midterm elections - ABC News - Breaking News, Latest News and Videos",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTXp1UEJOX2x4M1J0MmQyRWlZMmhnM0dQUHFvT3VIN1RESm5xRXBXNVM2elBNZHh0WF8ydDZ4RlFRc2RmaGRxU1lxdXFsRXpDcWlpSGwxQ3hHaW9vYXRGaTJRYXhNRm55d2xRd2dYT3FsUGxlLW1tdEg2anRNemNUMjR6akRGbmFEbHBPOHFxdS1RaGJ6VFdLRkFJd2ZJU0I4NFHSAacBQVVfeXFMTVAwcWRYaHdEOHhrVkk1czZHWEMxUnA4cHlXQ3VnenlsU0JHRVJwLWVkOXI4bDM5VkMzbzk1Zkc1MUtzandvWENGZ2dSdFpsUldxbzZKbUprYlo1Q3dBeXZYLUMyeWlnVWR1S0JBWlhEeV81bTlLWUp3dkhqQTdUd1pNVmVsc1pUUGN6c0M5OFRCTmlNMk5VSnhicHdWcDl6cEpuSEM1ZFk?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:49:07 GMT",
-      "feedSource": "google-news-race",
-      "raceScore": 4,
-      "matchedKeywords": [
-        "tarrant county"
-      ],
-      "candidate": "general",
-      "weekKey": "2026-W52",
-      "sentiment": {
-        "positive": 0.5,
-        "negative": 0.5,
-        "label": "neutral",
-        "source": "local-fallback"
-      },
-      "error": "HTTP 403"
     }
   ],
   "weekly": {
     "2027-W01": {
-      "talarico": {
+      "paxton": {
         "positive": 0,
         "negative": 0,
-        "total": 1
+        "total": 3
       },
       "general": {
         "positive": 1,
         "negative": 2,
-        "total": 13
+        "total": 14
+      },
+      "talarico": {
+        "positive": 0,
+        "negative": 0,
+        "total": 1
       }
     },
     "2026-W53": {
+      "general": {
+        "positive": 0,
+        "negative": 0,
+        "total": 2
+      },
       "talarico": {
         "positive": 1,
         "negative": 0,
         "total": 5
-      },
-      "general": {
-        "positive": 0,
-        "negative": 0,
-        "total": 1
       }
     },
     "2026-W52": {
@@ -2001,20 +2009,13 @@
       },
       "general": {
         "positive": 0,
-        "negative": 1,
-        "total": 25
+        "negative": 0,
+        "total": 22
       },
       "paxton": {
         "positive": 0,
-        "negative": 1,
-        "total": 6
-      }
-    },
-    "2026-W51": {
-      "talarico": {
-        "positive": 0,
-        "negative": 1,
-        "total": 1
+        "negative": 0,
+        "total": 5
       }
     }
   }
